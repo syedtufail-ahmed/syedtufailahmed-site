@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
+import BentoLayout from "./components/bento/BentoLayout";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -18,14 +19,19 @@ export default function App() {
     <>
       <AnalyticsTracker />
       <Routes>
-        <Route element={<Layout />}>
+        {/* New design: Home and Credentials */}
+        <Route element={<BentoLayout />}>
           <Route index element={<Home />} />
+          <Route path="executive-credentials" element={<ExecutiveCredentials />} />
+        </Route>
+
+        {/* Existing pages, still on the previous layout until they are redesigned */}
+        <Route element={<Layout />}>
           <Route path="about" element={<About />} />
           <Route path="writing" element={<Writing />} />
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />
-          <Route path="executive-credentials" element={<ExecutiveCredentials />} />
           <Route path="book" element={<Book />} />
           <Route path="speaking" element={<Speaking />} />
         </Route>
