@@ -40,6 +40,7 @@ const keynotes = [
 const writing = [
   { type: "Newsletter", title: "Human in the Loop", meta: "Monthly", href: "https://www.linkedin.com/newsletters/human-in-the-loop-7425167651922165761/" },
   { type: "Latest edition", title: "The Dashboard Dilemma", meta: "Read the latest issue →", cta: true, href: "https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf" },
+  { type: "SOLGulf", title: "5 Ways Project Managers Can Lead in Saudi Arabia's Year of AI", meta: "SOLGulf blog · Jul 2026", href: "https://www.solgulf.com/5-ways-project-managers-can-lead-in-saudi-arabias-year-of-ai/" },
   { type: "Under review", title: "Responsible AI in Healthcare", meta: "npj Digital Medicine · 2026", to: "/writing" },
   { type: "Article", title: "Human-in-the-Loop Is Not a Checkbox", meta: "LinkedIn · Feb 2026", href: "https://www.linkedin.com/pulse/human-in-the-loop-checkbox-syed-tufail-ahmed-yqbpf" },
 ];
