@@ -62,6 +62,12 @@ const thinkers360Certs = [
     color: "#f59e0b",
   },
 ];
+const leaderboard = {
+  rank: "#14",
+  title: "Top 50 Global Thought Leaders and Influencers on AI Governance 2026",
+  body: "Thinkers360 annual leaderboard",
+  date: "29 Nov 2026",
+};
 const favikon = [
   { rank: "#1", label: "AI Governance & Policy · Saudi Arabia", highlight: true },
   { rank: "#1", label: "AI Safety & Tech Ethics · Saudi Arabia", highlight: true },
@@ -161,7 +167,7 @@ export default function ExecutiveCredentials() {
         <title>Executive Credentials | Syed Tufail Ahmed — AI Governance Recognition</title>
         <meta
           name="description"
-          content="Independent recognition of Syed Tufail Ahmed's work in AI governance and ethics. Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, Certified Expert AI Governance, Favikon #1 AI Governance & Policy and #1 AI Safety & Tech Ethics in Saudi Arabia. ICQAMM 2026 keynote speaker and award recipient."
+          content="Independent recognition of Syed Tufail Ahmed's work in AI governance and ethics. Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, #14 on the Top 50 Global Thought Leaders on AI Governance 2026, Certified Expert AI Governance, Favikon #1 AI Governance & Policy and #1 AI Safety & Tech Ethics in Saudi Arabia. ICQAMM 2026 keynote speaker and award recipient."
         />
         <link rel="canonical" href="https://www.syedtufailahmed.com/executive-credentials" />
         <meta
@@ -214,6 +220,11 @@ export default function ExecutiveCredentials() {
             </div>
             <div className="creds-stat-div" />
             <div className="creds-stat">
+              <span className="creds-stat-num">#14</span>
+              <span className="creds-stat-label">Top 50 AI Governance Thought Leaders 2026 · Thinkers360</span>
+            </div>
+            <div className="creds-stat-div" />
+            <div className="creds-stat">
               <span className="creds-stat-num">10,300+</span>
               <span className="creds-stat-label">LinkedIn Followers</span>
             </div>
@@ -245,6 +256,17 @@ export default function ExecutiveCredentials() {
                 </div>
               </div>
             ))}
+          </div>
+          <div className="certs-list" style={{ marginTop: "1.5rem" }}>
+            <div className="cert-card">
+              <div>
+                <p className="cert-name" style={{ color: "#38bdf8" }}>
+                  {leaderboard.rank} · {leaderboard.title}
+                </p>
+                <p className="cert-org">{leaderboard.body} · {leaderboard.date}</p>
+              </div>
+              <span className="cert-type">Global Ranking</span>
+            </div>
           </div>
         </div>
       </section>
