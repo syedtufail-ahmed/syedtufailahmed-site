@@ -30,6 +30,7 @@ const employers = [
   "Ministry of Culture, Saudi Arabia",
   "Mindtree (now LTM)",
   "Mphasis",
+  "Ninestars Global",
   "Rozgarkart",
   "Saudi National Bank (formerly NCB)",
   "SOL Gulf",
