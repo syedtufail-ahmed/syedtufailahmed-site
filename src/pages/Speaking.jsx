@@ -82,7 +82,7 @@ const formats = [
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Speaking | Syed Tufail Ahmed, AI Governance Keynote Speaker";
 const DESCRIPTION =
-  "Invite Syed Tufail Ahmed to speak at your conference or event. Keynotes on AI governance, human-in-the-loop systems, Vision 2030 and responsible AI. Keynote speaker and award recipient at ICQAMM 2026. Available across the Middle East, South Asia and North America, and virtually worldwide.";
+  "Invite Syed Tufail Ahmed to speak at your conference or event. Keynotes on AI governance, human-in-the-loop systems, Vision 2030 and responsible AI. Keynote speaker and award recipient at ICQAMM 2026 and speaker at Expo 2020 Dubai. Available across the Middle East, South Asia and North America, and virtually worldwide.";
 const INQUIRY = "mailto:syed@syedtufailahmed.com?subject=Speaking%20Inquiry";
 
 const facts = [
@@ -102,6 +102,11 @@ const engagements = [
     title: "UN Global Dialogue on AI Governance: Registered Participant",
     meta: "6 to 7 July 2026 · Palexpo, Geneva, Switzerland",
     text: "Registered participant and Global Council for Responsible AI (GCRAI) Saudi Chapter delegate at the United Nations Global Dialogue on AI Governance, a United Nations General Assembly mandated meeting. Written contribution indexed among 1,500 plus global submissions.",
+  },
+  {
+    title: "Expo 2020 Dubai: Speaker, Impact Startup category",
+    meta: "2021 · Dubai, United Arab Emirates",
+    text: "Spoke at Expo 2020 Dubai on behalf of Rozgarkart, the AI-powered HR-tech startup I co-founded, in the impact startup category.",
   },
 ];
 
@@ -248,7 +253,7 @@ export default function Speaking() {
       <section className="bn-section">
         <div className="bn-card bn-card--navy">
           <span className="bn-eyebrow bn-eyebrow--light">Recent engagements</span>
-          <h2 className="bn-h2 bn-h2--sm" style={{ color: "#f9f6ed" }}>Where I have spoken in 2026.</h2>
+          <h2 className="bn-h2 bn-h2--sm" style={{ color: "#f9f6ed" }}>Where I have spoken.</h2>
           <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {engagements.map((e) => (
               <li key={e.title} className="bn-row bn-eng" style={{ listStyle: "none" }}>
@@ -268,7 +273,7 @@ export default function Speaking() {
             <span className="bn-eyebrow">Book a talk</span>
             <h2 className="bn-h2">Ready to bring this to your event?</h2>
             <p className="bn-lead">
-              I speak at conferences, corporate leadership events, government forums and executive workshops. Available in person across the Middle East, South Asia and North America (valid US B1/B2 visa held). Virtual keynotes available globally.
+              I speak at conferences, corporate leadership events, government forums and executive workshops. Available in person across the Middle East, South Asia and North America. Virtual keynotes available globally.
             </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 12, flex: "0 1 320px", justifyContent: "center" }}>
