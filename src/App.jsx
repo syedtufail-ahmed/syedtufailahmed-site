@@ -11,6 +11,7 @@ import CulturalAccountabilityAIGovernance from "./pages/writing/CulturalAccounta
 import ExecutiveCredentials from "./pages/ExecutiveCredentials";
 import Book from "./pages/Book";
 import Speaking from "./pages/Speaking";
+import Topic from "./pages/Topic";
 
 import AnalyticsTracker from "./AnalyticsTracker";
 
@@ -26,6 +27,9 @@ export default function App() {
           <Route path="about" element={<About />} />
           <Route path="speaking" element={<Speaking />} />
           <Route path="book" element={<Book />} />
+          <Route path="responsible-ai-saudi-arabia" element={<Topic slug="responsible-ai-saudi-arabia" />} />
+          <Route path="ai-policy-saudi-arabia" element={<Topic slug="ai-policy-saudi-arabia" />} />
+          <Route path="ai-governance-and-ethics" element={<Topic slug="ai-governance-and-ethics" />} />
         </Route>
 
         {/* Existing pages, still on the previous layout until they are redesigned */}

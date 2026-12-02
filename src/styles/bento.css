@@ -282,3 +282,13 @@ body:has(.bn) { background: #fbfaf7; }
 .bn .bn-countries > span { display: inline-flex; align-items: center; }
 .bn .bn-place { display: flex; flex-direction: column; gap: 4px; }
 .bn .bn-place > span { display: inline-flex; align-items: center; }
+
+/* topic pages */
+.bn .bn-topic { gap: 14px; }
+.bn .bn-topic p { font-size: 17px; line-height: 1.65; max-width: 72ch; }
+.bn .bn-topic-short { font-size: 20px !important; line-height: 1.55 !important; color: var(--bn-navy); }
+.bn .bn-topic ul { margin: 4px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; max-width: 72ch; }
+.bn .bn-topic li { font-size: 16.5px; line-height: 1.6; }
+.bn .bn-topic-note { font-size: 14.5px !important; color: #5b6b7c; }
+.bn .bn-topic-note a, .bn .bn-topic-links a { text-decoration: underline; }
+.bn .bn-topic-links { list-style: none; padding-left: 0 !important; }

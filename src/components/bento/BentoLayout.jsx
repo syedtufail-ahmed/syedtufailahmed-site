@@ -74,6 +74,11 @@ export default function BentoLayout() {
                   </Link>
                 </div>
               </div>
+              <nav className="bn-footer-meta" aria-label="Topics">
+                <Link to="/responsible-ai-saudi-arabia">Responsible AI in Saudi Arabia</Link>
+                <Link to="/ai-policy-saudi-arabia">AI policy in Saudi Arabia</Link>
+                <Link to="/ai-governance-and-ethics">AI governance and ethics</Link>
+              </nav>
               <div className="bn-footer-meta">
                 <span>
                   © {new Date().getFullYear()} Syed Tufail Ahmed · Riyadh, Saudi Arabia
