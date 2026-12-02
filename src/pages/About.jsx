@@ -62,52 +62,17 @@ const career = [
   },
   {
     role: "Project Manager",
-    org: "Echidna",
-    place: "Bengaluru",
-    summary:
-      "Project manager for the delivery of a new website and its re-platforming to the cloud for a global beauty brand.",
-  },
-  {
-    role: "Project Manager",
     org: "National Commercial Bank (now Saudi National Bank)",
     place: "Jeddah",
     summary:
       "Delivered online trading and digital banking platforms integrated with core financial systems, with risk frameworks for large banking modernisation programs.",
-  },
-  {
-    role: "Software Engineer",
-    org: "Mphasis",
-    place: "Bengaluru",
-    summary:
-      "Developed software for a major US financial services client, working in its investment banking area.",
-  },
-  {
-    role: "Software Consultant",
-    org: "Mindtree (now LTM)",
-    place: "Bengaluru",
-    summary:
-      "Consulted and built software for international hotel groups, a global online travel company and airlines in Europe and Asia.",
-  },
-  {
-    role: "Web Developer",
-    org: "Ninestars Global",
-    place: "Bengaluru",
-    summary:
-      "Built web solutions for a major newspaper group, helping launch its e-paper website.",
-  },
-  {
-    role: "Web Developer",
-    org: "Manipal eCommerce Limited (MeCOM)",
-    place: "Bengaluru",
-    summary:
-      "Developed websites for government organisations and companies.",
   },
 ];
 
 const education = [
   { t: "Public Policy with AI, executive programme", s: "Lee Kuan Yew School of Public Policy, NUS · 2026" },
   { t: "AI Security and Governance, academic certification", s: "Securiti · June 2026" },
-  { t: "Postgraduate Certificate, AI and Digital Imaging", s: "Indian Institute of Science (IISc) · 2021 to 2022" },
+  { t: "Postgraduate Certificate, AI and Digital Imaging", s: "Indian Institute of Science (IISc)" },
   { t: "Bachelor of Engineering, Instrumentation and Electronics", s: "Bangalore University · 2000" },
 ];
 
@@ -267,7 +232,7 @@ export default function About() {
       <section className="bn-section">
         <div className="bn-card bn-card--white">
           <span className="bn-eyebrow">Career</span>
-          <h2 className="bn-h2 bn-h2--sm">Three countries, from banking to healthcare to government.</h2>
+          <h2 className="bn-h2 bn-h2--sm">Banking, healthcare and government, across three countries.</h2>
           <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
@@ -283,6 +248,10 @@ export default function About() {
               </li>
             ))}
           </ul>
+          <p style={{ fontSize: 14.5, color: "#5b6b7c", marginTop: 6 }}>
+            Earlier roles and the full career history are in my{" "}
+            <a href="/Tufail_Ahmed_Executive_Dossier.pdf" style={{ textDecoration: "underline" }}>executive dossier</a>.
+          </p>
         </div>
       </section>
 
