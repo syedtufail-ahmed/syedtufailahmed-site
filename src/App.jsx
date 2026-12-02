@@ -25,6 +25,7 @@ export default function App() {
           <Route path="executive-credentials" element={<ExecutiveCredentials />} />
           <Route path="about" element={<About />} />
           <Route path="speaking" element={<Speaking />} />
+          <Route path="book" element={<Book />} />
         </Route>
 
         {/* Existing pages, still on the previous layout until they are redesigned */}
@@ -33,7 +34,6 @@ export default function App() {
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />
-          <Route path="book" element={<Book />} />
         </Route>
       </Routes>
     </>
