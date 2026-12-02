@@ -6,7 +6,7 @@ import Flag, { cityCodes } from "../components/bento/Flag.jsx";
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "About Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
 const DESCRIPTION =
-  "Syed Tufail Ahmed is an AI governance strategist, author and Senior Program Manager in Riyadh, Saudi Arabia. Head of the PMCoE at the Ministry of Culture via SOL Gulf, Global Ambassador for GCRAI and RAGN, and author of Human in the Loop.";
+  "Syed Tufail Ahmed is an PMP-certified AI governance strategist, author and Senior Program Manager in Riyadh, Saudi Arabia. Head of the PMCoE at the Ministry of Culture via SOL Gulf, Global Ambassador for GCRAI and RAGN, and author of Human in the Loop.";
 
 const facts = [
   { num: "20+", label: "years delivering enterprise and public-sector programs" },
@@ -97,12 +97,13 @@ const profileSchema = {
   "dateModified": "2026-12-02",
   "mainEntity": {
     "@type": "Person",
+    "@id": `${SITE}/#person`,
     "name": "Syed Tufail Ahmed",
     "url": SITE,
     "image": `${SITE}/img/syed-headshot.webp`,
     "jobTitle": "AI Governance Strategist and Senior Program Manager",
     "knowsLanguage": ["English", "Urdu", "Hindi", "Kannada"],
-    "knowsAbout": ["AI governance", "Human-in-the-loop AI", "Responsible AI", "Digital transformation", "Program management"],
+    "knowsAbout": ["AI governance", "Human-in-the-loop AI", "Responsible AI", "Digital transformation", "Program management", "Project Management Professional (PMP)"],
     "sameAs": ["https://www.linkedin.com/in/tufailsa", "https://orcid.org/0009-0009-3435-4361", "https://www.thinkers360.com/tl/tufail"],
   },
 };

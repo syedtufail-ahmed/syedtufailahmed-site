@@ -4,11 +4,12 @@ export default function PersonSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://www.syedtufailahmed.com/#person",
     "name": "Syed Tufail Ahmed",
     "url": "https://www.syedtufailahmed.com",
     "image": "https://www.syedtufailahmed.com/profilephoto-round.png",
     "jobTitle": "AI Governance Leader | Author | Head, Project Management Centre of Excellence",
-    "description": "AI governance and digital transformation leader based in Riyadh, Saudi Arabia. Author of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. Ranked #1 in AI Governance & Policy and #1 in AI Safety & Tech Ethics in Saudi Arabia by Favikon (June 2026). Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, and Certified Expert in AI Governance and AI. Global Ambassador for the Responsible AI Governance Network (RAGN) and the Global Council for Responsible AI (GCRAI), representing Saudi Arabia. Keynote speaker and award recipient at ICQAMM 2026. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). 11,500+ LinkedIn followers and connections. 2,270 newsletter subscribers.",
+    "description": "AI governance and digital transformation leader based in Riyadh, Saudi Arabia. Author of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. Ranked #1 in AI Governance & Policy and #1 in AI Safety & Tech Ethics in Saudi Arabia by Favikon (June 2026). Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, and Certified Expert in AI Governance and AI. Global Ambassador for the Responsible AI Governance Network (RAGN) and the Global Council for Responsible AI (GCRAI), representing Saudi Arabia. Keynote speaker and award recipient at ICQAMM 2026. PMP-certified programme leader with more than two decades of delivery across banking, healthcare and government in Saudi Arabia, India and the United States. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). 11,500+ LinkedIn followers and connections. 2,270 newsletter subscribers.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
@@ -19,6 +20,11 @@ export default function PersonSchema() {
         "@type": "Organization",
         "name": "Ministry of Culture, Saudi Arabia",
         "url": "https://www.moc.gov.sa"
+      },
+      {
+        "@type": "Organization",
+        "name": "SOL Gulf",
+        "url": "https://www.solgulf.com"
       }
     ],
     "memberOf": [
@@ -61,11 +67,26 @@ export default function PersonSchema() {
       "Healthcare Digital Public Infrastructure",
       "Vision 2030",
       "Program Management",
+      "Project Management Professional (PMP)",
+      "Project Management Office (PMO) and Centre of Excellence design",
+      "Agentic AI governance",
+      "Sovereign AI",
       "PDPL Saudi Arabia",
       "SDAIA AI Ethics",
       "Responsible AI"
     ],
     "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Project Management Professional (PMP)",
+        "credentialCategory": "Professional Certification",
+        "dateCreated": "2015",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Project Management Institute (PMI)",
+          "url": "https://www.pmi.org"
+        }
+      },
       {
         "@type": "EducationalOccupationalCredential",
         "name": "PMI® Certified Member",

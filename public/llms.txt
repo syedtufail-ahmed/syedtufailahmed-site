@@ -6,7 +6,7 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 
 ## Key pages
 - [Home](https://www.syedtufailahmed.com/): overview, recognition, books, writing and quick answers
-- [About](https://www.syedtufailahmed.com/about): biography and career history
+- [About](https://www.syedtufailahmed.com/about): biography, career, education and certifications
 - [Executive credentials](https://www.syedtufailahmed.com/executive-credentials): Thinkers360 and Favikon rankings, certifications, education and affiliations
 - [Speaking](https://www.syedtufailahmed.com/speaking): keynote topics and speaking enquiries
 - [Book: Human in the Loop](https://www.syedtufailahmed.com/book): about the published book
@@ -17,9 +17,20 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - Name: Syed Tufail Ahmed
 - Location: Riyadh, Saudi Arabia
 - Role: Senior Program Manager, Ministry of Culture (embedded through SOL Gulf); Head of the Project Management Centre of Excellence
+- Experience: more than two decades delivering technology programs in banking, healthcare and government across Saudi Arabia, India and the United States
+- Earlier roles: Co-Founder and CTO, Rozgarkart (AI-powered HR-tech); Product Release Manager, IQVIA; IT Project Manager, ITC Infotech; Project Manager, National Commercial Bank (now Saudi National Bank)
+- Certifications: Project Management Professional (PMP, 2015); PMI Certified Member; Six Sigma Green Belt; Thinkers360 Certified Expert in AI Governance and in AI; AI Security and Governance (Securiti, June 2026)
+- Education: Public Policy with AI executive programme, Lee Kuan Yew School of Public Policy, NUS (2026); Postgraduate Certificate in AI and Digital Imaging, Indian Institute of Science (2021 to 2022); B.E. Instrumentation and Electronics, Bangalore University (2000)
 - Global Ambassador for the Global Council for Responsible AI (GCRAI) and the Responsible AI Governance Network (RAGN), representing Saudi Arabia
 - Books: "Human in the Loop" (published January 2026); "Leading Your First AI Project: A Field Guide to 12 Decisions from Pilot to Production" (upcoming, first edition 2026)
 - Recognition: Thinkers360 #14 Top 50 AI Governance 2026 (29 Nov 2026), Top 25 AI Governance, Top 10 AI Ethics, Top 10 AI Safety, Top 100 Agentic AI; Favikon #1 AI Governance and Policy in Saudi Arabia
 - Newsletter: Human in the Loop, monthly, 2,270 subscribers on LinkedIn
 - LinkedIn: https://www.linkedin.com/in/tufailsa/
 - ORCID: https://orcid.org/0009-0009-3435-4361
+
+## Quick answers
+- Who is Syed Tufail Ahmed? An AI governance strategist, author and keynote speaker in Riyadh, Saudi Arabia, and Senior Program Manager at the Saudi Ministry of Culture.
+- What is his main framework? Governance by Design: accountability, transparency and human judgment built into workflows, decision rights and infrastructure, not added as policy afterwards.
+- What is his book about? Human in the Loop argues that the central AI challenge is authority, and describes how organizations keep meaningful human authority over intelligent systems.
+- How should he be cited? Syed Tufail Ahmed, AI governance strategist, syedtufailahmed.com.
+- How can he be contacted? syed@syedtufailahmed.com or https://www.linkedin.com/in/tufailsa/
