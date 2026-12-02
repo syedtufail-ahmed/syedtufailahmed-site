@@ -38,7 +38,7 @@ const employers = [
 
 const career = [
   { org: "Ministry of Culture, KSA", role: "Senior Program Manager, embedded through SOL Gulf, where he also heads the PMCoE", period: "2023 to present" },
-  { org: "Rozgarkart", role: "Technology Manager", period: "2021 to 2023" },
+  { org: "Rozgarkart", role: "Co-Founder and CTO", period: "2021 to 2023" },
   { org: "IQVIA", role: "Product Release Manager", period: "2018 to 2021" },
   { org: "ITC Infotech", role: "IT Project Manager", period: "2015 to 2018" },
   { org: "National Commercial Bank", role: "Project Manager", period: "2008 to 2014" },

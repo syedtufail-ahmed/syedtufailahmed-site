@@ -41,7 +41,7 @@ const career = [
       "Built the PMCoE from the ground up for multi-year public-sector programs, standardising governance, reporting and risk, and improving delivery predictability by about 30%.",
   },
   {
-    role: "Technology Manager",
+    role: "Co-Founder and CTO",
     org: "Rozgarkart",
     period: "Feb 2021 to Sep 2023",
     place: "Bengaluru, with pitch and investor demos in Dubai and a startup delegation to Canada",
