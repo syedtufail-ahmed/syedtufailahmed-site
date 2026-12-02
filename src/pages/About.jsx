@@ -43,9 +43,8 @@ const career = [
     role: "Co-Founder and CTO",
     org: "Rozgarkart",
     place: "Bengaluru",
-    note: "Pitch and investor demos in Dubai, startup delegation to Canada",
     summary:
-      "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth.",
+      "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth. Presented to investors in Dubai and joined a startup delegation to Canada.",
   },
   {
     role: "Product Release Manager",
