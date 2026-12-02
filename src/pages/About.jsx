@@ -78,7 +78,7 @@ const education = [
   { t: "Public Policy with AI, executive programme", s: "Lee Kuan Yew School of Public Policy, NUS · 2026" },
   { t: "AI Security and Governance, academic certification", s: "Securiti · June 2026" },
   { t: "Postgraduate Certificate, AI and Digital Imaging", s: "Indian Institute of Science (IISc) · 2021 to 2022" },
-  { t: "Bachelor of Engineering", s: "Bangalore University" },
+  { t: "Bachelor of Engineering, Instrumentation and Electronics", s: "Bangalore University · 2000" },
 ];
 
 const credentials = [
