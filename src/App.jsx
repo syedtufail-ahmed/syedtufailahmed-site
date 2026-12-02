@@ -23,11 +23,11 @@ export default function App() {
         <Route element={<BentoLayout />}>
           <Route index element={<Home />} />
           <Route path="executive-credentials" element={<ExecutiveCredentials />} />
+          <Route path="about" element={<About />} />
         </Route>
 
         {/* Existing pages, still on the previous layout until they are redesigned */}
         <Route element={<Layout />}>
-          <Route path="about" element={<About />} />
           <Route path="writing" element={<Writing />} />
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
