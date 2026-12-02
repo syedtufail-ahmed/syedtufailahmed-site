@@ -27,7 +27,6 @@ const career = [
   {
     role: "Senior Program Manager",
     org: "Ministry of Culture, Saudi Arabia",
-    period: "Sep 2023 to present",
     place: "Riyadh",
     summary:
       "Leading AI-enabled digital transformation inside one of the Kingdom's most significant cultural institutions, across AI and ML, immersive platforms and digital preservation, with accountability and regulatory alignment built in.",
@@ -35,7 +34,6 @@ const career = [
   {
     role: "Head, Project Management Centre of Excellence",
     org: "SOL Gulf",
-    period: "Oct 2023 to present",
     place: "Riyadh",
     summary:
       "Built the PMCoE from the ground up for multi-year public-sector programs, standardising governance, reporting and risk, and improving delivery predictability by about 30%.",
@@ -43,15 +41,14 @@ const career = [
   {
     role: "Co-Founder and CTO",
     org: "Rozgarkart",
-    period: "Feb 2021 to Sep 2023",
-    place: "Bengaluru, with pitch and investor demos in Dubai and a startup delegation to Canada",
+    place: "Bengaluru",
+    note: "Pitch and investor demos in Dubai, startup delegation to Canada",
     summary:
       "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth.",
   },
   {
     role: "Product Release Manager",
     org: "IQVIA",
-    period: "Mar 2018 to Feb 2021",
     place: "Bengaluru",
     summary:
       "Ran end-to-end release management for healthcare software, with regulatory compliance and risk frameworks for high-stakes clinical environments.",
@@ -59,7 +56,6 @@ const career = [
   {
     role: "IT Project Manager",
     org: "ITC Infotech",
-    period: "Apr 2015 to Mar 2018",
     place: "Bengaluru and New York",
     summary:
       "Delivered digital transformation programs for global beauty brands, including zero-downtime e-commerce sales events.",
@@ -67,13 +63,11 @@ const career = [
   {
     role: "Project Manager",
     org: "Echidna",
-    period: "2014 to 2015",
     place: "Bengaluru",
   },
   {
     role: "Project Manager",
     org: "National Commercial Bank (now Saudi National Bank)",
-    period: "Apr 2008 to Sep 2014",
     place: "Jeddah",
     summary:
       "Delivered online trading and digital banking platforms integrated with core financial systems, with risk frameworks for large banking modernisation programs.",
@@ -81,19 +75,16 @@ const career = [
   {
     role: "Software Engineer",
     org: "Mphasis",
-    period: "2007 to 2008",
     place: "Bengaluru",
   },
   {
     role: "Software Consultant",
     org: "Mindtree (now LTM)",
-    period: "2004 to 2007",
     place: "Bengaluru",
   },
   {
     role: "Web Developer",
     org: "Ninestars Global",
-    period: "2003 to 2004",
     place: "Bengaluru",
   },
 ];
@@ -266,8 +257,8 @@ export default function About() {
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
                 <div className="bn-job-when">
-                  <strong>{c.period}</strong>
-                  <span>{c.place}</span>
+                  <strong>{c.place}</strong>
+                  {c.note && <span>{c.note}</span>}
                 </div>
                 <div className="bn-job-what">
                   <strong>{c.role}</strong>

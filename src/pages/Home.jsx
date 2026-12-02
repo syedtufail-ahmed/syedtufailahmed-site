@@ -37,11 +37,11 @@ const employers = [
 ];
 
 const career = [
-  { org: "Ministry of Culture, KSA", role: "Senior Program Manager, embedded through SOL Gulf, where he also heads the PMCoE", period: "2023 to present" },
-  { org: "Rozgarkart", role: "Co-Founder and CTO", period: "2021 to 2023" },
-  { org: "IQVIA", role: "Product Release Manager", period: "2018 to 2021" },
-  { org: "ITC Infotech", role: "IT Project Manager", period: "2015 to 2018" },
-  { org: "National Commercial Bank", role: "Project Manager", period: "2008 to 2014" },
+  { org: "Ministry of Culture, KSA", role: "Senior Program Manager, embedded through SOL Gulf, where he also heads the PMCoE" },
+  { org: "Rozgarkart", role: "Co-Founder and CTO" },
+  { org: "IQVIA", role: "Product Release Manager" },
+  { org: "ITC Infotech", role: "IT Project Manager" },
+  { org: "National Commercial Bank", role: "Project Manager" },
 ];
 
 const keynotes = [
@@ -212,7 +212,7 @@ export default function Home() {
             {career.map((c) => (
               <li key={c.org} className="bn-row bn-career" style={{ listStyle: "none" }}>
                 <strong>{c.org}</strong>
-                <span>{c.role} · {c.period}</span>
+                <span>{c.role}</span>
               </li>
             ))}
           </ul>
