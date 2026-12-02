@@ -65,7 +65,7 @@ const career = [
     org: "Echidna",
     place: "Bengaluru",
     summary:
-      "Project manager for the delivery of a new website and its re-platforming to the cloud for Sigma Beauty, a beauty company.",
+      "Project manager for the delivery of a new website and its re-platforming to the cloud for a global beauty brand.",
   },
   {
     role: "Project Manager",
@@ -78,11 +78,15 @@ const career = [
     role: "Software Engineer",
     org: "Mphasis",
     place: "Bengaluru",
+    summary:
+      "Developed software for a major US financial services client, working in its investment banking area.",
   },
   {
     role: "Software Consultant",
     org: "Mindtree (now LTM)",
     place: "Bengaluru",
+    summary:
+      "Consulted and built software for international hotel groups, a global online travel company and airlines in Europe and Asia.",
   },
   {
     role: "Web Developer",
