@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import PersonSchema from "../components/PersonSchema";
+import Flag, { cityCodes } from "../components/bento/Flag.jsx";
 
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "About Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
@@ -42,9 +43,8 @@ const career = [
     role: "Co-Founder and CTO",
     org: "Rozgarkart",
     place: "Bengaluru",
-    note: "Pitch and investor demos in Dubai, startup delegation to Canada",
     summary:
-      "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth.",
+      "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth. Presented to investors in Dubai and joined a startup delegation to Canada.",
   },
   {
     role: "Product Release Manager",
@@ -238,7 +238,14 @@ export default function About() {
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
                 <div className="bn-job-when">
-                  <strong>{c.place}</strong>
+                  <strong className="bn-place">
+                    {c.place.split(" and ").map((city) => (
+                      <span key={city}>
+                        <Flag code={cityCodes[city]} />
+                        {city}
+                      </span>
+                    ))}
+                  </strong>
                   {c.note && <span>{c.note}</span>}
                 </div>
                 <div className="bn-job-what">
