@@ -57,4 +57,22 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://www.syedtufailahmed.com/responsible-ai-saudi-arabia</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ai-policy-saudi-arabia</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ai-governance-and-ethics</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
