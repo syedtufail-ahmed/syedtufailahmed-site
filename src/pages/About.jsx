@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import PersonSchema from "../components/PersonSchema";
+import Flag, { cityCodes } from "../components/bento/Flag.jsx";
 
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "About Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
@@ -238,7 +239,14 @@ export default function About() {
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
                 <div className="bn-job-when">
-                  <strong>{c.place}</strong>
+                  <strong className="bn-place">
+                    {c.place.split(" and ").map((city) => (
+                      <span key={city}>
+                        <Flag code={cityCodes[city]} />
+                        {city}
+                      </span>
+                    ))}
+                  </strong>
                   {c.note && <span>{c.note}</span>}
                 </div>
                 <div className="bn-job-what">

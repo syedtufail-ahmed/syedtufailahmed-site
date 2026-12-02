@@ -6,6 +6,7 @@ import UpcomingBookSchema from "../components/UpcomingBookSchema";
 import FAQSchema from "../components/FAQSchema";
 import WebSiteSchema from "../components/WebSiteSchema";
 import { faqs } from "../data/faqs";
+import Flag from "../components/bento/Flag.jsx";
 
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Syed Tufail Ahmed | AI Governance Strategist, Author and Keynote Speaker";
@@ -184,7 +185,11 @@ export default function Home() {
       <section className="bn-worked" aria-label="Where I have worked">
         <div className="bn-worked-head">
           <span className="bn-eyebrow bn-eyebrow--grey">Where I&apos;ve worked</span>
-          <span className="bn-worked-sub">Saudi Arabia · India · United States</span>
+          <span className="bn-worked-sub bn-countries">
+            <span><Flag code="SA" />Saudi Arabia</span>
+            <span><Flag code="IN" />India</span>
+            <span><Flag code="US" />United States</span>
+          </span>
         </div>
         <ul className="bn-worked-list">
           {employers.map((e) => (

@@ -275,3 +275,10 @@ body:has(.bn) { background: #fbfaf7; }
 .bn-worked-sub { font-size: 13px; color: #5b6b7c; }
 .bn-worked-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 10px; }
 .bn-worked-list li { font-family: var(--bn-head); font-weight: 600; font-size: 17px; color: var(--bn-navy); background: #fff; border: 1px solid var(--bn-line); border-radius: 999px; padding: 10px 20px; line-height: 1.2; }
+
+/* flags */
+.bn .bn-flag { display: inline-block; width: 18px; height: 13.5px; vertical-align: -2px; margin-right: 7px; flex: none; border-radius: 2px; box-shadow: 0 0 0 1px rgba(15,43,72,.18); }
+.bn .bn-countries { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.bn .bn-countries > span { display: inline-flex; align-items: center; }
+.bn .bn-place { display: flex; flex-direction: column; gap: 4px; }
+.bn .bn-place > span { display: inline-flex; align-items: center; }
