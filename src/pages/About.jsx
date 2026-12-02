@@ -44,7 +44,7 @@ const career = [
     role: "Technology Manager",
     org: "Rozgarkart",
     period: "Feb 2021 to Sep 2023",
-    place: "Bengaluru",
+    place: "Bengaluru, with pitch and investor demos in Dubai and a startup delegation to Canada",
     summary:
       "Scaled an AI-powered HR-tech platform that connects blue-collar workers with employers, including automated workforce matching and the architecture to support growth.",
   },
@@ -60,9 +60,15 @@ const career = [
     role: "IT Project Manager",
     org: "ITC Infotech",
     period: "Apr 2015 to Mar 2018",
-    place: "Bengaluru",
+    place: "Bengaluru and New York",
     summary:
       "Delivered digital transformation programs for global beauty brands, including zero-downtime e-commerce sales events.",
+  },
+  {
+    role: "Project Manager",
+    org: "Echidna",
+    period: "2014 to 2015",
+    place: "Bengaluru",
   },
   {
     role: "Project Manager",
@@ -71,6 +77,24 @@ const career = [
     place: "Jeddah",
     summary:
       "Delivered online trading and digital banking platforms integrated with core financial systems, with risk frameworks for large banking modernisation programs.",
+  },
+  {
+    role: "Software Engineer",
+    org: "Mphasis",
+    period: "2007 to 2008",
+    place: "Bengaluru",
+  },
+  {
+    role: "Software Consultant",
+    org: "Mindtree (now LTM)",
+    period: "2004 to 2007",
+    place: "Bengaluru",
+  },
+  {
+    role: "Web Developer",
+    org: "Ninestars Global",
+    period: "2003 to 2004",
+    place: "Bengaluru",
   },
 ];
 
@@ -248,7 +272,7 @@ export default function About() {
                 <div className="bn-job-what">
                   <strong>{c.role}</strong>
                   <span className="bn-job-org">{c.org}</span>
-                  <p>{c.summary}</p>
+                  {c.summary && <p>{c.summary}</p>}
                 </div>
               </li>
             ))}
