@@ -96,6 +96,15 @@ const papers = [
 
 const articles = [
   {
+    title: "5 Ways Project Managers Can Lead in Saudi Arabia's Year of AI",
+    date: "July 20, 2026",
+    platform: "SOLGulf",
+    description:
+      "A practical guide for project managers leading AI delivery in the Kingdom: start with data readiness, close the gap between demo and deployment, scope initiatives around measurable outcomes, build the skills AI cannot replace, and stay accountable for what ships.",
+    url: "https://www.solgulf.com/5-ways-project-managers-can-lead-in-saudi-arabias-year-of-ai/",
+    tags: ["Project Management", "Year of AI", "Saudi Arabia"],
+  },
+  {
     title: "Human-in-the-Loop Is Not a Checkbox",
     date: "February 5, 2026",
     platform: "LinkedIn",

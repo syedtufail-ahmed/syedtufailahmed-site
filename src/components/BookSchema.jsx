@@ -18,7 +18,7 @@ export default function BookSchema() {
       "name": "Notion Press",
       "url": "https://notionpress.com"
     },
-    "datePublished": "2024",
+    "datePublished": "2026-01",
     "inLanguage": "en",
     "bookFormat": "https://schema.org/EBook",
     "image": "https://www.syedtufailahmed.com/book.png",

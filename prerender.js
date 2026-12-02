@@ -46,8 +46,10 @@ async function prerender() {
         .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 
       if (titleTag) {
+        // The page supplies its own title, description, canonical, Open Graph and Twitter tags,
+        // so drop the home-page fallback block. Otherwise every page would carry two canonicals.
         finalHtml = finalHtml.replace(
-          /<title>Syed Tufail Ahmed \| AI Governance Leader.*?<\/title>/s,
+          /<!--fallback-seo-start-->[\s\S]*?<!--fallback-seo-end-->/,
           ""
         );
       }

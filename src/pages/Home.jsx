@@ -2,337 +2,303 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import PersonSchema from "../components/PersonSchema";
 import BookSchema from "../components/BookSchema";
+import UpcomingBookSchema from "../components/UpcomingBookSchema";
+import FAQSchema from "../components/FAQSchema";
+import WebSiteSchema from "../components/WebSiteSchema";
+import { faqs } from "../data/faqs";
+
+const SITE = "https://www.syedtufailahmed.com";
+const TITLE = "Syed Tufail Ahmed | AI Governance Strategist, Author and Keynote Speaker";
+const DESCRIPTION =
+  "Syed Tufail Ahmed is an AI governance strategist and author in Riyadh, Saudi Arabia, ranked #14 on the Thinkers360 Top 50 AI Governance leaders 2026. Author of Human in the Loop.";
+
+const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
+const BETA = "mailto:syed@syedtufailahmed.com?subject=Beta%20Reader%20Programme&body=Hello%20Syed%2C%20I%27d%20like%20to%20join%20the%20Beta%20Reader%20Programme%20for%20Leading%20Your%20First%20AI%20Project.";
+
+const recognition = [
+  { num: "#14", label: "Top 50 Global Thought Leaders on AI Governance 2026", src: "Thinkers360 · 29 Nov 2026" },
+  { num: "Top 10", label: "AI Ethics", src: "Thinkers360 · Jan 2026" },
+  { num: "#1", label: "AI Governance and Policy, Saudi Arabia", src: "Favikon · Jun 2026" },
+  { num: "#10", label: "AI Safety and Tech Ethics, worldwide", src: "Favikon · Jun 2026" },
+];
+
+const career = [
+  { org: "Ministry of Culture, KSA", role: "Senior Program Manager, embedded through SOL Gulf, where he also heads the PMCoE", period: "2023 to present" },
+  { org: "Rozgarkart", role: "Technology Manager", period: "2021 to 2023" },
+  { org: "IQVIA", role: "Product Release Manager", period: "2018 to 2021" },
+  { org: "ITC Infotech", role: "IT Project Manager", period: "2015 to 2018" },
+  { org: "National Commercial Bank", role: "Project Manager", period: "2008 to 2014" },
+];
+
+const keynotes = [
+  { title: "Human in the Loop", meta: "Flagship · 45 to 60 min" },
+  { title: "AI Governance as Competitive Advantage", meta: "30 to 45 min" },
+  { title: "Vision 2030 and Sovereign AI", meta: "30 to 45 min" },
+  { title: "The Ethics of Healthcare AI", meta: "30 to 45 min" },
+];
+
+const writing = [
+  { type: "Newsletter", title: "Human in the Loop", meta: "Monthly", href: "https://www.linkedin.com/newsletters/human-in-the-loop-7425167651922165761/" },
+  { type: "Latest edition", title: "The Dashboard Dilemma", meta: "Read the latest issue →", cta: true, href: "https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf" },
+  { type: "SOLGulf", title: "5 Ways Project Managers Can Lead in Saudi Arabia's Year of AI", meta: "SOLGulf blog · Jul 2026", href: "https://www.solgulf.com/5-ways-project-managers-can-lead-in-saudi-arabias-year-of-ai/" },
+  { type: "Under review", title: "Responsible AI in Healthcare", meta: "npj Digital Medicine · 2026", to: "/writing" },
+  { type: "Article", title: "Human-in-the-Loop Is Not a Checkbox", meta: "LinkedIn · Feb 2026", href: "https://www.linkedin.com/pulse/human-in-the-loop-checkbox-syed-tufail-ahmed-yqbpf" },
+];
+
+function WritingRow({ w }) {
+  const inner = (
+    <>
+      <span className="t">{w.type}</span>
+      <span className="n">{w.title}</span>
+      <span className={"m" + (w.cta ? " cta" : "")}>{w.meta}</span>
+    </>
+  );
+  return (
+    <li className="bn-row" style={{ listStyle: "none" }}>
+      {w.to ? (
+        <Link to={w.to} className="bn-wrow">{inner}</Link>
+      ) : (
+        <a href={w.href} target="_blank" rel="noopener noreferrer" className="bn-wrow">{inner}</a>
+      )}
+    </li>
+  );
+}
 
 export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Syed Tufail Ahmed | AI Governance Leader, Author & Keynote Speaker</title>
-        <meta
-          name="description"
-          content="Syed Tufail Ahmed is an AI Governance and Digital Transformation Leader based in Riyadh, Saudi Arabia. Ranked #1 in AI Governance & Policy and #1 in AI Safety & Tech Ethics in Saudi Arabia by Favikon. Thinkers360 Top 25 AI Governance, author of Human in the Loop, and keynote speaker at ICQAMM 2026."
-        />
-        <link rel="canonical" href="https://www.syedtufailahmed.com/" />
+        <title>{TITLE}</title>
+        <meta name="description" content={DESCRIPTION} />
+        <link rel="canonical" href={`${SITE}/`} />
         <link rel="icon" href="/favicon.ico" />
-        <meta name="robots" content="index, follow" />
-        <meta name="keywords" content="Syed Tufail Ahmed, AI governance, AI ethics, human in the loop, keynote speaker Saudi Arabia, Vision 2030 AI, digital transformation Riyadh, AI governance researcher, Ministry of Culture Saudi Arabia" />
-
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Syed Tufail Ahmed | AI Governance Leader, Author & Keynote Speaker" />
-        <meta property="og:description" content="AI Governance · AI Ethics · Human-in-the-Loop · Vision 2030 · Riyadh, KSA" />
-        <meta property="og:image" content="https://www.syedtufailahmed.com/og/home.png" />
-        <meta property="og:url" content="https://www.syedtufailahmed.com/" />
+        <meta property="og:site_name" content="Syed Tufail Ahmed" />
+        <meta property="og:title" content={TITLE} />
+        <meta property="og:description" content={DESCRIPTION} />
+        <meta property="og:image" content={`${SITE}/og/home.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Syed Tufail Ahmed — AI Governance Leader and Author" />
-
+        <meta property="og:image:alt" content="Syed Tufail Ahmed, AI governance strategist, author and keynote speaker" />
+        <meta property="og:url" content={`${SITE}/`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content="https://www.syedtufailahmed.com/" />
-        <meta name="twitter:title" content="Syed Tufail Ahmed | AI Governance Leader, Author & Keynote Speaker" />
-        <meta name="twitter:description" content="AI Governance · AI Ethics · Human-in-the-Loop · Vision 2030 · Riyadh, KSA" />
-        <meta name="twitter:image" content="https://www.syedtufailahmed.com/og/home.png" />
+        <meta name="twitter:title" content={TITLE} />
+        <meta name="twitter:description" content={DESCRIPTION} />
+        <meta name="twitter:image" content={`${SITE}/og/home.png`} />
       </Helmet>
-
       <PersonSchema />
       <BookSchema />
+      <UpcomingBookSchema />
+      <WebSiteSchema />
+      <FAQSchema />
 
-      {/* ── HERO ── */}
-      <section className="hero">
-        <div className="hero-grid">
-          <div className="hero-left">
-            <p className="hero-eyebrow">
-              AI &amp; Digital Transformation Leader · Author · Keynote Speaker · Riyadh, KSA
+      {/* HERO */}
+      <section className="bn-hero">
+        <span className="bn-eyebrow">AI governance · Author · Keynote speaker</span>
+        <h1>
+          Staying human in an age of <span>intelligent machines.</span>
+        </h1>
+        <p className="bn-hero-sub">
+          I help public-sector and enterprise leaders decide where AI can support a decision, when a person must step in, and who remains accountable.
+        </p>
+        <div className="bn-hero-cta">
+          <Link to="/speaking" className="bn-pill bn-pill--orange">Invite me to speak</Link>
+          <Link to="/book" className="bn-pill bn-pill--outline">Explore my books</Link>
+        </div>
+      </section>
+
+      <section className="bn-bento">
+        <div className="bn-card bn-card--navy bn-intro">
+          <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+            <span className="bn-eyebrow bn-eyebrow--light">About the strategist</span>
+            <h2>Governance first.<br /><span>Humans always.</span></h2>
+            <p>
+              Head of the Project Management Centre of Excellence at the Ministry of Culture, Global Ambassador for the Global Council for Responsible AI, and author of <em>Human in the Loop</em>.
             </p>
-            <h1 className="hero-name">
-              Staying Human in an Age of Intelligent Machines.
-            </h1>
-            <p className="hero-subhead">
-              I help organizations and nations harness AI without losing what makes them human.
-            </p>
-            <blockquote className="hero-quote">
-              The most dangerous AI isn't the one that fails.
-              <br />
-              <span>It's the one we stopped questioning.</span>
-            </blockquote>
-            <div className="hero-actions">
-              <Link to="/speaking" className="btn btn-primary">
-                Invite Me to Speak →
-              </Link>
-              <a
-                href="https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-ghost"
-              >
-                Read the Book →
-              </a>
+            <div className="bn-actions" style={{ marginTop: 6 }}>
+              <Link to="/about" className="bn-pill bn-pill--orange">More about me →</Link>
+              <Link to="/speaking" className="bn-pill bn-pill--white">See keynotes →</Link>
             </div>
           </div>
-          <div className="hero-right">
-            <div className="hero-photo-wrap">
-              <img
-                className="hero-photo"
-                src="/profilephoto-round.png"
-                alt="Syed Tufail Ahmed — AI Governance Leader and Author"
-                width="300"
-                height="300"
-                loading="eager"
-                decoding="async"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── CREDIBILITY BAR ── */}
-      <section className="cred-bar">
-        <div className="cred-bar-inner">
-          <div className="cred-item">
-            <span className="cred-rank">Top 25</span>
-            <span className="cred-label">AI Governance · Thinkers360</span>
-          </div>
-          <div className="cred-divider" />
-          <div className="cred-item">
-            <span className="cred-rank">Top 10</span>
-            <span className="cred-label">AI Ethics · Thinkers360</span>
-          </div>
-          <div className="cred-divider" />
-          <div className="cred-item">
-            <span className="cred-rank">#1</span>
-            <span className="cred-label">AI Governance &amp; Policy · KSA · Favikon</span>
-          </div>
-          <div className="cred-divider" />
-          <div className="cred-item">
-            <span className="cred-rank">#1</span>
-            <span className="cred-label">AI Safety &amp; Tech Ethics · KSA · Favikon</span>
-          </div>
-          <div className="cred-divider" />
-          <div className="cred-item">
-            <span className="cred-rank">10,300+</span>
-            <span className="cred-label">LinkedIn Followers</span>
-          </div>
-        </div>
-      </section>
-
-      {/* ── ABOUT TEASER ── */}
-      <section className="home-section">
-        <div className="home-section-inner">
-          <p className="section-eyebrow">About</p>
-          <h2 className="section-heading">
-            The Philosopher. The Guardian.<br />The Bridge-Builder.
-          </h2>
-          <p className="section-body">
-            I stand at a rare intersection: the technical precision of 20+ years
-            building enterprise AI, and the philosophical conviction that technology
-            must answer to human values — not the other way around.
-          </p>
-          <p className="section-body">
-            I currently serve as <strong>Senior Program Manager at the Ministry of Culture, Saudi Arabia</strong> and <strong>Head of PMCoE at SOL Gulf</strong> — leading complex digital transformation programs directly within the Vision 2030 ecosystem.
-          </p>
-          <p className="section-body">
-            My question, in every boardroom and keynote:{" "}
-            <em>Are we building AI that serves humanity — or slowly becoming servants of the machines we built?</em>
-          </p>
-          <Link to="/about" className="section-link">Learn More →</Link>
-        </div>
-      </section>
-
-      {/* ── CAREER SNAPSHOT ── */}
-      <section className="home-section home-section--alt">
-        <div className="home-section-inner">
-          <p className="section-eyebrow">Career</p>
-          <h2 className="section-heading">20+ years. Two continents. One throughline.</h2>
-          <p className="section-body">
-            From banking modernisation at NCB Jeddah to healthcare AI at IQVIA, from scaling
-            an AI-powered HR-tech platform to leading national digital programs at the Saudi
-            Ministry of Culture — every role has moved toward one question: how do we keep
-            humans genuinely in control as systems grow more capable?
-          </p>
-          <div className="home-career-grid">
-            {[
-              { org: "Ministry of Culture, KSA", role: "Senior Program Manager", period: "2023 – Present" },
-              { org: "SOL Gulf", role: "Head PMCoE", period: "2023 – Present" },
-              { org: "Rozgarkart", role: "Technology Manager", period: "2021 – 2023" },
-              { org: "IQVIA", role: "Product Release Manager", period: "2018 – 2021" },
-              { org: "ITC Infotech", role: "IT Project Manager", period: "2015 – 2018" },
-              { org: "National Commercial Bank", role: "Project Manager", period: "2008 – 2014" },
-            ].map((c) => (
-              <div key={c.org} className="home-career-item">
-                <p className="home-career-org">{c.org}</p>
-                <p className="home-career-role">{c.role}</p>
-                <p className="home-career-period">{c.period}</p>
+          <div className="bn-bookmini">
+            <div className="bn-bookmini-row">
+              <img src="/img/leading-your-first-ai-project-cover.webp" alt="Cover of Leading Your First AI Project" width="84" height="126" loading="lazy" decoding="async" />
+              <div>
+                <span className="bn-eyebrow bn-eyebrow--light" style={{ fontSize: 11 }}>Upcoming book · 2026</span>
+                <span className="bn-bookmini-title">Leading Your First AI Project</span>
+                <span className="bn-bookmini-sub">12 decisions from pilot to production</span>
               </div>
-            ))}
+            </div>
+            <a href={BETA} className="bn-pill bn-pill--white" style={{ alignSelf: "flex-start", fontSize: 13.5, padding: "11px 20px" }}>
+              Join the Beta Reader Programme →
+            </a>
           </div>
-          <Link to="/about" className="section-link">Full Career History →</Link>
+        </div>
+        <div className="bn-portrait">
+          <img
+            src="/img/syed-ministry-of-culture.webp"
+            alt="Syed Tufail Ahmed, AI governance strategist, standing in the Ministry of Culture building in Riyadh"
+            width="685"
+            height="913"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <div className="bn-portrait-cap"><span>Syed Tufail Ahmed · Riyadh</span></div>
         </div>
       </section>
 
-      {/* ── SPEAKING TEASER ── */}
-      <section className="home-section">
-        <div className="home-section-inner">
-          <p className="section-eyebrow">Speaking</p>
-          <h2 className="section-heading">
-            Keynotes That Make Leaders Think Differently.
-          </h2>
-          <p className="section-body">
-            I don't come to your conference to tell your audience that AI is
-            exciting. I come to ask the questions that don't fit in a product
-            demo — and leave your audience with frameworks they'll still be
-            using six months later.
-          </p>
-          <p className="section-body">
-            Most recently, I delivered the keynote at <strong>ICQAMM 2026</strong>, the
-            International Conference on Quantum, AI and Multidisciplinary Management in
-            Nellore, India, and was honoured with an award by the organisers.
-          </p>
-          <div className="keynote-grid">
-            {[
-              { num: "01", title: "Human in the Loop", meta: "Flagship · 45–60 min" },
-              { num: "02", title: "AI Governance as Competitive Advantage", meta: "30–45 min" },
-              { num: "03", title: "Vision 2030 & Sovereign AI", meta: "30–45 min" },
-              { num: "04", title: "The Ethics of Healthcare AI", meta: "30–45 min" },
-            ].map((k) => (
-              <div key={k.num} className="keynote-card">
-                <span className="keynote-num">{k.num}</span>
-                <div>
-                  <p className="keynote-title">{k.title}</p>
-                  <p className="keynote-meta">{k.meta}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-          <Link to="/speaking" className="section-link">Book a Keynote →</Link>
-        </div>
-      </section>
-
-      {/* ── BOOK TEASER ── */}
-      <section className="book-preview">
-        <div className="book-grid">
-          <div className="book-cover">
-            <img
-              src="/book.png"
-              alt="Human in the Loop — book by Syed Tufail Ahmed"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div className="book-info">
-            <p className="book-eyebrow">Authored Book</p>
-            <h2 className="book-title">Human in the Loop</h2>
-            <p className="book-subtitle">
-              Reclaiming Human Authority in an Age of Intelligent Systems
-            </p>
-            <p className="book-description">
-              This is not a book about slowing down AI. It's a blueprint for the
-              leaders, organizations, and nations who believe that technology should
-              amplify human potential — not replace it.
-            </p>
-            <p className="book-description" style={{fontSize: "0.9rem", color: "var(--text-muted)"}}>
-              🏆 Listed among the <a href="https://www.thinkers360.com/25-best-agentic-ai-books-written-by-thinkers360-experts/" target="_blank" rel="noopener noreferrer" style={{color: "inherit", textDecoration: "underline"}}>25 Best Agentic AI Books</a> by Thinkers360 Experts
-            </p>
-            <blockquote className="book-quote">
-              "AI can process a million data points. But only a human can decide what they mean."
-            </blockquote>
-            <div className="book-actions">
-              <a
-                href="https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
-                Get the Book on Amazon →
-              </a>
-              <Link to="/book" className="btn btn-ghost">Learn More</Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── WRITING & RESEARCH TEASER ── */}
-      <section className="home-section home-section--alt">
-        <div className="home-section-inner">
-          <p className="section-eyebrow">Writing & Research</p>
-          <h2 className="section-heading">
-            A newsletter. Peer-reviewed papers. Essays.
-          </h2>
-          <p className="section-body">
-            The <em>Human in the Loop</em> newsletter reaches 2,128 subscribers monthly.
-            Alongside it: five research papers — including two currently under peer review at
-            <em> npj Digital Medicine</em> (Nature Portfolio) and <em>AI &amp; Society</em> (Springer) —
-            plus LinkedIn articles and long-form essays.
-          </p>
-
-          <div className="home-writing-grid">
-            <div className="home-writing-card">
-              <p className="home-writing-type">Newsletter</p>
-              <p className="home-writing-title">Human in the Loop</p>
-              <p className="home-writing-meta">2,128 subscribers · Monthly · LinkedIn</p>
-              <a
-                href="https://www.linkedin.com/newsletters/human-in-the-loop-7425167651922165761/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="home-writing-link"
-              >
-                Subscribe →
-              </a>
-            </div>
-
-            <div className="home-writing-card">
-              <p className="home-writing-type">Latest Edition</p>
-              <p className="home-writing-title">The Dashboard Dilemma</p>
-              <p className="home-writing-meta">When Visibility Replaces Accountability</p>
-              <a
-                href="https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="home-writing-link"
-              >
-                Read →
-              </a>
-            </div>
-
-            <div className="home-writing-card">
-              <p className="home-writing-type">Under Review · npj Digital Medicine</p>
-              <p className="home-writing-title">Responsible AI in Healthcare</p>
-              <p className="home-writing-meta">Nature Portfolio · Perspective · 2026</p>
-              <Link to="/writing" className="home-writing-link">View all papers →</Link>
-            </div>
-
-            <div className="home-writing-card">
-              <p className="home-writing-type">Article</p>
-              <p className="home-writing-title">Human-in-the-Loop Is Not a Checkbox</p>
-              <p className="home-writing-meta">LinkedIn · February 2026</p>
-              <a
-                href="https://www.linkedin.com/pulse/human-in-the-loop-checkbox-syed-tufail-ahmed-yqbpf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="home-writing-link"
-              >
-                Read →
-              </a>
-            </div>
-          </div>
-
-          <Link to="/writing" className="section-link">All Writing & Research →</Link>
-        </div>
-      </section>
-
-      {/* ── CLOSING CTA ── */}
-      <section className="home-cta">
-        <div className="home-cta-inner">
-          <p className="home-cta-quote">
-            "AI should scale human judgment, not substitute it."
-          </p>
-          <p className="home-cta-attr">— Syed Tufail Ahmed</p>
-          <div className="home-cta-actions">
-            <Link to="/speaking" className="btn btn-primary">
-              Invite Me to Speak →
+      {/* PROOF */}
+      <section className="bn-proof" aria-label="Independent recognition">
+        <span className="bn-eyebrow bn-eyebrow--grey">Independently recognised</span>
+        <div className="bn-proof-grid">
+          {recognition.map((r) => (
+            <Link key={r.label} to="/executive-credentials" className="bn-proof-item">
+              <span className="bn-proof-num">{r.num}</span>
+              <span>
+                <span className="bn-proof-label">{r.label}</span>
+                <span className="bn-proof-src">{r.src}</span>
+              </span>
             </Link>
-            <Link to="/about" className="btn btn-ghost">
-              About Syed →
-            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* ABOUT + SPEAKING + BOOKS + WRITING */}
+      <section className="bn-section bn-grid" id="about">
+        <div className="bn-card bn-card--white bn-s7">
+          <span className="bn-eyebrow">About</span>
+          <h2 className="bn-h2">Who is Syed Tufail Ahmed?</h2>
+          <p className="bn-lead">
+            Syed Tufail Ahmed is an AI governance strategist, author and Senior Program Manager based in Riyadh, Saudi Arabia. He heads the Project Management Centre of Excellence at the Ministry of Culture, embedded through SOL Gulf.
+          </p>
+          <p>
+            Twenty years of building enterprise systems left him with one question that now organizes his work: how do we keep humans genuinely in control as systems grow more capable? He is Global Ambassador for the Global Council for Responsible AI and the Responsible AI Governance Network, representing Saudi Arabia.
+          </p>
+          <p className="bn-quote">AI should scale human judgment, not substitute it.</p>
+        </div>
+
+        <div className="bn-card bn-card--alt bn-s5" style={{ gap: 6 }}>
+          <span className="bn-eyebrow bn-eyebrow--grey" style={{ marginBottom: 10 }}>Career</span>
+          <ul className="bn-rows" style={{ margin: 0, padding: 0 }}>
+            {career.map((c) => (
+              <li key={c.org} className="bn-row bn-career" style={{ listStyle: "none" }}>
+                <strong>{c.org}</strong>
+                <span>{c.role} · {c.period}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="bn-card bn-card--navy bn-s8" id="speaking">
+          <span className="bn-eyebrow bn-eyebrow--light">Speaking</span>
+          <h2 className="bn-h2" style={{ color: "#f9f6ed" }}>
+            Keynotes that make leaders <span className="bn-grey">think differently.</span>
+          </h2>
+          <ul className="bn-rows" style={{ margin: "6px 0 0", padding: 0 }}>
+            {keynotes.map((k) => (
+              <li key={k.title} className="bn-row bn-keynote" style={{ listStyle: "none" }}>
+                <strong>{k.title}</strong>
+                <span>{k.meta}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="bn-actions" style={{ marginTop: 8 }}>
+            <Link to="/speaking" className="bn-pill bn-pill--orange">Invite me to speak →</Link>
+            <a href="/Tufail_Ahmed_Executive_Dossier.pdf" className="bn-pill bn-pill--white">Executive dossier →</a>
           </div>
+        </div>
+
+        <div className="bn-photo-card bn-s4">
+          <img
+            src="/img/syed-responsible-ai-keynote.webp"
+            alt="Syed Tufail Ahmed speaking at a Responsible AI Leadership event"
+            width="608"
+            height="913"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <span className="bn-eyebrow">Most recent</span>
+            <h3>Keynote speaker and award recipient, ICQAMM 2026</h3>
+            <p>International Conference on Quantum, AI and Multidisciplinary Management, Nellore, India, August 2026.</p>
+          </div>
+        </div>
+
+        <div className="bn-card bn-card--white bn-excerpt bn-s12">
+          <div>
+            <span className="bn-eyebrow">From the field guide · Chapter 10</span>
+            <h2>Would you approve an AI pilot that saved 8% against a 10% target?</h2>
+          </div>
+          <div>
+            <p style={{ fontSize: 16, color: "var(--bn-navy)" }}>
+              The signed criterion required at least 10% less active handling time. The tested workflow finished in 230 minutes against a 250-minute baseline, a five-minute gap, and the sponsor asks whether that is close enough.
+            </p>
+            <p className="bn-quote">We can call it close. We can&apos;t call it passed.</p>
+            <span style={{ fontSize: 13, color: "#5b6b7c" }}>
+              A fictional case from the book, and the kind of decision my keynotes put to the room.
+            </span>
+          </div>
+        </div>
+
+        <div className="bn-card bn-card--white bn-books bn-s12" id="books">
+          <div className="bn-book">
+            <img src="/book.png" alt="Cover of Human in the Loop by Syed Tufail Ahmed" width="140" height="210" loading="lazy" decoding="async" />
+            <div>
+              <span className="bn-eyebrow">Published · January 2026</span>
+              <h3>Human in the Loop</h3>
+              <span className="bn-sub">Reclaiming Human Authority in an Age of Intelligent Systems</span>
+              <p>Listed among the 25 Best Agentic AI Books by Thinkers360 Experts.</p>
+              <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Get it on Amazon →</a>
+            </div>
+          </div>
+          <div className="bn-book">
+            <img src="/img/leading-your-first-ai-project-cover.webp" alt="Cover of Leading Your First AI Project by Syed Tufail Ahmed" width="140" height="210" loading="lazy" decoding="async" />
+            <div>
+              <span className="bn-eyebrow">Upcoming · First edition 2026</span>
+              <h3>Leading Your First AI Project</h3>
+              <span className="bn-sub">A Field Guide to 12 Decisions from Pilot to Production</span>
+              <p>Twelve decisions in four parts: understand the assignment, plan the project, build and test, launch and hand over.</p>
+              <a href={BETA} className="bn-pill bn-pill--navy">Join the Beta Reader Programme →</a>
+            </div>
+          </div>
+        </div>
+
+        <div className="bn-card bn-card--alt bn-writing bn-s12" id="writing">
+          <div>
+            <span className="bn-eyebrow">Writing</span>
+            <h2 className="bn-h2 bn-h2--sm">Research and essays.</h2>
+            <p style={{ fontSize: 15 }}>Two papers are under review at Nature Portfolio and Springer. Each is labelled with its actual status.</p>
+            <div className="bn-subs">
+              <strong>2,270<span>.</span></strong>
+              <span style={{ fontSize: 14 }}>readers subscribe to the Human in the Loop newsletter, published monthly.</span>
+              <a href="https://www.linkedin.com/newsletters/human-in-the-loop-7425167651922165761/" target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Subscribe →</a>
+            </div>
+          </div>
+          <div>
+            <ul className="bn-rows" style={{ margin: 0, padding: 0 }}>
+              {writing.map((w) => (
+                <WritingRow key={w.title} w={w} />
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="bn-faq" id="faq" aria-labelledby="faq-title">
+        <div className="bn-faq-intro">
+          <span className="bn-eyebrow">Quick answers</span>
+          <h2 className="bn-h2" id="faq-title">Questions people ask.</h2>
+        </div>
+        <div className="bn-faq-list">
+          {faqs.map((f) => (
+            <div key={f.q} className="bn-faq-item">
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </div>
+          ))}
         </div>
       </section>
     </>

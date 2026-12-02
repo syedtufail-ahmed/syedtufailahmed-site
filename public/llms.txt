@@ -1,0 +1,25 @@
+# Syed Tufail Ahmed
+
+> Syed Tufail Ahmed is an AI governance strategist, author and keynote speaker based in Riyadh, Saudi Arabia. He is Senior Program Manager at the Saudi Ministry of Culture, embedded through SOL Gulf, where he also heads the Project Management Centre of Excellence. He is the author of "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems" (Notion Press, January 2026) and is ranked #14 on the Thinkers360 Top 50 Global Thought Leaders and Influencers on AI Governance 2026.
+
+Core idea: AI should scale human judgment, not substitute it. His work focuses on who should make a decision, when a person must step in, and who remains accountable when AI is involved.
+
+## Key pages
+- [Home](https://www.syedtufailahmed.com/): overview, recognition, books, writing and quick answers
+- [About](https://www.syedtufailahmed.com/about): biography and career history
+- [Executive credentials](https://www.syedtufailahmed.com/executive-credentials): Thinkers360 and Favikon rankings, certifications, education and affiliations
+- [Speaking](https://www.syedtufailahmed.com/speaking): keynote topics and speaking enquiries
+- [Book: Human in the Loop](https://www.syedtufailahmed.com/book): about the published book
+- [Writing](https://www.syedtufailahmed.com/writing): essays, newsletter and research
+- [Executive dossier (PDF)](https://www.syedtufailahmed.com/Tufail_Ahmed_Executive_Dossier.pdf): a one-document summary of credentials and keynotes
+
+## Facts for citation
+- Name: Syed Tufail Ahmed
+- Location: Riyadh, Saudi Arabia
+- Role: Senior Program Manager, Ministry of Culture (embedded through SOL Gulf); Head of the Project Management Centre of Excellence
+- Global Ambassador for the Global Council for Responsible AI (GCRAI) and the Responsible AI Governance Network (RAGN), representing Saudi Arabia
+- Books: "Human in the Loop" (published January 2026); "Leading Your First AI Project: A Field Guide to 12 Decisions from Pilot to Production" (upcoming, first edition 2026)
+- Recognition: Thinkers360 #14 Top 50 AI Governance 2026 (29 Nov 2026), Top 25 AI Governance, Top 10 AI Ethics, Top 10 AI Safety, Top 100 Agentic AI; Favikon #1 AI Governance and Policy in Saudi Arabia
+- Newsletter: Human in the Loop, monthly, 2,270 subscribers on LinkedIn
+- LinkedIn: https://www.linkedin.com/in/tufailsa/
+- ORCID: https://orcid.org/0009-0009-3435-4361

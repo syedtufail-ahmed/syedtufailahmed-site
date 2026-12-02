@@ -179,6 +179,7 @@ export default function PersonSchema() {
       }
     ],
     "award": [
+      "#14 Top 50 Global Thought Leaders and Influencers on AI Governance 2026 — Thinkers360 (29 November 2026)",
       "Top 10 Thought Leader in AI Ethics — Thinkers360",
       "Top 25 Thought Leader in AI Governance — Thinkers360",
       "Top 10 Thought Leader in AI Safety — Thinkers360",
