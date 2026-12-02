@@ -87,6 +87,11 @@ const career = [
     org: "Ninestars Global",
     place: "Bengaluru",
   },
+  {
+    role: "Web Developer",
+    org: "Manipal eCommerce Limited (MeCOM)",
+    place: "Bengaluru",
+  },
 ];
 
 const education = [
