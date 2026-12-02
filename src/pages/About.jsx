@@ -92,13 +92,15 @@ const career = [
     role: "Web Developer",
     org: "Ninestars Global",
     place: "Bengaluru",
+    summary:
+      "Built web solutions for a major newspaper group, helping launch its e-paper website.",
   },
   {
     role: "Web Developer",
     org: "Manipal eCommerce Limited (MeCOM)",
     place: "Bengaluru",
     summary:
-      "Built web solutions for a major newspaper group, helping launch its e-paper website.",
+      "Developed websites for government organisations and companies.",
   },
 ];
 
