@@ -27,6 +27,7 @@ const employers = [
   "Echidna",
   "IQVIA",
   "ITC Infotech",
+  "Manipal eCommerce (MeCOM)",
   "Ministry of Culture, Saudi Arabia",
   "Mindtree (now LTM)",
   "Mphasis",
