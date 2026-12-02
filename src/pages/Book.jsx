@@ -1,13 +1,14 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import BookSchema from "../components/BookSchema";
+import UpcomingBookSchema from "../components/UpcomingBookSchema";
 
 const chapters = [
   {
     num: "01",
     title: "The Illusion of Full Automation",
     summary:
-      "Why greater automation doesn't mean greater accountability — and how diffused responsibility quietly erodes institutional trust.",
+      "Why greater automation doesn't mean greater accountability, and how diffused responsibility quietly erodes institutional trust.",
   },
   {
     num: "02",
@@ -25,13 +26,13 @@ const chapters = [
     num: "04",
     title: "AI Sovereignty & National Strategy",
     summary:
-      "How nations can build AI capability that reflects their values, culture, and long-term strategic interests — not just adopt technology built elsewhere.",
+      "How nations can build AI capability that reflects their values, culture, and long-term strategic interests, not just adopt technology built elsewhere.",
   },
   {
     num: "05",
     title: "Reclaiming Human Authority",
     summary:
-      "The future of AI belongs not to fully autonomous systems, but to thoughtfully governed ones that scale human judgment — not replace it.",
+      "The future of AI belongs not to fully autonomous systems, but to thoughtfully governed ones that scale human judgment, not replace it.",
   },
 ];
 
@@ -47,217 +48,185 @@ const quotes = [
   },
 ];
 
+const SITE = "https://www.syedtufailahmed.com";
+const TITLE = "Human in the Loop, Book by Syed Tufail Ahmed | AI Governance";
+const DESCRIPTION =
+  "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems, by Syed Tufail Ahmed. A blueprint for leaders building trustworthy, accountable AI. Published by Notion Press, January 2026. Listed among the 25 Best Agentic AI Books by Thinkers360 Experts.";
+const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
+const BETA = "mailto:syed@syedtufailahmed.com?subject=Beta%20Reader%20Programme&body=Hello%20Syed%2C%20I%27d%20like%20to%20join%20the%20Beta%20Reader%20Programme%20for%20Leading%20Your%20First%20AI%20Project.";
+
+const facts = [
+  { num: "Jan 2026", label: "published by Notion Press" },
+  { num: "76", label: "pages in the Notion Press edition" },
+  { num: "25 Best", label: "Agentic AI Books, Thinkers360 Experts" },
+  { num: "ISBN", label: "979-8902692775" },
+];
+
+const audience = [
+  { label: "Executive leaders", detail: "Building AI strategy and needing a governance framework that works at scale." },
+  { label: "Government and policy", detail: "Designing national AI programs that balance capability with sovereignty and accountability." },
+  { label: "Technology leaders", detail: "Deploying AI systems and facing the human and institutional side of the equation." },
+  { label: "Board members", detail: "Overseeing organisations where AI decisions carry regulatory, reputational and ethical weight." },
+];
+
 export default function Book() {
   return (
     <>
       <BookSchema />
-
+      <UpcomingBookSchema />
       <Helmet>
-        {/* ── Primary ── */}
-        <title>Human in the Loop — Book by Syed Tufail Ahmed | AI Governance</title>
-        <meta
-          name="description"
-          content="Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems — by Syed Tufail Ahmed. A blueprint for leaders building trustworthy, accountable AI. Published by Notion Press. Available on Amazon."
-        />
-        <link rel="canonical" href="https://www.syedtufailahmed.com/book" />
-        <meta
-          name="keywords"
-          content="Human in the Loop book, Syed Tufail Ahmed book, AI governance book, human-centered AI, AI accountability, responsible AI leadership, Notion Press AI book"
-        />
-        <meta name="robots" content="index, follow" />
-
-        {/* ── Open Graph ── */}
+        <title>{TITLE}</title>
+        <meta name="description" content={DESCRIPTION} />
+        <link rel="canonical" href={`${SITE}/book`} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta property="og:type" content="book" />
-        <meta property="og:title" content="Human in the Loop — Book by Syed Tufail Ahmed" />
-        <meta
-          property="og:description"
-          content="A blueprint for leaders who believe AI should scale human judgment, not replace it. Available on Amazon."
-        />
-        <meta property="og:url" content="https://www.syedtufailahmed.com/book" />
-        <meta property="og:image" content="https://www.syedtufailahmed.com/book.png" />
-        <meta property="og:image:width" content="800" />
-        <meta property="og:image:height" content="1000" />
-        <meta property="og:image:alt" content="Human in the Loop — book by Syed Tufail Ahmed" />
-        <meta property="book:author" content="https://www.syedtufailahmed.com" />
+        <meta property="og:site_name" content="Syed Tufail Ahmed" />
+        <meta property="og:title" content={TITLE} />
+        <meta property="og:description" content={DESCRIPTION} />
+        <meta property="og:url" content={`${SITE}/book`} />
+        <meta property="og:image" content={`${SITE}/book.png`} />
+        <meta property="og:image:width" content="421" />
+        <meta property="og:image:height" content="645" />
+        <meta property="og:image:alt" content="Cover of Human in the Loop by Syed Tufail Ahmed" />
+        <meta property="book:author" content={SITE} />
         <meta property="book:isbn" content="979-8902692775" />
-
-        {/* ── Twitter / X ── */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Human in the Loop — Book by Syed Tufail Ahmed" />
-        <meta
-          name="twitter:description"
-          content="A blueprint for leaders who believe AI should scale human judgment, not replace it."
-        />
-        <meta name="twitter:image" content="https://www.syedtufailahmed.com/book.png" />
+        <meta name="twitter:title" content={TITLE} />
+        <meta name="twitter:description" content={DESCRIPTION} />
+        <meta name="twitter:image" content={`${SITE}/book.png`} />
       </Helmet>
 
-      {/* ── HERO ── */}
-      <section className="book-page-hero">
-        <div className="book-page-hero-inner">
-
-          <div className="book-page-cover">
-            <img
-              src="/book.png"
-              alt="Human in the Loop — book by Syed Tufail Ahmed"
-              width="280"
-              height="360"
-              loading="eager"
-              decoding="async"
-            />
-          </div>
-
-          <div className="book-page-info">
-            <p className="section-eyebrow">Authored Book</p>
-            <h1 className="book-page-title">Human in the Loop</h1>
-            <p className="book-page-subtitle">
+      {/* HERO */}
+      <section className="bn-section bn-grid" style={{ paddingTop: 40 }}>
+        <div className="bn-card bn-card--navy bn-s7" style={{ justifyContent: "space-between", gap: 28 }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <span className="bn-eyebrow bn-eyebrow--light">Authored book</span>
+            <h1 className="bn-about-h1">Human in the Loop</h1>
+            <p style={{ fontFamily: "var(--bn-head)", fontWeight: 600, fontSize: 22, lineHeight: 1.3, color: "#f9f6ed" }}>
               Reclaiming Human Authority in an Age of Intelligent Systems
             </p>
-
-            <div className="book-meta-row">
-              <span className="book-meta-item"><span className="book-meta-label">Author</span> Syed Tufail Ahmed</span>
-              <span className="book-meta-divider">·</span>
-              <span className="book-meta-item"><span className="book-meta-label">Publisher</span> Notion Press</span>
-              <span className="book-meta-divider">·</span>
-              <span className="book-meta-item"><span className="book-meta-label">ISBN</span> 979-8902692775</span>
-            </div>
-
-            <p className="book-page-desc">
-              This is not a book about slowing down AI. It is a blueprint for the
-              leaders, organisations, and nations who believe that technology should
-              amplify human potential — not replace it. Drawing on 20+ years of
-              enterprise AI and public-sector transformation experience, it makes
-              the operational and philosophical case for keeping humans meaningfully
-              in control of consequential decisions.
+            <p className="bn-about-lead" style={{ fontSize: 17 }}>
+              This is not a book about slowing down AI. It is a blueprint for the leaders, organisations and nations who believe technology should amplify human potential, not replace it. It makes the operational and philosophical case for keeping humans meaningfully in control of consequential decisions.
             </p>
-
-            <div className="book-page-actions">
-              <a
-                href="https://www.amazon.com/dp/B0CZYQ2JNR"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
-                Get it on Amazon →
-              </a>
-              <Link to="/writing/human-in-the-loop" className="btn btn-ghost">
-                Read an excerpt →
-              </Link>
-            </div>
           </div>
-
+          <div className="bn-actions">
+            <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Get it on Amazon →</a>
+            <Link to="/writing/human-in-the-loop" className="bn-pill bn-pill--white">Read an excerpt →</Link>
+          </div>
+        </div>
+        <div className="bn-card bn-card--alt bn-s5 bn-coverstage">
+          <img
+            src="/img/human-in-the-loop-cover.webp"
+            alt="Cover of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems by Syed Tufail Ahmed"
+            width="421"
+            height="645"
+            loading="eager"
+            decoding="async"
+          />
         </div>
       </section>
 
-      {/* ── PULL QUOTES ── */}
-      <section className="book-quotes-bar">
-        <div className="book-quotes-inner">
-          {quotes.map((q, i) => (
-            <blockquote key={i} className="book-pull-quote">
-              "{q.text}"
-            </blockquote>
+      {/* FACTS */}
+      <section className="bn-proof" aria-label="Book details">
+        <div className="bn-proof-grid">
+          {facts.map((f) => (
+            <div key={f.label} className="bn-proof-item" style={{ flexDirection: "column", gap: 4 }}>
+              <span className="bn-proof-num" style={{ fontSize: 26 }}>{f.num}</span>
+              <span className="bn-proof-label">{f.label}</span>
+            </div>
           ))}
         </div>
       </section>
 
-      {/* ── WHAT IT'S ABOUT ── */}
-      <section className="book-about-section">
-        <div className="book-about-inner">
-          <p className="section-eyebrow">What the book argues</p>
-          <h2 className="book-section-heading">
-            AI that operates without human oversight isn't advanced.<br />
-            It's ungoverned.
-          </h2>
-
-          <p className="book-section-body">
-            As artificial intelligence embeds itself into decisions about finance,
-            healthcare, security, and governance, the question of accountability
-            becomes urgent. When an AI system makes a consequential decision —
-            or assists in one — who is responsible for the outcome?
-          </p>
-
-          <p className="book-section-body">
-            <em>Human in the Loop</em> argues that the answer cannot be "the
-            algorithm." It examines how organisations can scale AI capability while
-            keeping human judgment structurally embedded in the systems that matter
-            most — not as a limitation, but as a design principle that makes AI
-            more trustworthy, more adaptable, and ultimately more effective.
-          </p>
-
-          <p className="book-section-body">
-            The book is written for leaders who are past the hype — who are already
-            deploying AI and now face the harder questions: How do we govern this
-            responsibly? How do we preserve accountability at scale? How do we
-            build AI that our institutions, our people, and our citizens can trust?
-          </p>
+      {/* QUOTES */}
+      <section className="bn-section">
+        <div className="bn-quotes">
+          {quotes.map((q) => (
+            <figure key={q.text} className="bn-card bn-card--white bn-quotecard">
+              <blockquote className="bn-quote">{q.text}</blockquote>
+            </figure>
+          ))}
         </div>
       </section>
 
-      {/* ── CHAPTER OVERVIEW ── */}
-      <section className="book-chapters-section">
-        <div className="book-chapters-inner">
-          <p className="section-eyebrow">Inside the book</p>
-          <h2 className="book-section-heading">Core arguments, chapter by chapter.</h2>
+      {/* ARGUMENT */}
+      <section className="bn-section bn-grid">
+        <div className="bn-card bn-card--alt bn-s12 bn-argue">
+          <div>
+            <span className="bn-eyebrow bn-eyebrow--grey">What the book argues</span>
+            <h2 className="bn-h2">AI that operates without human oversight isn&apos;t advanced. <span className="bn-grey">It&apos;s ungoverned.</span></h2>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            <p>
+              As AI embeds itself into decisions about finance, healthcare, security and governance, accountability becomes urgent. When an AI system makes a consequential decision, or assists in one, who is responsible for the outcome?
+            </p>
+            <p>
+              <em>Human in the Loop</em> argues that the answer cannot be &ldquo;the algorithm.&rdquo; It shows how organisations can scale AI capability while keeping human judgment structurally embedded in the systems that matter most, as a design principle that makes AI more trustworthy, more adaptable and more effective.
+            </p>
+            <p>
+              It is written for leaders who are past the hype and already deploying AI, and now face the harder questions: how to govern it responsibly, preserve accountability at scale, and build AI that institutions, people and citizens can trust.
+            </p>
+          </div>
+        </div>
+      </section>
 
-          <div className="book-chapters-list">
+      {/* CHAPTERS */}
+      <section className="bn-section">
+        <div className="bn-card bn-card--white">
+          <span className="bn-eyebrow">Inside the book</span>
+          <h2 className="bn-h2 bn-h2--sm">Core arguments, chapter by chapter.</h2>
+          <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {chapters.map((c) => (
-              <div key={c.num} className="book-chapter-item">
-                <span className="book-chapter-num">{c.num}</span>
+              <li key={c.num} className="bn-row bn-chap" style={{ listStyle: "none" }}>
+                <span className="bn-chap-num">{c.num}</span>
                 <div>
-                  <p className="book-chapter-title">{c.title}</p>
-                  <p className="book-chapter-summary">{c.summary}</p>
+                  <strong>{c.title}</strong>
+                  <p>{c.summary}</p>
                 </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* AUDIENCE */}
+      <section className="bn-section">
+        <div className="bn-card bn-card--alt" style={{ gap: 24 }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            <span className="bn-eyebrow bn-eyebrow--grey">Who it&apos;s for</span>
+            <h2 className="bn-h2 bn-h2--sm">Written for decision-makers, not data scientists.</h2>
+          </div>
+          <div className="bn-focus bn-focus--4">
+            {audience.map((a) => (
+              <div key={a.label} className="bn-focus-item">
+                <strong>{a.label}</strong>
+                <span>{a.detail}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── WHO IT'S FOR ── */}
-      <section className="book-audience-section">
-        <div className="book-audience-inner">
-          <p className="section-eyebrow">Who it's for</p>
-          <h2 className="book-section-heading">Written for decision-makers, not data scientists.</h2>
-
-          <div className="book-audience-grid">
-            {[
-              { label: "Executive leaders", detail: "Building AI strategy and needing a governance framework that actually works at scale" },
-              { label: "Government & policy", detail: "Designing national AI programs that balance capability with sovereignty and accountability" },
-              { label: "Technology leaders", detail: "Deploying AI systems and grappling with the human and institutional side of the equation" },
-              { label: "Board members", detail: "Overseeing organisations where AI decisions carry regulatory, reputational, and ethical weight" },
-            ].map((a) => (
-              <div key={a.label} className="book-audience-card">
-                <p className="book-audience-label">{a.label}</p>
-                <p className="book-audience-detail">{a.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── CTA ── */}
-      <section className="book-cta-section">
-        <div className="book-cta-inner">
+      {/* NEXT BOOK */}
+      <section className="bn-section">
+        <div className="bn-card bn-card--navy bn-next">
           <img
-            src="/book.png"
-            alt="Human in the Loop"
-            className="book-cta-cover"
+            src="/img/leading-your-first-ai-project-cover.webp"
+            alt="Cover of Leading Your First AI Project by Syed Tufail Ahmed"
+            width="150"
+            height="225"
+            loading="lazy"
+            decoding="async"
           />
-          <h2 className="book-cta-heading">
-            "AI should scale human judgment, not substitute it."
-          </h2>
-          <p className="book-cta-attr">— Syed Tufail Ahmed</p>
-          <div className="book-cta-actions">
-            <a
-              href="https://www.amazon.com/dp/B0CZYQ2JNR"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Get it on Amazon →
-            </a>
-            <Link to="/about" className="btn btn-ghost">
-              About the Author →
-            </Link>
+          <div style={{ display: "flex", flexDirection: "column", gap: 12, flex: "1 1 320px" }}>
+            <span className="bn-eyebrow bn-eyebrow--light">Upcoming · first edition 2026</span>
+            <h2 className="bn-h2 bn-h2--sm" style={{ color: "#f9f6ed" }}>Leading Your First AI Project</h2>
+            <p style={{ color: "#d5dde6" }}>
+              A field guide to 12 decisions from pilot to production, in four parts: understand the assignment, plan the project, build and test, launch and hand over.
+            </p>
+            <div className="bn-actions">
+              <a href={BETA} className="bn-pill bn-pill--orange">Join the Beta Reader Programme →</a>
+            </div>
           </div>
         </div>
       </section>
