@@ -62,35 +62,10 @@ const career = [
   },
   {
     role: "Project Manager",
-    org: "Echidna",
-    place: "Bengaluru",
-  },
-  {
-    role: "Project Manager",
     org: "National Commercial Bank (now Saudi National Bank)",
     place: "Jeddah",
     summary:
       "Delivered online trading and digital banking platforms integrated with core financial systems, with risk frameworks for large banking modernisation programs.",
-  },
-  {
-    role: "Software Engineer",
-    org: "Mphasis",
-    place: "Bengaluru",
-  },
-  {
-    role: "Software Consultant",
-    org: "Mindtree (now LTM)",
-    place: "Bengaluru",
-  },
-  {
-    role: "Web Developer",
-    org: "Ninestars Global",
-    place: "Bengaluru",
-  },
-  {
-    role: "Web Developer",
-    org: "Manipal eCommerce Limited (MeCOM)",
-    place: "Bengaluru",
   },
 ];
 
@@ -102,6 +77,7 @@ const education = [
 ];
 
 const credentials = [
+  "Project Management Professional (PMP) · 2015",
   "PMI Certified Member",
   "Six Sigma Green Belt",
   "PMI Essentials: Seven AI Project Patterns",
@@ -257,7 +233,7 @@ export default function About() {
       <section className="bn-section">
         <div className="bn-card bn-card--white">
           <span className="bn-eyebrow">Career</span>
-          <h2 className="bn-h2 bn-h2--sm">Three countries, from banking to healthcare to government.</h2>
+          <h2 className="bn-h2 bn-h2--sm">Banking, healthcare and government, across three countries.</h2>
           <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
@@ -273,6 +249,10 @@ export default function About() {
               </li>
             ))}
           </ul>
+          <p style={{ fontSize: 14.5, color: "#5b6b7c", marginTop: 6 }}>
+            Earlier roles and the full career history are in my{" "}
+            <a href="/Tufail_Ahmed_Executive_Dossier.pdf" style={{ textDecoration: "underline" }}>executive dossier</a>.
+          </p>
         </div>
       </section>
 
