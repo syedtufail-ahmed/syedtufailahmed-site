@@ -64,6 +64,8 @@ const career = [
     role: "Project Manager",
     org: "Echidna",
     place: "Bengaluru",
+    summary:
+      "Project manager for the delivery of a new website and its re-platforming to the cloud for Sigma Beauty, a beauty company.",
   },
   {
     role: "Project Manager",
