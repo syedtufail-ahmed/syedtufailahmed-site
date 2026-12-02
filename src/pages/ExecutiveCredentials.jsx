@@ -196,7 +196,7 @@ export default function ExecutiveCredentials() {
           </div>
           <div>
             <span className="bn-eyebrow">Speaking</span>
-            <strong>Keynote, ICQAMM 2026</strong>
+            <strong>Keynote and award, ICQAMM 2026</strong>
             <p>Nellore, India, August 2026.</p>
           </div>
           <div>
