@@ -268,3 +268,10 @@ body:has(.bn) { background: #fbfaf7; }
 .bn-next img { width: 150px; height: auto; border-radius: 6px; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35); }
 @media (max-width: 980px) { .bn-quotes { grid-template-columns: 1fr; } .bn-focus--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bn-coverstage { min-height: 380px; } }
 @media (max-width: 640px) { .bn-focus--4 { grid-template-columns: 1fr; } .bn-chap { gap: 16px; } .bn-chap-num { flex-basis: 44px; font-size: 28px; } }
+
+/* ---------- employers strip ---------- */
+.bn-worked { padding: 36px 0 0; display: flex; flex-direction: column; gap: 14px; }
+.bn-worked-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; }
+.bn-worked-sub { font-size: 13px; color: #5b6b7c; }
+.bn-worked-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 10px; }
+.bn-worked-list li { font-family: var(--bn-head); font-weight: 600; font-size: 17px; color: var(--bn-navy); background: #fff; border: 1px solid var(--bn-line); border-radius: 999px; padding: 10px 20px; line-height: 1.2; }
