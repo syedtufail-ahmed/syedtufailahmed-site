@@ -53,6 +53,7 @@ const TITLE = "Human in the Loop, Book by Syed Tufail Ahmed | AI Governance";
 const DESCRIPTION =
   "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems, by Syed Tufail Ahmed. A blueprint for leaders building trustworthy, accountable AI. Published by Notion Press, January 2026. Listed among the 25 Best Agentic AI Books by Thinkers360 Experts.";
 const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
+const AMAZON_SA = "https://www.amazon.sa/-/en/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const BETA = "mailto:syed@syedtufailahmed.com?subject=Beta%20Reader%20Programme&body=Hello%20Syed%2C%20I%27d%20like%20to%20join%20the%20Beta%20Reader%20Programme%20for%20Leading%20Your%20First%20AI%20Project.";
 
 const facts = [
@@ -110,7 +111,8 @@ export default function Book() {
             </p>
           </div>
           <div className="bn-actions">
-            <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Get it on Amazon →</a>
+            <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Amazon.com →</a>
+            <a href={AMAZON_SA} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Amazon.sa (Saudi Arabia) →</a>
             <Link to="/writing/human-in-the-loop" className="bn-pill bn-pill--white">Read an excerpt →</Link>
           </div>
         </div>
