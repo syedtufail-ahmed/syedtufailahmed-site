@@ -254,7 +254,7 @@ export default function Home() {
           />
           <div>
             <span className="bn-eyebrow">Most recent</span>
-            <h3>Keynote speaker and award recipient, ICQAMM 2026</h3>
+            <h3>Keynote speaker, ICQAMM 2026</h3>
             <p>International Conference on Quantum, AI and Multidisciplinary Management, Nellore, India, August 2026.</p>
           </div>
         </div>

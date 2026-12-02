@@ -82,7 +82,7 @@ const formats = [
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Speaking | Syed Tufail Ahmed, AI Governance Keynote Speaker";
 const DESCRIPTION =
-  "Invite Syed Tufail Ahmed to speak at your conference or event. Keynotes on AI governance, human-in-the-loop systems, Vision 2030 and responsible AI. Keynote speaker and award recipient at ICQAMM 2026 and speaker at Expo 2020 Dubai. Available across the Middle East, South Asia and North America, and virtually worldwide.";
+  "Invite Syed Tufail Ahmed to speak at your conference or event. Keynotes on AI governance, human-in-the-loop systems, Vision 2030 and responsible AI. Keynote speaker at ICQAMM 2026 and speaker at Expo 2020 Dubai. Available across the Middle East, South Asia and North America, and virtually worldwide.";
 const INQUIRY = "mailto:syed@syedtufailahmed.com?subject=Speaking%20Inquiry";
 
 const facts = [
@@ -94,9 +94,9 @@ const facts = [
 
 const engagements = [
   {
-    title: "ICQAMM 2026: Keynote Speaker and Award Recipient",
+    title: "ICQAMM 2026: Keynote Speaker",
     meta: "10 to 11 August 2026 · Audisankara Deemed to be University, Nellore, India",
-    text: "Delivered the keynote at the International Conference on Quantum, AI and Multidisciplinary Management, hosted by Audisankara Deemed to be University and co-organized with Confab 360 Degree and INTI International University, Malaysia. The keynote, Governance by Design: Why AI Accountability Must Be Architected, Not Audited, was recognised with an award by the conference organisers.",
+    text: "Delivered the keynote at the International Conference on Quantum, AI and Multidisciplinary Management, hosted by Audisankara Deemed to be University and co-organized with Confab 360 Degree and INTI International University, Malaysia. The keynote, Governance by Design: Why AI Accountability Must Be Architected, Not Audited.",
   },
   {
     title: "UN Global Dialogue on AI Governance: Registered Participant",
