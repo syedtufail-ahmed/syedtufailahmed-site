@@ -23,6 +23,18 @@ const recognition = [
   { num: "#10", label: "AI Safety and Tech Ethics, worldwide", src: "Favikon · Jun 2026" },
 ];
 
+const employers = [
+  "Echidna",
+  "IQVIA",
+  "ITC Infotech",
+  "Ministry of Culture, Saudi Arabia",
+  "Mindtree (now LTM)",
+  "Mphasis",
+  "Rozgarkart",
+  "Saudi National Bank (formerly NCB)",
+  "SOL Gulf",
+];
+
 const career = [
   { org: "Ministry of Culture, KSA", role: "Senior Program Manager, embedded through SOL Gulf, where he also heads the PMCoE", period: "2023 to present" },
   { org: "Rozgarkart", role: "Technology Manager", period: "2021 to 2023" },
@@ -164,6 +176,19 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* WHERE I'VE WORKED */}
+      <section className="bn-worked" aria-label="Where I have worked">
+        <div className="bn-worked-head">
+          <span className="bn-eyebrow bn-eyebrow--grey">Where I&apos;ve worked</span>
+          <span className="bn-worked-sub">Saudi Arabia · India · United States</span>
+        </div>
+        <ul className="bn-worked-list">
+          {employers.map((e) => (
+            <li key={e}>{e}</li>
+          ))}
+        </ul>
       </section>
 
       {/* ABOUT + SPEAKING + BOOKS + WRITING */}

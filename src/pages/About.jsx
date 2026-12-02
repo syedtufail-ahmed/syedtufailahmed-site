@@ -237,7 +237,7 @@ export default function About() {
       <section className="bn-section">
         <div className="bn-card bn-card--white">
           <span className="bn-eyebrow">Career</span>
-          <h2 className="bn-h2 bn-h2--sm">Two countries, banking to healthcare to government.</h2>
+          <h2 className="bn-h2 bn-h2--sm">Three countries, from banking to healthcare to government.</h2>
           <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {career.map((c) => (
               <li key={c.org + c.role} className="bn-row bn-job" style={{ listStyle: "none" }}>
