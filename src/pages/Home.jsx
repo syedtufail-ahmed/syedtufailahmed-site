@@ -12,6 +12,7 @@ const TITLE = "Syed Tufail Ahmed | AI Governance Strategist, Author and Keynote 
 const DESCRIPTION =
   "Syed Tufail Ahmed is an AI governance strategist and author in Riyadh, Saudi Arabia, ranked #14 on the Thinkers360 Top 50 AI Governance leaders 2026. Author of Human in the Loop.";
 
+const AMAZON_SA = "https://www.amazon.sa/-/en/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const BETA = "mailto:syed@syedtufailahmed.com?subject=Beta%20Reader%20Programme&body=Hello%20Syed%2C%20I%27d%20like%20to%20join%20the%20Beta%20Reader%20Programme%20for%20Leading%20Your%20First%20AI%20Project.";
 
@@ -250,7 +251,11 @@ export default function Home() {
               <h3>Human in the Loop</h3>
               <span className="bn-sub">Reclaiming Human Authority in an Age of Intelligent Systems</span>
               <p>Listed among the 25 Best Agentic AI Books by Thinkers360 Experts.</p>
-              <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Get it on Amazon →</a>
+              <div className="bn-actions">
+                <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Buy now on Amazon.com →</a>
+                <a href={AMAZON_SA} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Buy now on Amazon.sa →</a>
+                <Link to="/writing/human-in-the-loop" className="bn-pill bn-pill--outline">Read now →</Link>
+              </div>
             </div>
           </div>
           <div className="bn-book">
