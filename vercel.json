@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/writing/human-in-the-loop",
+      "destination": "/writing/human-in-the-loop-ai-governance",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

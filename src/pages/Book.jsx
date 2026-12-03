@@ -49,9 +49,9 @@ const quotes = [
 ];
 
 const SITE = "https://www.syedtufailahmed.com";
-const TITLE = "Human in the Loop, Book by Syed Tufail Ahmed | AI Governance";
+const TITLE = "Human in the Loop by Syed Tufail Ahmed | AI Governance Book";
 const DESCRIPTION =
-  "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems, by Syed Tufail Ahmed. A blueprint for leaders building trustworthy, accountable AI. Published by Notion Press, January 2026. Listed among the 25 Best Agentic AI Books by Thinkers360 Experts.";
+  "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. A leader's blueprint for accountable AI. Notion Press, January 2026.";
 const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const AMAZON_SA = "https://www.amazon.sa/-/en/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const BETA = "mailto:syed@syedtufailahmed.com?subject=Beta%20Reader%20Programme&body=Hello%20Syed%2C%20I%27d%20like%20to%20join%20the%20Beta%20Reader%20Programme%20for%20Leading%20Your%20First%20AI%20Project.";

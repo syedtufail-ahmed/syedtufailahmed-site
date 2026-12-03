@@ -6,7 +6,7 @@ import Flag, { cityCodes } from "../components/bento/Flag.jsx";
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "About Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
 const DESCRIPTION =
-  "Syed Tufail Ahmed is a PMP-certified AI governance strategist, author and Senior Program Manager in Riyadh, Saudi Arabia. Head of the PMCoE at the Ministry of Culture via SOL Gulf, Global Ambassador for GCRAI and RAGN, and author of Human in the Loop.";
+  "PMP-certified AI governance strategist and author in Riyadh. Senior Program Manager at the Saudi Ministry of Culture and author of Human in the Loop.";
 
 const facts = [
   { num: "20+", label: "years delivering enterprise and public-sector programs" },
@@ -261,6 +261,12 @@ export default function About() {
           <p style={{ fontSize: 14.5, color: "#5b6b7c", marginTop: 6 }}>
             Earlier roles and the full career history are in my{" "}
             <a href="/Tufail_Ahmed_Executive_Dossier.pdf" style={{ textDecoration: "underline" }}>executive dossier</a>.
+          </p>
+          <p style={{ fontSize: 14.5, color: "#5b6b7c", marginTop: 6 }}>
+            Related guides:{" "}
+            <Link to="/responsible-ai-saudi-arabia" style={{ textDecoration: "underline" }}>responsible AI in Saudi Arabia</Link>,{" "}
+            <Link to="/ai-policy-saudi-arabia" style={{ textDecoration: "underline" }}>AI policy in Saudi Arabia</Link> and{" "}
+            <Link to="/ai-governance-and-ethics" style={{ textDecoration: "underline" }}>AI governance and ethics</Link>.
           </p>
         </div>
       </section>

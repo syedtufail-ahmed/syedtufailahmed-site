@@ -3,9 +3,9 @@
 export const topics = {
   "responsible-ai-saudi-arabia": {
     path: "/responsible-ai-saudi-arabia",
-    title: "Responsible AI in Saudi Arabia: A Practitioner's Guide | Syed Tufail Ahmed",
+    title: "Responsible AI in Saudi Arabia | Syed Tufail Ahmed",
     description:
-      "What responsible AI means in Saudi Arabia today: the Kingdom's AI ethics principles, the move toward supervision, and what organisations should put in place. By Syed Tufail Ahmed, Riyadh.",
+      "What responsible AI means in Saudi Arabia: national AI ethics principles, the move toward supervision, and the controls organisations should put in place.",
     eyebrow: "Responsible AI",
     h1: "Responsible AI in Saudi Arabia, in practice.",
     lead:
@@ -59,9 +59,9 @@ export const topics = {
 
   "ai-policy-saudi-arabia": {
     path: "/ai-policy-saudi-arabia",
-    title: "AI Policy in Saudi Arabia: Where It Stands and Where It Is Heading | Syed Tufail Ahmed",
+    title: "AI Policy in Saudi Arabia | Syed Tufail Ahmed",
     description:
-      "A plain-language guide to AI policy in Saudi Arabia: the national strategy, AI ethics principles, the draft Responsible AI Policy and what it means for organisations. By Syed Tufail Ahmed.",
+      "A plain guide to AI policy in Saudi Arabia: the national strategy, AI ethics principles, the draft Responsible AI Policy and what to do about it.",
     eyebrow: "AI policy",
     h1: "AI policy in Saudi Arabia: where it stands.",
     lead:
@@ -115,9 +115,9 @@ export const topics = {
 
   "ai-governance-and-ethics": {
     path: "/ai-governance-and-ethics",
-    title: "AI Governance and Ethics: From Principles to Architecture | Syed Tufail Ahmed",
+    title: "AI Governance and Ethics Explained | Syed Tufail Ahmed",
     description:
-      "What AI governance and AI ethics mean, how they differ, and how to turn principles into working controls using Governance by Design. By Syed Tufail Ahmed, AI governance strategist in Riyadh.",
+      "What AI governance and AI ethics mean, how they differ, and how Governance by Design turns principles into working controls.",
     eyebrow: "AI governance and ethics",
     h1: "AI governance and ethics: from principles to architecture.",
     lead:

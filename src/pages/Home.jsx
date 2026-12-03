@@ -9,9 +9,9 @@ import { faqs } from "../data/faqs";
 import Flag from "../components/bento/Flag.jsx";
 
 const SITE = "https://www.syedtufailahmed.com";
-const TITLE = "Syed Tufail Ahmed | AI Governance Strategist, Author and Keynote Speaker";
+const TITLE = "Syed Tufail Ahmed | AI Governance Strategist and Author";
 const DESCRIPTION =
-  "Syed Tufail Ahmed is an AI governance strategist and author in Riyadh, Saudi Arabia, ranked #14 on the Thinkers360 Top 50 AI Governance leaders 2026. Author of Human in the Loop.";
+  "AI governance strategist and author in Riyadh, Saudi Arabia. Ranked #14 on the Thinkers360 Top 50 AI Governance leaders 2026. Author of Human in the Loop.";
 
 const AMAZON_SA = "https://www.amazon.sa/-/en/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
@@ -322,6 +322,19 @@ export default function Home() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      {/* GUIDES */}
+      <section className="bn-section" aria-labelledby="guides-title">
+        <div className="bn-card bn-card--white bn-topic">
+          <span className="bn-eyebrow">Guides</span>
+          <h2 className="bn-h2 bn-h2--sm" id="guides-title">AI governance in Saudi Arabia, explained.</h2>
+          <ul className="bn-topic-links">
+            <li><Link to="/responsible-ai-saudi-arabia">Responsible AI in Saudi Arabia: what it means and what to put in place</Link></li>
+            <li><Link to="/ai-policy-saudi-arabia">AI policy in Saudi Arabia: where it stands and where it is heading</Link></li>
+            <li><Link to="/ai-governance-and-ethics">AI governance and ethics: from principles to architecture</Link></li>
+          </ul>
         </div>
       </section>
 

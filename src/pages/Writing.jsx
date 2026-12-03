@@ -281,7 +281,7 @@ const onSite = [
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Writing and Research | Syed Tufail Ahmed, AI Governance";
 const DESCRIPTION =
-  "The Human in the Loop newsletter, research papers and essays by Syed Tufail Ahmed on AI governance, human-in-the-loop systems, data localization and healthcare AI. Two papers are under review at npj Digital Medicine and AI & Society.";
+  "The Human in the Loop newsletter, research papers and essays on AI governance, human-in-the-loop systems and healthcare AI by Syed Tufail Ahmed.";
 
 const statusLabel = { under_review: "Under review", draft: "Draft", complete: "Completed", published: "Published" };
 
