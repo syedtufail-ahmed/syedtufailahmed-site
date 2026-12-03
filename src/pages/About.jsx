@@ -6,7 +6,7 @@ import Flag, { cityCodes } from "../components/bento/Flag.jsx";
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "About Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
 const DESCRIPTION =
-  "Syed Tufail Ahmed is an PMP-certified AI governance strategist, author and Senior Program Manager in Riyadh, Saudi Arabia. Head of the PMCoE at the Ministry of Culture via SOL Gulf, Global Ambassador for GCRAI and RAGN, and author of Human in the Loop.";
+  "Syed Tufail Ahmed is a PMP-certified AI governance strategist, author and Senior Program Manager in Riyadh, Saudi Arabia. Head of the PMCoE at the Ministry of Culture via SOL Gulf, Global Ambassador for GCRAI and RAGN, and author of Human in the Loop.";
 
 const facts = [
   { num: "20+", label: "years delivering enterprise and public-sector programs" },
