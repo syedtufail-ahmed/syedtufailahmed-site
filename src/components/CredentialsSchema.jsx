@@ -7,7 +7,7 @@ export default function CredentialsSchema() {
     "name": "Syed Tufail Ahmed",
     "url": "https://www.syedtufailahmed.com",
     "jobTitle": "AI Governance Leader | Author | Head, Project Management Centre of Excellence",
-    "description": "AI Governance Leader based in Riyadh, Saudi Arabia. Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, Certified Expert in AI Governance and AI. Favikon #1 AI Governance & Policy and #1 AI Safety & Tech Ethics in Saudi Arabia (June 2026), #11 AI Safety & Tech Ethics worldwide. Author of Human in the Loop, listed among 25 Best Agentic AI Books by Thinkers360 Experts. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). Keynote speaker and award recipient at ICQAMM 2026. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Global Ambassador, Responsible AI Governance Network (RAGN) and Global Council for Responsible AI (GCRAI).",
+    "description": "AI Governance Leader based in Riyadh, Saudi Arabia. Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, Certified Expert in AI Governance and AI. Favikon #1 AI Safety & Tech Ethics and #8 AI Governance & Policy in Saudi Arabia (December 2026), #11 AI Safety & Tech Ethics worldwide. Author of Human in the Loop, listed among 25 Best Agentic AI Books by Thinkers360 Experts. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). Keynote speaker and award recipient at ICQAMM 2026. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Global Ambassador, Responsible AI Governance Network (RAGN) and Global Council for Responsible AI (GCRAI).",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
@@ -102,7 +102,7 @@ export default function CredentialsSchema() {
       },
       {
         "@type": "EducationalOccupationalCredential",
-        "name": "#1 AI Governance & Policy Creator — Saudi Arabia",
+        "name": "#8 AI Governance & Policy Creator — Saudi Arabia",
         "credentialCategory": "Award",
         "recognizedBy": { "@type": "Organization", "name": "Favikon", "url": "https://www.favikon.com" }
       },
@@ -127,7 +127,7 @@ export default function CredentialsSchema() {
       "Top 100 Thought Leader in Agentic AI — Thinkers360",
       "Thinkers360 Certified Expert in AI Governance (June 2026)",
       "Thinkers360 Certified Expert in AI (June 2026)",
-      "#1 AI Governance & Policy — Saudi Arabia (Favikon, June 2026)",
+      "#8 AI Governance & Policy — Saudi Arabia (Favikon, December 2026)",
       "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, December 2026)",
       "#2 AI & ML Researchers — LinkedIn, Saudi Arabia (Favikon, June 2026)",
       "#11 AI Safety & Tech Ethics — LinkedIn Worldwide (Favikon, June 2026)",

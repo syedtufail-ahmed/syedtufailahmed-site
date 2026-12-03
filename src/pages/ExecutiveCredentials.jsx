@@ -5,13 +5,13 @@ import CredentialsSchema from "../components/CredentialsSchema";
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Executive Credentials | Syed Tufail Ahmed, AI Governance Strategist";
 const DESCRIPTION =
-  "Independent recognition for Syed Tufail Ahmed: #14 on the Thinkers360 Top 50 AI Governance leaders 2026, Thinkers360 Top 25 AI Governance and Top 10 AI Ethics, and #1 in Saudi Arabia for AI Governance and Policy on Favikon.";
+  "Independent recognition for Syed Tufail Ahmed: #14 on the Thinkers360 Top 50 AI Governance leaders 2026, Thinkers360 Top 25 AI Governance and Top 10 AI Ethics, and #1 in Saudi Arabia for AI Safety and Tech Ethics and #8 for AI Governance and Policy on Favikon.";
 
 const stats = [
   { num: "Top 25", label: "AI Governance · Thinkers360" },
   { num: "Top 10", label: "AI Ethics · Thinkers360" },
   { num: "Top 10", label: "AI Safety · Thinkers360" },
-  { num: "#1", label: "AI Governance and Policy, Saudi Arabia · Favikon" },
+  { num: "#8", label: "AI Governance and Policy, Saudi Arabia · Favikon" },
   { num: "#1", label: "AI Safety and Tech Ethics, Saudi Arabia · Favikon" },
   { num: "11,500+", label: "LinkedIn followers and connections" },
 ];
@@ -30,7 +30,7 @@ const certs = [
 ];
 
 const favikon = [
-  { rank: "#1", label: "AI Governance and Policy · Saudi Arabia" },
+  { rank: "#8", label: "AI Governance and Policy · Saudi Arabia" },
   { rank: "#1", label: "AI Safety and Tech Ethics · Saudi Arabia · confirmed 3 Dec 2026" },
   { rank: "#10", label: "AI Safety and Tech Ethics · Worldwide" },
   { rank: "#51", label: "AI Governance and Policy · Worldwide" },
