@@ -12,6 +12,94 @@ const newsletter = {
 
 const editions = [
   {
+    num: "",
+    title: "Why vendor-driven AI adoption creates accountability gaps in Saudi Arabia's public sector",
+    subtitle: "",
+    date: "",
+    description:
+      "Why vendor-driven AI adoption creates accountability gaps for government entities in Saudi Arabia's public sector.",
+    url: "https://www.linkedin.com/pulse/why-vendor-driven-ai-adoption-creates-accountability-gaps-ahmed-hjjue/",
+    tags: ["Public Sector AI", "Accountability", "Saudi Arabia"],
+    latest: true,
+  },
+  {
+    num: "",
+    title: "From AI Adoption to Accountability",
+    subtitle: "Saudi Arabia's Next Governance Challenge",
+    date: "",
+    description:
+      "Why the next phase of public-sector AI transformation must be built on accountability, not adoption alone.",
+    url: "https://www.linkedin.com/pulse/from-ai-adoption-accountability-saudi-arabias-next-governance-ahmed-jjire/",
+    tags: ["Public Sector AI", "Governance", "Saudi Arabia"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "When AI Can Act, Governance and Security Must Act Together",
+    subtitle: "",
+    date: "",
+    description:
+      "Why AI governance and AI security can no longer operate in silos.",
+    url: "https://www.linkedin.com/pulse/when-ai-can-act-governance-security-must-together-syed-tufail-ahmed-xxlmf/",
+    tags: ["AI Governance", "AI Security", "Human Oversight"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "AI Made the Change Plan Smarter. Adoption Still Depends on People.",
+    subtitle: "",
+    date: "",
+    description:
+      "AI can accelerate planning, communication and training, but lasting adoption still depends on people.",
+    url: "https://www.linkedin.com/pulse/ai-made-change-plan-smarter-adoption-still-depends-people-ahmed-17uef/",
+    tags: ["Change Management", "Adoption", "AI Governance"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "AI in Your Projects. On Your Terms.",
+    subtitle: "",
+    date: "",
+    description:
+      "AI-supported project management that stays transparent, governed and human-led.",
+    url: "https://www.linkedin.com/pulse/ai-your-projects-terms-syed-tufail-ahmed-hzcvf/",
+    tags: ["Project Management", "Human Authority", "AI Governance"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "From Project Manager to AI-Augmented Value Leader",
+    subtitle: "",
+    date: "",
+    description:
+      "How the project manager's role is changing as AI takes on more of the routine work.",
+    url: "https://www.linkedin.com/pulse/from-project-manager-ai-augmented-value-leader-syed-tufail-ahmed-lm1af/",
+    tags: ["Project Management", "AI Leadership", "Value"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "Why Can’t We Just Use Project Governance for AI?",
+    subtitle: "",
+    date: "",
+    description:
+      "Project governance is built for delivery. AI governance has to cover decisions as well.",
+    url: "https://www.linkedin.com/pulse/why-cant-we-just-use-project-governance-ai-syed-tufail-ahmed-xrgle/",
+    tags: ["Project Governance", "AI Governance", "Decision Accountability"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "The Agentic Enterprise Will Not Be Won by the Most Autonomous Organisations",
+    subtitle: "",
+    date: "",
+    description:
+      "Why the agentic enterprise will be won by the most accountable organisations, not the most autonomous.",
+    url: "https://www.linkedin.com/pulse/agentic-enterprise-won-most-autonomous-organisations-ahmed-cnx4e/",
+    tags: ["Agentic AI", "Accountability", "Enterprise AI"],
+    latest: false,
+  },
+  {
     num: "02",
     title: "The Dashboard Dilemma",
     subtitle: "When Visibility Replaces Accountability",
@@ -22,7 +110,7 @@ const editions = [
       "Having a dashboard full of AI metrics doesn't mean anyone is accountable for what those metrics reveal. This edition examines how organisations mistake visibility for governance, and what real accountability actually requires.",
     url: "https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf",
     tags: ["AI Governance", "Accountability", "Decision Systems"],
-    latest: true,
+    latest: false,
   },
   {
     num: "01",
@@ -237,10 +325,10 @@ export default function Writing() {
           <p style={{ maxWidth: "70ch" }}>{newsletter.description}</p>
           <ul className="bn-rows" style={{ margin: "8px 0 0", padding: 0 }}>
             {editions.map((e) => (
-              <li key={e.num} className="bn-row bn-edition">
+              <li key={e.url} className="bn-row bn-edition">
                 <div className="bn-job-when">
-                  <strong>Edition {e.num}</strong>
-                  <span>{e.date}</span>
+                  <strong>{e.num ? `Edition ${e.num}` : "Newsletter edition"}</strong>
+                  {e.date && <span>{e.date}</span>}
                   {e.latest && <em className="bn-badge">Latest</em>}
                 </div>
                 <div className="bn-job-what">
