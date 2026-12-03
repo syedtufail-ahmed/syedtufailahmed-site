@@ -12,11 +12,24 @@ const links = [
 
 export default function BentoLayout() {
   const [open, setOpen] = useState(false);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+
+  // Single-page navigation keeps the old scroll position, so reset it on every route change,
+  // or jump to the anchor when the link carries one (for example /writing#newsletter).
+  useEffect(() => {
+    if (hash) {
+      const el = document.getElementById(hash.slice(1));
+      if (el) {
+        el.scrollIntoView();
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }, [pathname, hash]);
 
   return (
     <div className="bn">
