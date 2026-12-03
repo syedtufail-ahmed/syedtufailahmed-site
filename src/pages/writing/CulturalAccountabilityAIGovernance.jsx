@@ -61,45 +61,42 @@ export default function CulturalAccountabilityAIGovernance() {
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>
 
-      <section className="essay-hero">
-        <div className="essay-hero-inner">
-          <p className="section-eyebrow">Policy Submission · UN Global Dialogue on AI Governance · April 2026</p>
-          <h1 className="essay-title">
+      <section className="bn-section" style={{ paddingTop: 40 }}>
+        <div className="bn-card bn-card--navy" style={{ gap: 18 }}>
+          <span className="bn-eyebrow bn-eyebrow--light">Policy submission · UN Global Dialogue on AI Governance · April 2026</span>
+          <h1 className="bn-about-h1">
             AI Governance in Context: Why Cultural Accountability Models Matter for Global AI Frameworks
           </h1>
-          <div className="essay-byline">
-            <span>By <Link to="/about"><strong>Syed Tufail Ahmed</strong></Link></span>
-            <span className="essay-byline-div">·</span>
-            <span>AI Governance & Digital Transformation Leader, Saudi Arabia</span>
-            <span className="essay-byline-div">·</span>
-            <span>April 2026</span>
-          </div>
-          <div className="essay-tags">
+          <p className="bn-about-lead">
+            By <Link to="/about" style={{ textDecoration: "underline" }}>Syed Tufail Ahmed</Link>, AI governance strategist and author, Riyadh. April 2026.
+          </p>
+          <div className="bn-essay-tags">
             {["AI Governance", "Cultural Accountability", "UN Framework", "GCC", "Human-in-the-Loop", "Vision 2030"].map((t) => (
-              <span key={t} className="essay-tag">{t}</span>
+              <span key={t} className="bn-essay-tag">{t}</span>
             ))}
           </div>
         </div>
       </section>
 
-      <article className="essay-body">
-        <div className="essay-body-inner">
+      <section className="bn-section">
+        <article className="bn-card bn-card--white bn-essay">
+        <div>
 
-          <div className="essay-summary-box">
-            <p className="essay-summary-label">Executive Summary</p>
-            <p className="essay-summary-text">
+          <div className="bn-essay-summary">
+            <p className="bn-essay-label">Executive Summary</p>
+            <p className="bn-essay-p">
               Most global AI governance frameworks assume a process-based accountability model: if the
               procedure is documented and followed correctly, the decision is defensible. This assumption
               works in institutional-trust cultures where systems carry accountability. It fails — quietly
               but completely — in personal-accountability cultures where decision ownership must be
               traceable to a named individual.
             </p>
-            <p className="essay-summary-text">
+            <p className="bn-essay-p">
               In the GCC and many other regions, governance is not validated by process compliance. It
               is validated by the ability to answer three questions: <em>Who approved this decision? Who
               can override it? Who is accountable if it goes wrong?</em>
             </p>
-            <p className="essay-summary-text">
+            <p className="bn-essay-p">
               If no one owns the decision, the system is not governed — regardless of how well the
               process is documented. If the UN framework does not account for cultural governance models,
               it will be adopted on paper but bypassed in practice — leading to fragmented implementation,
@@ -111,7 +108,7 @@ export default function CulturalAccountabilityAIGovernance() {
 
           <p>Current global AI governance standards are built on a foundational assumption:</p>
 
-          <blockquote className="essay-pullquote" style={{ fontSize: "1.1rem" }}>
+          <blockquote className="bn-essay-quote" style={{ fontSize: "1.1rem" }}>
             If the process is correct, the decision is acceptable.
           </blockquote>
 
@@ -166,26 +163,26 @@ export default function CulturalAccountabilityAIGovernance() {
             questions must have clear, named answers:
           </p>
 
-          <div className="essay-framework">
-            <div className="essay-framework-item">
-              <span className="essay-framework-num">01</span>
+          <div className="bn-essay-fw">
+            <div className="bn-essay-fw-item">
+              <span className="bn-essay-fw-num">01</span>
               <div>
-                <p className="essay-framework-q">Who approved this decision?</p>
-                <p className="essay-framework-a">Not the process or the AI — a specific person with authority to commit.</p>
+                <p className="bn-essay-fw-q">Who approved this decision?</p>
+                <p className="bn-essay-fw-a">Not the process or the AI — a specific person with authority to commit.</p>
               </div>
             </div>
-            <div className="essay-framework-item">
-              <span className="essay-framework-num">02</span>
+            <div className="bn-essay-fw-item">
+              <span className="bn-essay-fw-num">02</span>
               <div>
-                <p className="essay-framework-q">Who can override it?</p>
-                <p className="essay-framework-a">If the AI recommendation is wrong, who has the authority to stop execution before damage occurs?</p>
+                <p className="bn-essay-fw-q">Who can override it?</p>
+                <p className="bn-essay-fw-a">If the AI recommendation is wrong, who has the authority to stop execution before damage occurs?</p>
               </div>
             </div>
-            <div className="essay-framework-item">
-              <span className="essay-framework-num">03</span>
+            <div className="bn-essay-fw-item">
+              <span className="bn-essay-fw-num">03</span>
               <div>
-                <p className="essay-framework-q">Who is accountable if it goes wrong?</p>
-                <p className="essay-framework-a">When scrutinised by oversight bodies, regulators, or leadership — who stands behind this decision and can explain why it was made?</p>
+                <p className="bn-essay-fw-q">Who is accountable if it goes wrong?</p>
+                <p className="bn-essay-fw-a">When scrutinised by oversight bodies, regulators, or leadership — who stands behind this decision and can explain why it was made?</p>
               </div>
             </div>
           </div>
@@ -249,43 +246,32 @@ export default function CulturalAccountabilityAIGovernance() {
             how accountability actually functions in different contexts.
           </p>
 
-          <blockquote className="essay-pullquote">
+          <blockquote className="bn-essay-quote">
             Are we building a framework that works on paper, or one that works in practice across the
             diversity of governance cultures that will need to implement it?
           </blockquote>
 
-          <div className="essay-author-card">
-            <img src="/profilephoto-round.png" alt="Syed Tufail Ahmed" className="essay-author-photo" width="56" height="56" />
+          <div className="bn-essay-author">
+            <img src="/profilephoto-round.png" alt="Syed Tufail Ahmed" className="bn-essay-photo" width="56" height="56" />
             <div>
-              <p className="essay-author-name">Syed Tufail Ahmed</p>
-              <p className="essay-author-title">AI Governance & Digital Transformation Leader · Riyadh, Saudi Arabia</p>
-              <p className="essay-author-title">Author, <em>Human in the Loop</em> · Top 25 AI Governance · Top 10 AI Ethics · Thinkers360</p>
+              <p className="bn-essay-author-name">Syed Tufail Ahmed</p>
+              <p className="bn-essay-author-title">AI Governance & Digital Transformation Leader · Riyadh, Saudi Arabia</p>
+              <p className="bn-essay-author-title">Author, <em>Human in the Loop</em> · Top 25 AI Governance · Top 10 AI Ethics · Thinkers360</p>
             </div>
           </div>
 
         </div>
-      </article>
+        </article>
+      </section>
 
-      <section className="essay-related">
-        <div className="essay-related-inner">
-          <p className="section-eyebrow">Continue Reading</p>
-          <div className="essay-related-grid">
-            <Link to="/writing/human-in-the-loop-ai-governance" className="essay-related-card">
-              <p className="essay-related-type">Essay</p>
-              <p className="essay-related-title">Human-in-the-Loop AI as a Governance Imperative</p>
-              <span className="essay-related-link">Read →</span>
-            </Link>
-            <a href="https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf" target="_blank" rel="noopener noreferrer" className="essay-related-card">
-              <p className="essay-related-type">Newsletter · Issue 02</p>
-              <p className="essay-related-title">The Dashboard Dilemma: When Visibility Replaces Accountability</p>
-              <span className="essay-related-link">Read on LinkedIn →</span>
-            </a>
-            <Link to="/book" className="essay-related-card">
-              <p className="essay-related-type">Book</p>
-              <p className="essay-related-title">Human in the Loop — Reclaiming Human Authority in an Age of Intelligent Systems</p>
-              <span className="essay-related-link">Learn more →</span>
-            </Link>
-          </div>
+      <section className="bn-section">
+        <div className="bn-card bn-card--white bn-topic">
+          <span className="bn-eyebrow">Keep reading</span>
+          <ul className="bn-topic-links">
+            <li><Link to="/writing/human-in-the-loop-ai-governance">Human-in-the-Loop AI as a Governance Imperative</Link></li>
+            <li><a href="https://www.linkedin.com/pulse/dashboard-dilemma-syed-tufail-ahmed-rsuuf" target="_blank" rel="noopener noreferrer">Newsletter, Edition 02: The Dashboard Dilemma (LinkedIn)</a></li>
+            <li><Link to="/book">Human in the Loop, the book</Link></li>
+          </ul>
         </div>
       </section>
     </>

@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 import ArticleSchema from "../../components/ArticleSchema";
 
 
@@ -20,16 +21,26 @@ export default function HumanInTheLoopAIGovernance() {
         />
       </Helmet>
 
-      <article className="writing-article">
-        <h1>Human-in-the-Loop AI as a Governance Imperative</h1>
+      <section className="bn-section" style={{ paddingTop: 40 }}>
+        <div className="bn-card bn-card--navy" style={{ gap: 18 }}>
+          <span className="bn-eyebrow bn-eyebrow--light">Essay · AI governance</span>
+          <h1 className="bn-about-h1">Human-in-the-Loop AI as a Governance Imperative</h1>
+          <p className="bn-about-lead">
+            By <Link to="/about" style={{ textDecoration: "underline" }}>Syed Tufail Ahmed</Link>, AI governance strategist and author, Riyadh.
+          </p>
+        </div>
+      </section>
 
-        <p className="intro">
+      <section className="bn-section">
+        <article className="bn-card bn-card--white bn-essay">
+        <p className="bn-essay-lead">
           Artificial intelligence is no longer experimental. It is embedded
           across government services, enterprise platforms, and critical
           decision-making systems. As AI systems scale in capability and
           autonomy, the central question is no longer <em>what AI can do</em>,
           but <strong>who remains accountable when AI acts</strong>.
         </p>
+
 
         <p>
           I am <strong>Syed Tufail Ahmed</strong>, an AI and digital
@@ -134,12 +145,24 @@ export default function HumanInTheLoopAIGovernance() {
           </strong>
         </p>
 
-        <p className="author-note">
-          — <strong>Syed Tufail Ahmed</strong>
-          <br />
-          AI & Digital Transformation Leader
-        </p>
-      </article>
+
+          <p className="bn-essay-sign">
+            Syed Tufail Ahmed, AI governance strategist and author. Read more in the book{" "}
+            <Link to="/book">Human in the Loop</Link>.
+          </p>
+        </article>
+      </section>
+
+      <section className="bn-section">
+        <div className="bn-card bn-card--white bn-topic">
+          <span className="bn-eyebrow">Keep reading</span>
+          <ul className="bn-topic-links">
+            <li><Link to="/writing/cultural-accountability-ai-governance">Why cultural accountability models matter for global AI frameworks</Link></li>
+            <li><Link to="/ai-governance-and-ethics">AI governance and ethics explained</Link></li>
+            <li><Link to="/writing#newsletter">The newsletter, Human in the Loop</Link></li>
+          </ul>
+        </div>
+      </section>
     </>
   );
 }
