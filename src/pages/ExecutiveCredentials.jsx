@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import CredentialsSchema from "../components/CredentialsSchema";
 
 const SITE = "https://www.syedtufailahmed.com";
-const TITLE = "Executive Credentials | Syed Tufail Ahmed, AI Governance Strategist";
+const TITLE = "Credentials and Rankings | Syed Tufail Ahmed";
 const DESCRIPTION =
-  "Independent recognition for Syed Tufail Ahmed: #14 on the Thinkers360 Top 50 AI Governance leaders 2026, Thinkers360 Top 25 AI Governance and Top 10 AI Ethics, and #1 in Saudi Arabia for AI Safety and Tech Ethics and #8 for AI Governance and Policy on Favikon.";
+  "#14 Thinkers360 Top 50 AI Governance 2026, Top 25 AI Governance, Top 10 AI Ethics, and #1 AI Safety and Tech Ethics in Saudi Arabia on Favikon.";
 
 const stats = [
   { num: "Top 25", label: "AI Governance · Thinkers360" },

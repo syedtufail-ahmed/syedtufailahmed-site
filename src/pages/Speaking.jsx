@@ -82,7 +82,7 @@ const formats = [
 const SITE = "https://www.syedtufailahmed.com";
 const TITLE = "Speaking | Syed Tufail Ahmed, AI Governance Keynote Speaker";
 const DESCRIPTION =
-  "Invite Syed Tufail Ahmed to speak at your conference or event. Keynotes on AI governance, human-in-the-loop systems, Vision 2030 and responsible AI. Keynote speaker and award recipient at ICQAMM 2026 and speaker at Expo 2020 Dubai. Available across the Middle East, South Asia and North America, and virtually worldwide.";
+  "Book Syed Tufail Ahmed for keynotes on AI governance, human in the loop systems and Vision 2030. ICQAMM 2026 keynote and award recipient. Based in Riyadh.";
 const INQUIRY = "mailto:syed@syedtufailahmed.com?subject=Speaking%20Inquiry";
 
 const facts = [
