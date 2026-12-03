@@ -27,6 +27,6 @@ export const faqs = [
   },
   {
     q: "What certifications and education does he hold?",
-    a: "He is a Project Management Professional (PMP, since 2015) and holds a Six Sigma Green Belt, the Thinkers360 Certified Expert credentials in AI Governance and AI, and an AI Security and Governance certification from Securiti. His education includes the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy (NUS), a postgraduate certificate in AI and Digital Imaging from the Indian Institute of Science, and a Bachelor of Engineering in Instrumentation and Electronics from Bangalore University.",
+    a: "He is a Project Management Professional (PMP, since 2015) and holds ITIL and Six Sigma Green Belt certifications, the Thinkers360 Certified Expert credentials in AI Governance and AI, and an AI Security and Governance certification from Securiti. His education includes the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy (NUS), a postgraduate certificate in AI and Digital Imaging from the Indian Institute of Science, and a Bachelor of Engineering in Instrumentation and Electronics from Bangalore University.",
   },
 ];

@@ -99,6 +99,11 @@ export default function PersonSchema() {
       },
       {
         "@type": "EducationalOccupationalCredential",
+        "name": "ITIL Certified",
+        "credentialCategory": "Professional Certification"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
         "name": "Executive Education: Public Policy with AI",
         "credentialCategory": "Executive Education",
         "recognizedBy": {

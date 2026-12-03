@@ -80,6 +80,7 @@ const credentials = [
   "Project Management Professional (PMP) · 2015",
   "PMI Certified Member",
   "Six Sigma Green Belt",
+  "ITIL Certified",
   "PMI Essentials: Seven AI Project Patterns",
   "Thinkers360 Top 10 AI Ethics",
   "Thinkers360 Top 25 AI Governance",

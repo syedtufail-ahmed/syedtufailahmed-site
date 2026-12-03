@@ -37,6 +37,11 @@ export default function CredentialsSchema() {
       },
       {
         "@type": "EducationalOccupationalCredential",
+        "name": "ITIL Certified",
+        "credentialCategory": "Professional Certification"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
         "name": "Executive Education: Public Policy with AI",
         "credentialCategory": "Executive Education",
         "recognizedBy": { "@type": "EducationalOrganization", "name": "Lee Kuan Yew School of Public Policy, National University of Singapore" }

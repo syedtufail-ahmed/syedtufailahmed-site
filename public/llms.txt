@@ -22,7 +22,7 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - Role: Senior Program Manager, Ministry of Culture (embedded through SOL Gulf); Head of the Project Management Centre of Excellence
 - Experience: more than two decades delivering technology programs in banking, healthcare and government across Saudi Arabia, India and the United States
 - Earlier roles: Co-Founder and CTO, Rozgarkart (AI-powered HR-tech); Product Release Manager, IQVIA; IT Project Manager, ITC Infotech; Project Manager, National Commercial Bank (now Saudi National Bank)
-- Certifications: Project Management Professional (PMP, 2015); PMI Certified Member; Six Sigma Green Belt; Thinkers360 Certified Expert in AI Governance and in AI; AI Security and Governance (Securiti, June 2026)
+- Certifications: Project Management Professional (PMP, 2015); PMI Certified Member; Six Sigma Green Belt; ITIL Certified; Thinkers360 Certified Expert in AI Governance and in AI; AI Security and Governance (Securiti, June 2026)
 - Education: Public Policy with AI executive programme, Lee Kuan Yew School of Public Policy, NUS (2026); Postgraduate Certificate in AI and Digital Imaging, Indian Institute of Science (2021 to 2022); B.E. Instrumentation and Electronics, Bangalore University (2000)
 - Global Ambassador for the Global Council for Responsible AI (GCRAI) and the Responsible AI Governance Network (RAGN), representing Saudi Arabia
 - Books: "Human in the Loop" (published January 2026); "Leading Your First AI Project: A Field Guide to 12 Decisions from Pilot to Production" (upcoming, first edition 2026)

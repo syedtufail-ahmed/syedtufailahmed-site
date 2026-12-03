@@ -41,9 +41,11 @@ const favikon = [
 const education = [
   { name: "Executive Education, Public Policy with AI", org: "Lee Kuan Yew School of Public Policy, NUS · 2026" },
   { name: "Postgraduate Certificate, AI and Digital Imaging", org: "Indian Institute of Science (IISc)" },
+  { name: "Project Management Professional (PMP)", org: "Project Management Institute" },
   { name: "PMI Certified Member", org: "Project Management Institute" },
   { name: "PMI Essentials: Seven AI Project Patterns", org: "Project Management Institute" },
   { name: "Six Sigma Green Belt", org: "Quality Management" },
+  { name: "ITIL Certified", org: "IT Service Management" },
 ];
 
 const affiliations = [
