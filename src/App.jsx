@@ -31,6 +31,9 @@ export default function App() {
           <Route path="responsible-ai-saudi-arabia" element={<Topic slug="responsible-ai-saudi-arabia" />} />
           <Route path="ai-policy-saudi-arabia" element={<Topic slug="ai-policy-saudi-arabia" />} />
           <Route path="ai-governance-and-ethics" element={<Topic slug="ai-governance-and-ethics" />} />
+          <Route path="governance-by-design" element={<Topic slug="governance-by-design" />} />
+          <Route path="cognitive-friction-ai-oversight" element={<Topic slug="cognitive-friction-ai-oversight" />} />
+          <Route path="human-in-the-loop-ai" element={<Topic slug="human-in-the-loop-ai" />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />
         </Route>

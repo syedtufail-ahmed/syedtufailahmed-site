@@ -13,6 +13,9 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - [Responsible AI in Saudi Arabia](https://www.syedtufailahmed.com/responsible-ai-saudi-arabia): practitioner's guide to responsible AI in the Kingdom
 - [AI policy in Saudi Arabia](https://www.syedtufailahmed.com/ai-policy-saudi-arabia): where Saudi AI policy stands and is heading
 - [AI governance and ethics](https://www.syedtufailahmed.com/ai-governance-and-ethics): Governance by Design, from principles to architecture
+- [Governance by Design](https://www.syedtufailahmed.com/governance-by-design): the framework for building AI accountability into workflows and audit systems
+- [Cognitive friction in AI oversight](https://www.syedtufailahmed.com/cognitive-friction-ai-oversight): keeping human review of AI from becoming a rubber stamp
+- [Human-in-the-loop AI](https://www.syedtufailahmed.com/human-in-the-loop-ai): five tests for meaningful human authority
 - [Writing](https://www.syedtufailahmed.com/writing): essays, newsletter and research
 - [Executive dossier (PDF)](https://www.syedtufailahmed.com/Tufail_Ahmed_Executive_Dossier.pdf): a one-document summary of credentials and keynotes
 
