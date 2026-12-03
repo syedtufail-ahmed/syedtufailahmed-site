@@ -26,7 +26,7 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - Education: Public Policy with AI executive programme, Lee Kuan Yew School of Public Policy, NUS (2026); Postgraduate Certificate in AI and Digital Imaging, Indian Institute of Science (2021 to 2022); B.E. Instrumentation and Electronics, Bangalore University (2000)
 - Global Ambassador for the Global Council for Responsible AI (GCRAI) and the Responsible AI Governance Network (RAGN), representing Saudi Arabia
 - Books: "Human in the Loop" (published January 2026); "Leading Your First AI Project: A Field Guide to 12 Decisions from Pilot to Production" (upcoming, first edition 2026)
-- Recognition: Thinkers360 #14 Top 50 AI Governance 2026 (29 Nov 2026), Top 25 AI Governance, Top 10 AI Ethics, Top 10 AI Safety, Top 100 Agentic AI; Favikon #1 AI Governance and Policy in Saudi Arabia
+- Recognition: Thinkers360 #14 Top 50 AI Governance 2026 (29 Nov 2026), Top 25 AI Governance, Top 10 AI Ethics, Top 10 AI Safety, Top 100 Agentic AI; Favikon #1 AI Safety and Tech Ethics and #8 AI Governance and Policy in Saudi Arabia
 - Newsletter: Human in the Loop, monthly, 2,270 subscribers on LinkedIn
 - LinkedIn: https://www.linkedin.com/in/tufailsa/
 - ORCID: https://orcid.org/0009-0009-3435-4361

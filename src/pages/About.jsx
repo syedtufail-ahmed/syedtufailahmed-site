@@ -85,7 +85,7 @@ const credentials = [
   "Thinkers360 Top 10 AI Ethics",
   "Thinkers360 Top 25 AI Governance",
   "Thinkers360 Top 10 AI Safety",
-  "Favikon #1 AI Governance and Policy, Saudi Arabia",
+  "Favikon #8 AI Governance and Policy, Saudi Arabia",
   "Favikon #1 AI Safety and Tech Ethics, Saudi Arabia",
   "ORCID 0009-0009-3435-4361",
 ];
@@ -186,7 +186,7 @@ export default function About() {
             I am an AI governance strategist based in Riyadh. By day I am Senior Program Manager at the Ministry of Culture and Head of the Project Management Centre of Excellence at SOL Gulf, leading multi-year programs inside the Vision 2030 ecosystem.
           </p>
           <p>
-            My focus is how organisations move from AI experimentation to production-scale deployment that people can trust. I serve as Global Ambassador for the Global Council for Responsible AI and the Responsible AI Governance Network, representing Saudi Arabia, and I am ranked #1 in AI Governance and Policy in the Kingdom by Favikon.
+            My focus is how organisations move from AI experimentation to production-scale deployment that people can trust. I serve as Global Ambassador for the Global Council for Responsible AI and the Responsible AI Governance Network, representing Saudi Arabia, and I am ranked #1 in AI Safety and Tech Ethics and #8 in AI Governance and Policy in the Kingdom by Favikon.
           </p>
           <p>
             I wrote{" "}

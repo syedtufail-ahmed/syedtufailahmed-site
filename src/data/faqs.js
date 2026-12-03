@@ -19,7 +19,7 @@ export const faqs = [
   },
   {
     q: "What independent recognition does he hold?",
-    a: "He is ranked number 14 on the Thinkers360 Top 50 Global Thought Leaders and Influencers on AI Governance 2026, holds Thinkers360 Top 25 AI Governance and Top 10 AI Ethics badges, and is ranked number 1 in Saudi Arabia for AI Governance and Policy on Favikon.",
+    a: "He is ranked number 14 on the Thinkers360 Top 50 Global Thought Leaders and Influencers on AI Governance 2026, holds Thinkers360 Top 25 AI Governance and Top 10 AI Ethics badges, and is ranked number 1 in Saudi Arabia for AI Safety and Tech Ethics and number 8 for AI Governance and Policy on Favikon.",
   },
   {
     q: "What is Syed Tufail Ahmed's professional background?",

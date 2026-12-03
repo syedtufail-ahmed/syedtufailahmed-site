@@ -9,7 +9,7 @@ export default function PersonSchema() {
     "url": "https://www.syedtufailahmed.com",
     "image": "https://www.syedtufailahmed.com/profilephoto-round.png",
     "jobTitle": "AI Governance Leader | Author | Head, Project Management Centre of Excellence",
-    "description": "AI governance and digital transformation leader based in Riyadh, Saudi Arabia. Author of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. Ranked #1 in AI Governance & Policy and #1 in AI Safety & Tech Ethics in Saudi Arabia by Favikon (June 2026). Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, and Certified Expert in AI Governance and AI. Global Ambassador for the Responsible AI Governance Network (RAGN) and the Global Council for Responsible AI (GCRAI), representing Saudi Arabia. Keynote speaker and award recipient at ICQAMM 2026. PMP-certified programme leader with more than two decades of delivery across banking, healthcare and government in Saudi Arabia, India and the United States. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). 11,500+ LinkedIn followers and connections. 2,270 newsletter subscribers.",
+    "description": "AI governance and digital transformation leader based in Riyadh, Saudi Arabia. Author of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. Ranked #1 in AI Safety & Tech Ethics and #8 in AI Governance & Policy in Saudi Arabia by Favikon (December 2026). Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, and Certified Expert in AI Governance and AI. Global Ambassador for the Responsible AI Governance Network (RAGN) and the Global Council for Responsible AI (GCRAI), representing Saudi Arabia. Keynote speaker and award recipient at ICQAMM 2026. PMP-certified programme leader with more than two decades of delivery across banking, healthcare and government in Saudi Arabia, India and the United States. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). 11,500+ LinkedIn followers and connections. 2,270 newsletter subscribers.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
@@ -185,7 +185,7 @@ export default function PersonSchema() {
       },
       {
         "@type": "EducationalOccupationalCredential",
-        "name": "#1 AI Governance & Policy Creator — Saudi Arabia",
+        "name": "#8 AI Governance & Policy Creator — Saudi Arabia",
         "credentialCategory": "Award",
         "recognizedBy": {
           "@type": "Organization",
@@ -212,9 +212,9 @@ export default function PersonSchema() {
       "Top 100 Thought Leader in Agentic AI — Thinkers360",
       "Thinkers360 Certified Expert in AI Governance (2026)",
       "Thinkers360 Certified Expert in AI (2026)",
-      "#1 AI Governance & Policy — Saudi Arabia (Favikon, June 2026)",
-      "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, June 2026)",
-      "#11 AI Safety & Tech Ethics — LinkedIn Worldwide (Favikon, June 2026)",
+      "#8 AI Governance & Policy — Saudi Arabia (Favikon, December 2026)",
+      "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, December 2026)",
+      "#142 AI Safety & Tech Ethics — Worldwide (Favikon, December 2026)",
       "Human in the Loop listed among 25 Best Agentic AI Books — Thinkers360 Experts (2026)",
       "Keynote speaker and award recipient, ICQAMM 2026 (International Conference on Quantum, AI and Multidisciplinary Management)"
     ],
