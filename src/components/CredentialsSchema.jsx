@@ -128,7 +128,7 @@ export default function CredentialsSchema() {
       "Thinkers360 Certified Expert in AI Governance (June 2026)",
       "Thinkers360 Certified Expert in AI (June 2026)",
       "#1 AI Governance & Policy — Saudi Arabia (Favikon, June 2026)",
-      "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, June 2026)",
+      "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, December 2026)",
       "#2 AI & ML Researchers — LinkedIn, Saudi Arabia (Favikon, June 2026)",
       "#11 AI Safety & Tech Ethics — LinkedIn Worldwide (Favikon, June 2026)",
       "Human in the Loop listed among 25 Best Agentic AI Books — Thinkers360 Experts (2026)",

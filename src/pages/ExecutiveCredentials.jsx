@@ -31,7 +31,7 @@ const certs = [
 
 const favikon = [
   { rank: "#1", label: "AI Governance and Policy · Saudi Arabia" },
-  { rank: "#1", label: "AI Safety and Tech Ethics · Saudi Arabia" },
+  { rank: "#1", label: "AI Safety and Tech Ethics · Saudi Arabia · confirmed 3 Dec 2026" },
   { rank: "#10", label: "AI Safety and Tech Ethics · Worldwide" },
   { rank: "#51", label: "AI Governance and Policy · Worldwide" },
   { rank: "#2", label: "AI and ML Researchers · LinkedIn · Saudi Arabia" },
@@ -175,7 +175,7 @@ export default function ExecutiveCredentials() {
         </div>
 
         <div className="bn-card bn-card--white bn-s6">
-          <span className="bn-eyebrow">Favikon · June 2026</span>
+          <span className="bn-eyebrow">Favikon · 2026</span>
           <h2 className="bn-h2 bn-h2--sm">Creator influence rankings</h2>
           <p style={{ fontSize: 15 }}>Ranked on content quality, engagement, domain authority and network impact.</p>
           <ul className="bn-rows" style={{ margin: "6px 0 0", padding: 0 }}>
