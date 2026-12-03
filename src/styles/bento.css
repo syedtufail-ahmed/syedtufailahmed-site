@@ -311,3 +311,27 @@ body:has(.bn) { background: #fbfaf7; }
 /* sticky header: keep anchored sections clear of it */
 .bn [id] { scroll-margin-top: 96px; }
 @media (max-width: 980px) { .bn-nav { top: 8px; } }
+
+/* essay pages */
+.bn .bn-essay { gap: 16px; }
+.bn .bn-essay p, .bn .bn-essay li { font-size: 17px; line-height: 1.7; max-width: 72ch; }
+.bn .bn-essay h2 { font-size: 26px; line-height: 1.25; color: var(--bn-navy); margin: 18px 0 0; max-width: 72ch; }
+.bn .bn-essay ul { margin: 4px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; max-width: 72ch; }
+.bn .bn-essay-lead { font-size: 20px !important; line-height: 1.6 !important; color: var(--bn-navy); }
+.bn .bn-essay-sign { font-size: 15px !important; color: #5b6b7c; border-top: 1px solid rgba(15,43,72,.12); padding-top: 14px; margin-top: 10px; }
+.bn .bn-essay-sign a { text-decoration: underline; }
+.bn .bn-essay-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.bn .bn-essay-tag { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.12); color: #fff; }
+.bn .bn-essay-summary { background: #FBFAF7; border-left: 4px solid var(--bn-orange); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+.bn .bn-essay-label { font-size: 12px !important; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--bn-orange); }
+.bn .bn-essay-quote { border-left: 4px solid var(--bn-orange); margin: 6px 0; padding: 4px 0 4px 18px; font-size: 19px; line-height: 1.55; color: var(--bn-navy); font-style: italic; max-width: 72ch; }
+.bn .bn-essay-fw { display: flex; flex-direction: column; gap: 12px; }
+.bn .bn-essay-fw-item { display: flex; gap: 16px; align-items: flex-start; background: #FBFAF7; border-radius: 12px; padding: 16px 18px; }
+.bn .bn-essay-fw-num { font-weight: 800; font-size: 22px; color: var(--bn-orange); }
+.bn .bn-essay .bn-essay-fw-q { font-weight: 700; color: var(--bn-navy); margin: 0; }
+.bn .bn-essay .bn-essay-fw-a { margin: 4px 0 0; font-size: 16px; }
+.bn .bn-essay-author { display: flex; gap: 14px; align-items: center; border-top: 1px solid rgba(15,43,72,.12); padding-top: 18px; margin-top: 10px; }
+.bn .bn-essay-photo { width: 56px; height: 56px; border-radius: 50%; }
+.bn .bn-essay .bn-essay-author-name { font-weight: 700; margin: 0; }
+.bn .bn-essay .bn-essay-author-title { font-size: 14.5px; color: #5b6b7c; margin: 2px 0 0; }
+@media (max-width: 640px) { .bn .bn-essay h2 { font-size: 22px; } .bn .bn-essay-lead { font-size: 18px !important; } }
