@@ -100,6 +100,50 @@ const editions = [
     latest: false,
   },
   {
+    num: "",
+    title: "Saudi Arabia’s AI Sandbox Demonstrates How Responsible Innovation Can Be Operationalized",
+    subtitle: "",
+    date: "",
+    description:
+      "Why Saudi Arabia's AI sandbox shows how responsible innovation can be put into practice.",
+    url: "https://www.linkedin.com/pulse/saudi-arabias-ai-sandbox-demonstrates-how-responsible-ahmed-totqf/",
+    tags: ["Saudi Arabia", "AI Sandbox", "Responsible Innovation"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "Business Brought the Tools. Geneva Still Needs the Architecture.",
+    subtitle: "",
+    date: "",
+    description:
+      "What the first UN Global Dialogue on AI Governance showed: the tools are advancing, but the architecture to enforce AI principles is still missing.",
+    url: "https://www.linkedin.com/pulse/business-brought-tools-geneva-still-needs-syed-tufail-ahmed-ks1kf/",
+    tags: ["UN Global Dialogue", "AI Governance", "Architecture"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "As the Curtains Come Down on the First UN Global Dialogue on AI Governance: What Is Really at Stake?",
+    subtitle: "",
+    date: "",
+    description:
+      "A look at what is really at stake after the first UN Global Dialogue on AI Governance, held in Geneva on 6 and 7 July 2026.",
+    url: "https://www.linkedin.com/pulse/curtains-come-down-first-un-global-dialogue-ai-governance-ahmed-8zelf/",
+    tags: ["UN Global Dialogue", "AI Governance", "Geneva"],
+    latest: false,
+  },
+  {
+    num: "",
+    title: "A Beginner’s Guide to Human in the Loop AI Systems",
+    subtitle: "",
+    date: "",
+    description:
+      "A plain introduction to human in the loop AI: the difference between AI that answers to humans and AI that does not.",
+    url: "https://www.linkedin.com/pulse/beginners-guide-human-loop-ai-systems-syed-tufail-ahmed-et8tf/",
+    tags: ["Human-in-the-Loop", "Beginner Guide", "AI Systems"],
+    latest: false,
+  },
+  {
     num: "02",
     title: "The Dashboard Dilemma",
     subtitle: "When Visibility Replaces Accountability",
