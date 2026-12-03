@@ -334,6 +334,8 @@ export default function Home() {
             <li><Link to="/responsible-ai-saudi-arabia">Responsible AI in Saudi Arabia: what it means and what to put in place</Link></li>
             <li><Link to="/ai-policy-saudi-arabia">AI policy in Saudi Arabia: where it stands and where it is heading</Link></li>
             <li><Link to="/ai-governance-and-ethics">AI governance and ethics: from principles to architecture</Link></li>
+            <li><Link to="/governance-by-design">Governance by Design: accountability that is architected, not audited</Link></li>
+            <li><Link to="/human-in-the-loop-ai">Human-in-the-loop AI: authority, not just presence</Link></li>
           </ul>
         </div>
       </section>

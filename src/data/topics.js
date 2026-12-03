@@ -166,6 +166,162 @@ export const topics = {
     ],
     related: ["responsible-ai-saudi-arabia", "ai-policy-saudi-arabia"],
   },
+  "governance-by-design": {
+    path: "/governance-by-design",
+    title: "Governance by Design for AI | Syed Tufail Ahmed",
+    description:
+      "Governance by Design builds AI accountability into workflows, decision rights and audit systems instead of adding policy afterwards. The framework explained.",
+    eyebrow: "Framework",
+    h1: "Governance by Design: accountability that is architected, not audited.",
+    lead:
+      "The framework behind my keynote and my work with delivery teams: treat accountability as a property of the system, not a promise made in a policy document.",
+    short:
+      "Governance by Design is a framework for building accountability, transparency and human judgment directly into AI workflows, approval structures, permissions and audit systems. Instead of checking an AI system for compliance after it is live, you design the system so that the right human decides, the right evidence is recorded and the wrong action cannot happen quietly.",
+    sections: [
+      {
+        h: "Why audit-after-the-fact falls short",
+        p: "A policy document says what should happen. It does not stop the wrong thing happening at two in the morning. When accountability is added after deployment, it depends on people remembering to follow it. When it is architected in, the system itself makes the accountable path the easy path.",
+      },
+      {
+        h: "Three working principles",
+        p: "In practice the framework rests on three ideas:",
+        list: [
+          "Explicit decision rights: AI may recommend, but every outcome traces to a named human role with final authority.",
+          "The moral checkpoint: confidence-based routing, so low-risk work proceeds, uncertain work stops for human review, and the lowest-confidence cases go straight to qualified experts.",
+          "Sovereign layers: a control layer between users and foundation models that enforces local regulation, policy and domain rules.",
+        ],
+      },
+      {
+        h: "Decision Accountability Architecture",
+        p: "The practical backbone is what I call Decision Accountability Architecture, built on four pillars:",
+        list: [
+          "Interruptibility: a human can stop or override the system in time.",
+          "Traceable decision ownership: every outcome maps to a named role.",
+          "Bounded autonomy: the system acts only inside limits that were set on purpose.",
+          "Audit infrastructure: the decision can be reconstructed afterwards, including the machine output and the human reasoning.",
+        ],
+      },
+      {
+        h: "Where it has been presented",
+        p: "I delivered the keynote Governance by Design: Why AI Accountability Must Be Architected, Not Audited at the International Conference on Quantum, AI and Multidisciplinary Management, where it was recognised with an award by the organisers.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is Governance by Design?",
+        a: "It is a framework by Syed Tufail Ahmed that builds accountability into AI workflows, approval structures, permissions and audit systems, instead of adding it as policy afterwards.",
+      },
+      {
+        q: "What is Decision Accountability Architecture?",
+        a: "It is the operating backbone of Governance by Design, built on four pillars: interruptibility, traceable decision ownership, bounded autonomy and audit infrastructure.",
+      },
+      {
+        q: "How is it different from AI compliance?",
+        a: "Compliance checks a system against rules, usually after it is built. Governance by Design makes the rules part of how the system works, so accountability does not depend on someone remembering to check.",
+      },
+    ],
+    related: ["ai-governance-and-ethics", "cognitive-friction-ai-oversight", "human-in-the-loop-ai"],
+  },
+
+  "cognitive-friction-ai-oversight": {
+    path: "/cognitive-friction-ai-oversight",
+    title: "Cognitive Friction in AI Oversight | Syed Tufail Ahmed",
+    description:
+      "Cognitive friction is a set of deliberate checks that stop human review of AI from becoming a rubber stamp. What it is and how to apply it.",
+    eyebrow: "Framework",
+    h1: "Cognitive friction: keeping human review of AI honest.",
+    lead:
+      "A human in the loop only helps if the human is actually thinking. Cognitive friction is how you keep it that way.",
+    short:
+      "Cognitive friction is a set of deliberate checks, such as written justifications, challenge questions and periodic blind audits, that interrupt automation bias so that human review of AI output stays meaningful instead of becoming a rubber stamp.",
+    sections: [
+      {
+        h: "The problem it solves",
+        p: "When an AI system is usually right, reviewers start to approve whatever it suggests. Review still happens on paper, but nobody is really deciding. The more accurate the system, the stronger this pull, which is why the risk grows as AI improves.",
+      },
+      {
+        h: "Three practical techniques",
+        p: "Cognitive friction adds a small, deliberate amount of effort at the moment of review:",
+        list: [
+          "Written justifications: the reviewer states in their own words why they accept or reject the recommendation.",
+          "Challenge questions: the review step asks the reviewer to consider what would make the recommendation wrong.",
+          "Periodic blind audits: a sample of decisions is re-reviewed without showing the AI recommendation, to test whether human judgment is still independent.",
+        ],
+      },
+      {
+        h: "How to tell if review has become a rubber stamp",
+        p: "Two warning signs are an approval rate that sits very close to one hundred percent, and reviews that take the same few seconds regardless of how complex the case is. If you see either, add friction before adding more automation.",
+      },
+      {
+        h: "Where it fits",
+        p: "Cognitive friction is one part of Governance by Design. Decision rights say who is accountable. Friction makes sure the person holding that accountability is genuinely exercising it.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is cognitive friction in AI oversight?",
+        a: "It is a set of deliberate checks, such as written justifications, challenge questions and blind audits, that interrupt automation bias so human review stays meaningful.",
+      },
+      {
+        q: "What is automation bias?",
+        a: "It is the tendency to accept a machine's recommendation without real scrutiny, especially when the machine is usually right.",
+      },
+      {
+        q: "Does friction slow everything down?",
+        a: "Only where it matters. Low-risk work can proceed automatically, while friction is applied to higher-risk or lower-confidence decisions where real human judgment is needed.",
+      },
+    ],
+    related: ["governance-by-design", "human-in-the-loop-ai", "ai-governance-and-ethics"],
+  },
+
+  "human-in-the-loop-ai": {
+    path: "/human-in-the-loop-ai",
+    title: "Human-in-the-Loop AI Explained | Syed Tufail Ahmed",
+    description:
+      "What human-in-the-loop AI means, the five tests for meaningful human authority, and why a human in the loop is not the same as accountability.",
+    eyebrow: "Human-in-the-loop",
+    h1: "Human-in-the-loop AI: authority, not just presence.",
+    lead:
+      "Putting a person somewhere in the process is easy. Giving that person real authority over the outcome is the hard part, and the subject of my book.",
+    short:
+      "Human-in-the-loop AI means a person stays accountable for decisions an AI system informs or makes. It only works when the human can understand the recommendation, genuinely override it, act in time, be named as the owner and be audited afterwards. A person who merely clicks approve is presence, not oversight.",
+    sections: [
+      {
+        h: "Five tests for meaningful human authority",
+        p: "Before calling a process human-in-the-loop, check it against five tests:",
+        list: [
+          "Awareness: the person understands the recommendation and its uncertainty.",
+          "Authority: they have a real ability to override.",
+          "Timeliness: they can intervene before harm happens.",
+          "Accountability: ownership traces to an individual role.",
+          "Auditability: the decision can be reconstructed afterwards.",
+        ],
+      },
+      {
+        h: "Why it matters",
+        p: "When AI acts and no identifiable person owns the outcome, a responsibility gap opens. In government, healthcare and finance that gap is not acceptable. Human-in-the-loop is how organisations close it, which is why I treat it as a governance principle rather than a safety add-on.",
+      },
+      {
+        h: "Read and go deeper",
+        p: "My essay Human-in-the-Loop AI as a Governance Imperative sets out the argument in full, and the book Human in the Loop, published by Notion Press in January 2026, develops it across a whole system.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is human-in-the-loop AI?",
+        a: "It is an approach where a person remains accountable for decisions an AI system informs or makes, with real ability to understand, override and answer for them.",
+      },
+      {
+        q: "Is human-in-the-loop just a safety checkbox?",
+        a: "No. Done properly it is a structural governance principle that assigns accountability. Done badly it becomes a rubber stamp.",
+      },
+      {
+        q: "Where can I read more?",
+        a: "Read the essay Human-in-the-Loop AI as a Governance Imperative on this site, or the book Human in the Loop by Syed Tufail Ahmed.",
+      },
+    ],
+    related: ["governance-by-design", "cognitive-friction-ai-oversight", "responsible-ai-saudi-arabia"],
+  },
 };
 
 export const topicList = Object.values(topics);

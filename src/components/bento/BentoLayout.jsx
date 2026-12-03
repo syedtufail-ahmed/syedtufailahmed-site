@@ -91,6 +91,8 @@ export default function BentoLayout() {
                 <Link to="/responsible-ai-saudi-arabia">Responsible AI in Saudi Arabia</Link>
                 <Link to="/ai-policy-saudi-arabia">AI policy in Saudi Arabia</Link>
                 <Link to="/ai-governance-and-ethics">AI governance and ethics</Link>
+                <Link to="/governance-by-design">Governance by Design</Link>
+                <Link to="/human-in-the-loop-ai">Human-in-the-loop AI</Link>
                 <Link to="/writing#newsletter">Newsletter</Link>
               </nav>
               <div className="bn-footer-meta">
