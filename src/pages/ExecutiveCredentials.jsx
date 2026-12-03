@@ -32,9 +32,9 @@ const certs = [
 const favikon = [
   { rank: "#8", label: "AI Governance and Policy · Saudi Arabia" },
   { rank: "#1", label: "AI Safety and Tech Ethics · Saudi Arabia · confirmed 3 Dec 2026" },
-  { rank: "#10", label: "AI Safety and Tech Ethics · Worldwide" },
-  { rank: "#51", label: "AI Governance and Policy · Worldwide" },
-  { rank: "#2", label: "AI and ML Researchers · LinkedIn · Saudi Arabia" },
+  { rank: "#142", label: "AI Safety and Tech Ethics · Worldwide" },
+  { rank: "#51", label: "AI Governance and Policy · Worldwide · June 2026" },
+  { rank: "#2", label: "AI and ML Researchers · LinkedIn · Saudi Arabia · June 2026" },
   { rank: "85.1", label: "Favikon score · Top 200 creators · Saudi Arabia" },
 ];
 

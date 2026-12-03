@@ -21,7 +21,7 @@ const recognition = [
   { num: "#14", label: "Top 50 Global Thought Leaders on AI Governance 2026", src: "Thinkers360 · 29 Nov 2026" },
   { num: "Top 10", label: "AI Ethics", src: "Thinkers360 · Jan 2026" },
   { num: "#1", label: "AI Safety and Tech Ethics, Saudi Arabia", src: "Favikon · Dec 2026" },
-  { num: "#10", label: "AI Safety and Tech Ethics, worldwide", src: "Favikon · Jun 2026" },
+  { num: "Top 25", label: "AI Governance", src: "Thinkers360 · Jan 2026" },
 ];
 
 const employers = [

@@ -214,7 +214,7 @@ export default function PersonSchema() {
       "Thinkers360 Certified Expert in AI (2026)",
       "#8 AI Governance & Policy — Saudi Arabia (Favikon, December 2026)",
       "#1 AI Safety & Tech Ethics — Saudi Arabia (Favikon, December 2026)",
-      "#11 AI Safety & Tech Ethics — LinkedIn Worldwide (Favikon, June 2026)",
+      "#142 AI Safety & Tech Ethics — Worldwide (Favikon, December 2026)",
       "Human in the Loop listed among 25 Best Agentic AI Books — Thinkers360 Experts (2026)",
       "Keynote speaker and award recipient, ICQAMM 2026 (International Conference on Quantum, AI and Multidisciplinary Management)"
     ],
