@@ -27,6 +27,7 @@ export default function App() {
           <Route path="about" element={<About />} />
           <Route path="speaking" element={<Speaking />} />
           <Route path="book" element={<Book />} />
+          <Route path="writing" element={<Writing />} />
           <Route path="responsible-ai-saudi-arabia" element={<Topic slug="responsible-ai-saudi-arabia" />} />
           <Route path="ai-policy-saudi-arabia" element={<Topic slug="ai-policy-saudi-arabia" />} />
           <Route path="ai-governance-and-ethics" element={<Topic slug="ai-governance-and-ethics" />} />
@@ -34,7 +35,6 @@ export default function App() {
 
         {/* Existing pages, still on the previous layout until they are redesigned */}
         <Route element={<Layout />}>
-          <Route path="writing" element={<Writing />} />
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />

@@ -292,3 +292,18 @@ body:has(.bn) { background: #fbfaf7; }
 .bn .bn-topic-note { font-size: 14.5px !important; color: #5b6b7c; }
 .bn .bn-topic-note a, .bn .bn-topic-links a { text-decoration: underline; }
 .bn .bn-topic-links { list-style: none; padding-left: 0 !important; }
+
+/* writing page */
+.bn .bn-edition { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 22px 0; list-style: none; }
+.bn .bn-edition .bn-job-what a, .bn .bn-edition .bn-job-what > strong a { text-decoration: underline; text-underline-offset: 3px; }
+.bn .bn-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.bn .bn-tags span { font-size: 12px; font-weight: 500; color: #5b6b7c; border: 1px solid var(--bn-line); border-radius: 999px; padding: 3px 10px; background: #fff; }
+.bn .bn-badge, .bn .bn-status { display: inline-block; align-self: flex-start; font-style: normal; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; margin-top: 6px; }
+.bn .bn-badge { background: var(--bn-orange); color: #fff; }
+.bn .bn-status--under_review { background: #ece8fb; color: #5b3fc4; }
+.bn .bn-status--draft { background: #fdf0d5; color: #8a5a00; }
+.bn .bn-status--complete { background: #def1fb; color: #0a5c85; }
+.bn .bn-mono { font-family: ui-monospace, monospace; font-size: 12px; color: #7a8896; word-break: break-all; }
+.bn .bn-hero-stat { color: #b8c5d3; font-size: 14px; }
+.bn .bn-hero-stat strong { color: #f9f6ed; }
+@media (max-width: 640px) { .bn .bn-edition { grid-template-columns: 1fr; gap: 8px; } }
