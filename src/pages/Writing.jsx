@@ -13,6 +13,17 @@ const newsletter = {
 const editions = [
   {
     num: "",
+    title: "Who Can Put It Right?",
+    subtitle: "Saudi Arabia's AI Year, Tested",
+    date: "December 2026",
+    description:
+      "Saudi Arabia declared 2026 the Year of AI. This edition tests the evidence, from Hajj operations and government AI offices to data protection and HUMAIN, against three conditions: a mandatory decision gate, identity-bound accountability and auditability by design.",
+    url: "https://www.linkedin.com/pulse/saudi-arabias-ai-year-tested-syed-tufail-ahmed-tm2if/",
+    tags: ["Saudi Arabia", "Year of AI", "Accountability"],
+    latest: true,
+  },
+  {
+    num: "",
     title: "Why vendor-driven AI adoption creates accountability gaps in Saudi Arabia's public sector",
     subtitle: "",
     date: "",
@@ -20,7 +31,7 @@ const editions = [
       "Why vendor-driven AI adoption creates accountability gaps for government entities in Saudi Arabia's public sector.",
     url: "https://www.linkedin.com/pulse/why-vendor-driven-ai-adoption-creates-accountability-gaps-ahmed-hjjue/",
     tags: ["Public Sector AI", "Accountability", "Saudi Arabia"],
-    latest: true,
+    latest: false,
   },
   {
     num: "",
@@ -285,7 +296,7 @@ const DESCRIPTION =
 
 const statusLabel = { under_review: "Under review", draft: "Draft", complete: "Completed", published: "Published" };
 
-const isoMonth = { "April 2026": "2026-04", "February 2026": "2026-02" };
+const isoMonth = { "December 2026": "2026-12", "April 2026": "2026-04", "February 2026": "2026-02" };
 
 const schema = {
   "@context": "https://schema.org",
