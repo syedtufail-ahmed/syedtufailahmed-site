@@ -18,7 +18,7 @@ const editions = [
     date: "December 2026",
     description:
       "Saudi Arabia declared 2026 the Year of AI. This edition tests the evidence, from Hajj operations and government AI offices to data protection and HUMAIN, against three conditions: a mandatory decision gate, identity-bound accountability and auditability by design.",
-    url: "https://www.linkedin.com/newsletters/human-in-the-loop-7425167651922165761/",
+    url: "https://www.linkedin.com/pulse/saudi-arabias-ai-year-tested-syed-tufail-ahmed-tm2if/",
     tags: ["Saudi Arabia", "Year of AI", "Accountability"],
     latest: true,
   },
