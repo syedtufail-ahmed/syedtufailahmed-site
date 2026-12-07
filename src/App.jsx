@@ -1,4 +1,5 @@
 import { Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Layout from "./components/Layout";
 import BentoLayout from "./components/bento/BentoLayout";
 
@@ -43,6 +44,7 @@ export default function App() {
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
         </Route>
       </Routes>
+      <Analytics />
     </>
   );
 }
