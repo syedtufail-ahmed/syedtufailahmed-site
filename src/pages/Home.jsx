@@ -204,12 +204,12 @@ export default function Home() {
       <section className="bn-section bn-grid" id="about">
         <div className="bn-card bn-card--white bn-s7">
           <span className="bn-eyebrow">About</span>
-          <h2 className="bn-h2">Who is Syed Tufail Ahmed?</h2>
+          <h2 className="bn-h2">About Syed Tufail Ahmed</h2>
           <p className="bn-lead">
             Syed Tufail Ahmed is an AI governance strategist, author and Senior Program Manager based in Riyadh, Saudi Arabia. He heads the Project Management Centre of Excellence at the Ministry of Culture, embedded through SOL Gulf.
           </p>
           <p>
-            Twenty years of building enterprise systems left him with one question that now organizes his work: how do we keep humans genuinely in control as systems grow more capable? He is Global Ambassador for the Global Council for Responsible AI and the Responsible AI Governance Network, representing Saudi Arabia.
+            More than twenty years of building enterprise systems left him with one question that now organizes his work: how do we keep humans genuinely in control as systems grow more capable? He is Global Ambassador for the Global Council for Responsible AI and the Responsible AI Governance Network, representing Saudi Arabia.
           </p>
           <p className="bn-quote">AI should scale human judgment, not substitute it.</p>
         </div>
