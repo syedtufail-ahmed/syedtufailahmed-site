@@ -139,7 +139,7 @@ export default function Book() {
               >
                 Get it on Amazon →
               </a>
-              <Link to="/writing/human-in-the-loop" className="btn btn-ghost">
+              <Link to="/writing/human-in-the-loop-ai-governance" className="btn btn-ghost">
                 Read an excerpt →
               </Link>
             </div>

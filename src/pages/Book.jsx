@@ -113,7 +113,7 @@ export default function Book() {
           <div className="bn-actions">
             <a href={AMAZON} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Buy now on Amazon.com →</a>
             <a href={AMAZON_SA} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Buy now on Amazon.sa →</a>
-            <Link to="/writing/human-in-the-loop" className="bn-pill bn-pill--white">Read now →</Link>
+            <Link to="/writing/human-in-the-loop-ai-governance" className="bn-pill bn-pill--white">Read now →</Link>
           </div>
         </div>
         <div className="bn-card bn-card--alt bn-s5 bn-coverstage">
