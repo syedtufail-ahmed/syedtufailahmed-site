@@ -4,6 +4,21 @@
       "source": "/writing/human-in-the-loop",
       "destination": "/writing/human-in-the-loop-ai-governance",
       "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/index.html",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "rewrites": [
