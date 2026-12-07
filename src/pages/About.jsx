@@ -143,7 +143,7 @@ export default function About() {
               Technical precision. <span>Human values in charge.</span>
             </h1>
             <p className="bn-about-lead">
-              I work where twenty years of building enterprise systems meets one conviction: technology must answer to people, not the other way around. I help organisations and nations use AI without losing what makes decisions human.
+              I work where more than twenty years of building enterprise systems meets one conviction: technology must answer to people, not the other way around. I help organisations and nations use AI without losing what makes decisions human.
             </p>
           </div>
           <div className="bn-actions">
