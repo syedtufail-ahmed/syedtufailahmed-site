@@ -155,10 +155,10 @@ export default function Home() {
         </div>
         <div className="bn-portrait">
           <img
-            src="/img/syed-ministry-of-culture.webp"
-            alt="Syed Tufail Ahmed, AI governance strategist, standing in the Ministry of Culture building in Riyadh"
-            width="685"
-            height="913"
+            src="/img/syed-portrait-skyline.webp"
+            alt="Portrait of Syed Tufail Ahmed, AI governance strategist and author, in a navy suit with a city skyline behind him"
+            width="1000"
+            height="1097"
             loading="eager"
             fetchpriority="high"
             decoding="async"

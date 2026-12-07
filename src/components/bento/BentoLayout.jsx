@@ -108,10 +108,10 @@ export default function BentoLayout() {
             </div>
             <img
               className="bn-footer-photo"
-              src="/img/syed-portrait-bw.webp"
+              src="/img/syed-portrait-skyline-bw.webp"
               alt="Black and white portrait of Syed Tufail Ahmed"
-              width="730"
-              height="913"
+              width="800"
+              height="878"
               loading="lazy"
               decoding="async"
             />
