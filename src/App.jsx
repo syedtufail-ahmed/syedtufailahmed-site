@@ -13,6 +13,7 @@ import ExecutiveCredentials from "./pages/ExecutiveCredentials";
 import Book from "./pages/Book";
 import Speaking from "./pages/Speaking";
 import Topic from "./pages/Topic";
+import NotFound from "./pages/NotFound";
 
 import AnalyticsTracker from "./AnalyticsTracker";
 
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="human-in-the-loop-ai" element={<Topic slug="human-in-the-loop-ai" />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
 
         {/* Legacy page, still on the previous layout (redirected by vercel.json) */}
