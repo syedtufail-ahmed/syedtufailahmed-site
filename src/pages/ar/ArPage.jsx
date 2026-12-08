@@ -138,7 +138,7 @@ function Block({ b }) {
       return (
         <section className="bn-section">
           <div className="bn-card bn-card--alt bn-arbook">
-            <img src="/img/human-in-the-loop-cover.webp" alt="غلاف كتاب الإنسان في الحلقة (Human in the Loop)" width="421" height="645" loading="lazy" decoding="async" />
+            <img src="/img/human-in-the-loop-cover.webp" alt="غلاف كتاب الإنسان في حلقة القرار (Human in the Loop)" width="421" height="645" loading="lazy" decoding="async" />
             <div>
               <span className="bn-eyebrow">{b.eyebrow}</span>
               <h2 className="bn-h2 bn-h2--sm">{b.h}</h2>
@@ -372,7 +372,7 @@ export default function ArPage({ path }) {
                   <Link to={r}>{arTopicTitles[r]}</Link>
                 </li>
               ))}
-              <li><Link to="/ar/book">كتاب «الإنسان في الحلقة»</Link></li>
+              <li><Link to="/ar/book">كتاب «الإنسان في حلقة القرار»</Link></li>
               <li><Link to="/ar/about">نبذة عن سيد طفيل أحمد</Link></li>
             </ul>
             <p className="bn-topic-note">
