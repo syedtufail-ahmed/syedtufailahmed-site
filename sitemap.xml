@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
@@ -11,6 +11,9 @@
     <lastmod>2026-04-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/"/>
   </url>
 
   <url>
@@ -18,6 +21,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/about"/>
   </url>
 
   <url>
@@ -25,6 +31,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/speaking"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/speaking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/speaking"/>
   </url>
 
   <url>
@@ -32,6 +41,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/book"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/book"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/book"/>
   </url>
 
   <url>
@@ -46,6 +58,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/executive-credentials"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/credentials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/executive-credentials"/>
   </url>
 
   <!-- ── WRITING / ESSAYS ── -->
@@ -62,83 +77,152 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/responsible-ai-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/responsible-ai-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/responsible-ai-saudi-arabia"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ai-policy-saudi-arabia</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/ai-policy-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/ai-policy-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/ai-policy-saudi-arabia"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ai-governance-and-ethics</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/ai-governance-and-ethics"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/ai-governance-and-ethics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/ai-governance-and-ethics"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/governance-by-design</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/governance-by-design"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/governance-by-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/governance-by-design"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/cognitive-friction-ai-oversight</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/cognitive-friction-ai-oversight"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/cognitive-friction-ai-oversight"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/cognitive-friction-ai-oversight"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/human-in-the-loop-ai</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/human-in-the-loop-ai"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/human-in-the-loop-ai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/human-in-the-loop-ai"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/about</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/about"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/speaking</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/speaking"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/speaking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/speaking"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/book</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/book"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/book"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/book"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/credentials</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/executive-credentials"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/credentials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/executive-credentials"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/governance-by-design</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/governance-by-design"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/governance-by-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/governance-by-design"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/cognitive-friction-ai-oversight</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/cognitive-friction-ai-oversight"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/cognitive-friction-ai-oversight"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/cognitive-friction-ai-oversight"/>
   </url>
   <url>
     <loc>https://www.syedtufailahmed.com/ar/human-in-the-loop-ai</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/human-in-the-loop-ai"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/human-in-the-loop-ai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/human-in-the-loop-ai"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ar/responsible-ai-saudi-arabia</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/responsible-ai-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/responsible-ai-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/responsible-ai-saudi-arabia"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ar/ai-policy-saudi-arabia</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/ai-policy-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/ai-policy-saudi-arabia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/ai-policy-saudi-arabia"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ar/ai-governance-and-ethics</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/ai-governance-and-ethics"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/ai-governance-and-ethics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/ai-governance-and-ethics"/>
   </url>
 </urlset>

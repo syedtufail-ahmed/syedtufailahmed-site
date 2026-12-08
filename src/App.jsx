@@ -48,6 +48,9 @@ export default function App() {
           <Route path="ar/governance-by-design" element={<ArPage path="/ar/governance-by-design" />} />
           <Route path="ar/cognitive-friction-ai-oversight" element={<ArPage path="/ar/cognitive-friction-ai-oversight" />} />
           <Route path="ar/human-in-the-loop-ai" element={<ArPage path="/ar/human-in-the-loop-ai" />} />
+          <Route path="ar/responsible-ai-saudi-arabia" element={<ArPage path="/ar/responsible-ai-saudi-arabia" />} />
+          <Route path="ar/ai-policy-saudi-arabia" element={<ArPage path="/ar/ai-policy-saudi-arabia" />} />
+          <Route path="ar/ai-governance-and-ethics" element={<ArPage path="/ar/ai-governance-and-ethics" />} />
           <Route path="*" element={<NotFound />} />
         </Route>
 
