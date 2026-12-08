@@ -59,7 +59,15 @@ export default function App() {
           <Route path="writing/human-in-the-loop" element={<HumanInTheLoop />} />
         </Route>
       </Routes>
-      <Analytics />
+      <Analytics
+        beforeSend={(event) => {
+          // Skip devices flagged with /?internal=1 so own visits do not count.
+          try {
+            if (localStorage.getItem("internal_traffic") === "1") return null;
+          } catch (e) {}
+          return event;
+        }}
+      />
     </>
   );
 }
