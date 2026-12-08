@@ -146,7 +146,7 @@ export default function ExecutiveCredentials() {
           </ul>
         </div>
 
-        <div className="bn-card bn-card--alt bn-badge bn-s4">
+        <div className="bn-card bn-card--alt bn-badgecard bn-s4">
           <img
             src="/img/thinkers360-top25-ai-governance.webp"
             alt="Thinkers360 Top 25 Thought Leader in AI Governance badge"

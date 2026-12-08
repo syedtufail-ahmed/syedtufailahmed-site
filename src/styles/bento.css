@@ -163,9 +163,9 @@ body:has(.bn) { background: #fbfaf7; }
 .bn-rankrow .b { flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px; }
 .bn-rankrow .b strong { font-family: var(--bn-head); font-weight: 600; font-size: 19px; color: var(--bn-navy); line-height: 1.25; }
 .bn-rankrow .b span { font-size: 13px; color: #5b6b7c; }
-.bn-badge { align-items: center; justify-content: center; text-align: center; gap: 18px; }
-.bn-badge img { width: 190px; height: auto; }
-.bn-badge span { font-size: 13px; color: #5b6b7c; }
+.bn-badgecard { align-items: center; justify-content: center; text-align: center; gap: 18px; }
+.bn-badgecard img { width: 190px; height: auto; }
+.bn-badgecard span { font-size: 13px; color: #5b6b7c; }
 .bn-fav { display: flex; align-items: baseline; gap: 16px; padding: 12px 0; }
 .bn-fav strong { font-family: var(--bn-head); font-weight: 700; font-size: 24px; color: var(--bn-orange-d); width: 64px; line-height: 1.1; flex: 0 0 64px; }
 .bn-fav span { font-size: 14.5px; line-height: 1.4; }
