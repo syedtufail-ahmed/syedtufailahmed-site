@@ -51,3 +51,6 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - [الحوكمة بالتصميم](https://www.syedtufailahmed.com/ar/governance-by-design)
 - [الاحتكاك المعرفي](https://www.syedtufailahmed.com/ar/cognitive-friction-ai-oversight)
 - [الإنسان في الحلقة في الذكاء الاصطناعي](https://www.syedtufailahmed.com/ar/human-in-the-loop-ai)
+- [الذكاء الاصطناعي المسؤول في السعودية](https://www.syedtufailahmed.com/ar/responsible-ai-saudi-arabia)
+- [سياسة الذكاء الاصطناعي في السعودية](https://www.syedtufailahmed.com/ar/ai-policy-saudi-arabia)
+- [حوكمة الذكاء الاصطناعي وأخلاقياته](https://www.syedtufailahmed.com/ar/ai-governance-and-ethics)

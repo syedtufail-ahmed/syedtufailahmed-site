@@ -30,6 +30,9 @@ const routes = [
   { path: "/ar/governance-by-design", file: "ar/governance-by-design/index.html" },
   { path: "/ar/cognitive-friction-ai-oversight", file: "ar/cognitive-friction-ai-oversight/index.html" },
   { path: "/ar/human-in-the-loop-ai", file: "ar/human-in-the-loop-ai/index.html" },
+  { path: "/ar/responsible-ai-saudi-arabia", file: "ar/responsible-ai-saudi-arabia/index.html" },
+  { path: "/ar/ai-policy-saudi-arabia", file: "ar/ai-policy-saudi-arabia/index.html" },
+  { path: "/ar/ai-governance-and-ethics", file: "ar/ai-governance-and-ethics/index.html" },
 ];
 
 async function prerender() {
