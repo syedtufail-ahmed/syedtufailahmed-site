@@ -279,7 +279,7 @@ export default function Home() {
 
         <div className="bn-card bn-card--white bn-books bn-s12" id="books">
           <div className="bn-book">
-            <img src="/book.png" alt="Cover of Human in the Loop by Syed Tufail Ahmed" width="140" height="210" loading="lazy" decoding="async" />
+            <img src="/book.png" alt="Cover of Human in the Loop by Syed Tufail Ahmed" width="140" height="227" loading="lazy" decoding="async" />
             <div>
               <span className="bn-eyebrow">Published · January 2026</span>
               <h3>Human in the Loop</h3>

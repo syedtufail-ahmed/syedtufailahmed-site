@@ -120,8 +120,8 @@ export default function Book() {
           <img
             src="/img/human-in-the-loop-cover.webp"
             alt="Cover of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems by Syed Tufail Ahmed"
-            width="421"
-            height="645"
+            width="520"
+            height="845"
             loading="eager"
             decoding="async"
           />
