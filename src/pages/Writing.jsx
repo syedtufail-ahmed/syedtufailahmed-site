@@ -356,29 +356,36 @@ export default function Writing() {
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>
 
-      <section className="bn-section" style={{ paddingTop: 40 }}>
-        <div className="bn-card bn-card--navy bn-wr-hero" style={{ gap: 22 }}>
+      <section className="bn-section bn-grid" style={{ paddingTop: 40 }}>
+        <div className="bn-card bn-card--navy bn-s7" style={{ justifyContent: "space-between", gap: 28 }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+            <span className="bn-eyebrow bn-eyebrow--light">Writing and research</span>
+            <h1 className="bn-about-h1">
+              Ideas worth thinking about. <span>Questions worth publishing.</span>
+            </h1>
+            <p className="bn-about-lead">
+              A monthly newsletter, research papers and essays on AI governance, decision accountability, and what it means to stay human in an age of intelligent systems.
+            </p>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <div className="bn-actions">
+              <a href={newsletter.url} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Subscribe to the newsletter →</a>
+              <a href="#papers" className="bn-pill bn-pill--white">Research papers ↓</a>
+            </div>
+            <p className="bn-hero-stat"><strong>{newsletter.subscribers}</strong> subscribers · {newsletter.frequency} · Free on LinkedIn</p>
+          </div>
+        </div>
+        <div className="bn-portrait bn-s5" style={{ minHeight: 480 }}>
           <img
-            className="bn-wr-photo"
             src="/img/syed-portrait-dark.webp"
             alt="Portrait of Syed Tufail Ahmed, AI governance strategist and author"
             width="900"
             height="1125"
             loading="eager"
             decoding="async"
+            style={{ objectPosition: "50% 15%" }}
           />
-          <span className="bn-eyebrow bn-eyebrow--light">Writing and research</span>
-          <h1 className="bn-about-h1">
-            Ideas worth thinking about. <span>Questions worth publishing.</span>
-          </h1>
-          <p className="bn-about-lead">
-            A monthly newsletter, research papers and essays on AI governance, decision accountability, and what it means to stay human in an age of intelligent systems.
-          </p>
-          <div className="bn-actions">
-            <a href={newsletter.url} target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--orange">Subscribe to the newsletter →</a>
-            <a href="#papers" className="bn-pill bn-pill--white">Research papers ↓</a>
-          </div>
-          <p className="bn-hero-stat"><strong>{newsletter.subscribers}</strong> subscribers · {newsletter.frequency} · Free on LinkedIn</p>
+          <div className="bn-portrait-cap"><span>Syed Tufail Ahmed · Riyadh</span></div>
         </div>
       </section>
 
