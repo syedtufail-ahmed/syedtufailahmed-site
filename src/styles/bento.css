@@ -335,12 +335,3 @@ body:has(.bn) { background: #fbfaf7; }
 .bn .bn-essay .bn-essay-author-name { font-weight: 700; margin: 0; }
 .bn .bn-essay .bn-essay-author-title { font-size: 14.5px; color: #5b6b7c; margin: 2px 0 0; }
 @media (max-width: 640px) { .bn .bn-essay h2 { font-size: 22px; } .bn .bn-essay-lead { font-size: 18px !important; } }
-
-/* writing hero photo */
-.bn .bn-wr-hero { position: relative; overflow: hidden; }
-.bn .bn-wr-hero > *:not(.bn-wr-photo) { position: relative; z-index: 1; max-width: 58%; }
-.bn .bn-wr-photo { position: absolute; right: 0; top: 0; width: 42%; height: 100%; object-fit: cover; object-position: 50% 14%; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 40%); mask-image: linear-gradient(to right, transparent 0%, #000 40%); }
-@media (max-width: 860px) {
-  .bn .bn-wr-hero > *:not(.bn-wr-photo) { max-width: 100%; }
-  .bn .bn-wr-photo { position: static; order: 5; width: 100%; height: 260px; border-radius: 18px; -webkit-mask-image: none; mask-image: none; object-position: 50% 18%; }
-}
