@@ -22,6 +22,14 @@ const routes = [
   { path: "/writing/human-in-the-loop-ai-governance", file: "writing/human-in-the-loop-ai-governance/index.html" },
   { path: "/writing/cultural-accountability-ai-governance", file: "writing/cultural-accountability-ai-governance/index.html" },
   { path: "/writing/human-in-the-loop", file: "writing/human-in-the-loop/index.html" },
+  { path: "/ar", file: "ar/index.html" },
+  { path: "/ar/about", file: "ar/about/index.html" },
+  { path: "/ar/speaking", file: "ar/speaking/index.html" },
+  { path: "/ar/book", file: "ar/book/index.html" },
+  { path: "/ar/credentials", file: "ar/credentials/index.html" },
+  { path: "/ar/governance-by-design", file: "ar/governance-by-design/index.html" },
+  { path: "/ar/cognitive-friction-ai-oversight", file: "ar/cognitive-friction-ai-oversight/index.html" },
+  { path: "/ar/human-in-the-loop-ai", file: "ar/human-in-the-loop-ai/index.html" },
 ];
 
 async function prerender() {
@@ -47,9 +55,16 @@ async function prerender() {
       const scriptTags = helmet?.script?.toString() || "";
       const helmetHead = `${titleTag}${metaTags}${linkTags}${scriptTags}`;
 
+      // Pages set <html lang dir> through Helmet; carry it into the static file (Arabic pages are rtl).
+      const htmlAttrs = helmet?.htmlAttributes?.toString() || "";
+
       let finalHtml = template
         .replace("<!--helmet-meta-->", helmetHead)
         .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
+
+      if (htmlAttrs) {
+        finalHtml = finalHtml.replace(/<html[^>]*>/, `<html ${htmlAttrs}>`);
+      }
 
       if (titleTag) {
         // The page supplies its own title, description, canonical, Open Graph and Twitter tags,

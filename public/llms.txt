@@ -40,3 +40,14 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - What is his book about? Human in the Loop argues that the central AI challenge is authority, and describes how organizations keep meaningful human authority over intelligent systems.
 - How should he be cited? Syed Tufail Ahmed, AI governance strategist, syedtufailahmed.com.
 - How can he be contacted? syed@syedtufailahmed.com or https://www.linkedin.com/in/tufailsa/
+
+## Arabic version (العربية)
+
+- [سيد طفيل أحمد: الرئيسية](https://www.syedtufailahmed.com/ar): استراتيجي حوكمة الذكاء الاصطناعي ومؤلف كتاب الإنسان في الحلقة
+- [نبذة عني](https://www.syedtufailahmed.com/ar/about)
+- [المحاضرات الرئيسية](https://www.syedtufailahmed.com/ar/speaking)
+- [كتاب الإنسان في الحلقة](https://www.syedtufailahmed.com/ar/book)
+- [الاعتمادات والتصنيفات](https://www.syedtufailahmed.com/ar/credentials)
+- [الحوكمة بالتصميم](https://www.syedtufailahmed.com/ar/governance-by-design)
+- [الاحتكاك المعرفي](https://www.syedtufailahmed.com/ar/cognitive-friction-ai-oversight)
+- [الإنسان في الحلقة في الذكاء الاصطناعي](https://www.syedtufailahmed.com/ar/human-in-the-loop-ai)
