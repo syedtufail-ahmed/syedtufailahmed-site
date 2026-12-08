@@ -14,6 +14,7 @@ import Book from "./pages/Book";
 import Speaking from "./pages/Speaking";
 import Topic from "./pages/Topic";
 import NotFound from "./pages/NotFound";
+import ArPage from "./pages/ar/ArPage";
 
 import AnalyticsTracker from "./AnalyticsTracker";
 
@@ -38,6 +39,15 @@ export default function App() {
           <Route path="human-in-the-loop-ai" element={<Topic slug="human-in-the-loop-ai" />} />
           <Route path="writing/human-in-the-loop-ai-governance" element={<HumanInTheLoopAIGovernance />} />
           <Route path="writing/cultural-accountability-ai-governance" element={<CulturalAccountabilityAIGovernance />} />
+          {/* Arabic version of the core pages */}
+          <Route path="ar" element={<ArPage path="/ar" />} />
+          <Route path="ar/about" element={<ArPage path="/ar/about" />} />
+          <Route path="ar/speaking" element={<ArPage path="/ar/speaking" />} />
+          <Route path="ar/book" element={<ArPage path="/ar/book" />} />
+          <Route path="ar/credentials" element={<ArPage path="/ar/credentials" />} />
+          <Route path="ar/governance-by-design" element={<ArPage path="/ar/governance-by-design" />} />
+          <Route path="ar/cognitive-friction-ai-oversight" element={<ArPage path="/ar/cognitive-friction-ai-oversight" />} />
+          <Route path="ar/human-in-the-loop-ai" element={<ArPage path="/ar/human-in-the-loop-ai" />} />
           <Route path="*" element={<NotFound />} />
         </Route>
 

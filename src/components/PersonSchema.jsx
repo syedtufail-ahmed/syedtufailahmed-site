@@ -6,6 +6,7 @@ export default function PersonSchema() {
     "@type": "Person",
     "@id": "https://www.syedtufailahmed.com/#person",
     "name": "Syed Tufail Ahmed",
+    "alternateName": "سيد طفيل أحمد",
     "url": "https://www.syedtufailahmed.com",
     "image": "https://www.syedtufailahmed.com/profilephoto-round.png",
     "jobTitle": "AI Governance Leader | Author | Head, Project Management Centre of Excellence",
