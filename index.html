@@ -43,9 +43,18 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-XEWVDHKSKP', {
-        page_path: window.location.pathname
-      });
+      // Own-device switch: open /?internal=1 once on a device to tag its traffic as internal
+      // (GA4 internal-traffic filter, rule value "internal"). Open /?internal=0 to undo.
+      var internal = false;
+      try {
+        var flag = new URLSearchParams(window.location.search).get('internal');
+        if (flag === '1') localStorage.setItem('internal_traffic', '1');
+        if (flag === '0') localStorage.removeItem('internal_traffic');
+        internal = localStorage.getItem('internal_traffic') === '1';
+      } catch (e) {}
+      var cfg = { page_path: window.location.pathname };
+      if (internal) cfg.traffic_type = 'internal';
+      gtag('config', 'G-XEWVDHKSKP', cfg);
     </script>
   </head>
 
