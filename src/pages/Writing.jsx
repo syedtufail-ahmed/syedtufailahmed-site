@@ -357,7 +357,16 @@ export default function Writing() {
       </Helmet>
 
       <section className="bn-section" style={{ paddingTop: 40 }}>
-        <div className="bn-card bn-card--navy" style={{ gap: 22 }}>
+        <div className="bn-card bn-card--navy bn-wr-hero" style={{ gap: 22 }}>
+          <img
+            className="bn-wr-photo"
+            src="/img/syed-portrait-dark.webp"
+            alt="Portrait of Syed Tufail Ahmed, AI governance strategist and author"
+            width="900"
+            height="1125"
+            loading="eager"
+            decoding="async"
+          />
           <span className="bn-eyebrow bn-eyebrow--light">Writing and research</span>
           <h1 className="bn-about-h1">
             Ideas worth thinking about. <span>Questions worth publishing.</span>
