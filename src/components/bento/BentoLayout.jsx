@@ -14,6 +14,17 @@ const links = [
   { to: "/executive-credentials", label: "Credentials" },
 ];
 
+function TranslateIcon() {
+  return (
+    <svg className="bn-lang-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      <rect x="2.5" y="2.5" width="12" height="12" rx="2.2" />
+      <path d="M5.2 6.2h6.6M8.5 4.6v1.6M6.2 12.2c1.9-.9 3.1-2.6 3.5-6M7.4 8.4c.8 1.9 2.2 3.1 4 3.8" />
+      <rect x="9.5" y="9.5" width="12" height="12" rx="2.2" fill="var(--bn-navy)" />
+      <path d="M12.6 18.6l2.9-6.1 2.9 6.1M13.7 16.6h3.6" />
+    </svg>
+  );
+}
+
 const stripSlash = (p) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
 
 export default function BentoLayout() {
@@ -67,7 +78,8 @@ export default function BentoLayout() {
             ))}
           </nav>
           <Link to={switchTo} className="bn-lang" hrefLang={isAr ? "en" : "ar"} lang={isAr ? "en" : "ar"}>
-            {switchLabel}
+            <span>{switchLabel}</span>
+            <TranslateIcon />
           </Link>
           <button
             type="button"
