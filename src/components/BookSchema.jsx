@@ -4,11 +4,15 @@ export default function BookSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Book",
+    "@id": "https://www.syedtufailahmed.com/book#book",
     "name": "Human in the Loop",
     "alternateName": "Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems",
+    "alternativeHeadline": "Reclaiming Human Authority in an Age of Intelligent Systems",
+    "numberOfPages": 76,
     "isbn": "979-8902692775",
     "author": {
       "@type": "Person",
+      "@id": "https://www.syedtufailahmed.com/#person",
       "name": "Syed Tufail Ahmed",
       "url": "https://www.syedtufailahmed.com",
       "sameAs": "https://www.linkedin.com/in/tufailsa/"

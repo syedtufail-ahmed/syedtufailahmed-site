@@ -10,8 +10,8 @@ export default function WebSiteSchema() {
         "url": "https://www.syedtufailahmed.com/",
         "name": "Syed Tufail Ahmed",
         "description": "Official website of Syed Tufail Ahmed, AI governance strategist, author and keynote speaker based in Riyadh, Saudi Arabia.",
-        "inLanguage": "en",
-        "publisher": { "@type": "Person", "name": "Syed Tufail Ahmed", "url": "https://www.syedtufailahmed.com/" },
+        "inLanguage": ["en", "ar"],
+        "publisher": { "@id": "https://www.syedtufailahmed.com/#person" },
       },
       {
         "@type": "ProfilePage",
@@ -20,7 +20,7 @@ export default function WebSiteSchema() {
         "name": "Syed Tufail Ahmed | AI Governance Strategist, Author and Keynote Speaker",
         "isPartOf": { "@id": "https://www.syedtufailahmed.com/#website" },
         "dateModified": "2026-11-30",
-        "mainEntity": { "@type": "Person", "name": "Syed Tufail Ahmed", "url": "https://www.syedtufailahmed.com/" },
+        "mainEntity": { "@id": "https://www.syedtufailahmed.com/#person" },
       },
     ],
   };

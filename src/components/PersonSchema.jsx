@@ -8,6 +8,7 @@ export default function PersonSchema() {
     "name": "Syed Tufail Ahmed",
     "alternateName": "سيد طفيل أحمد",
     "url": "https://www.syedtufailahmed.com",
+    "email": "syed@syedtufailahmed.com",
     "image": "https://www.syedtufailahmed.com/profilephoto-round.png",
     "jobTitle": "AI Governance Leader | Author | Head, Project Management Centre of Excellence",
     "description": "AI governance and digital transformation leader based in Riyadh, Saudi Arabia. Author of Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems. Ranked #1 in AI Safety & Tech Ethics and #8 in AI Governance & Policy in Saudi Arabia by Favikon (December 2026). Thinkers360 Top 10 AI Ethics, Top 25 AI Governance, and Certified Expert in AI Governance and AI. Global Ambassador for the Responsible AI Governance Network (RAGN) and the Global Council for Responsible AI (GCRAI), representing Saudi Arabia. Keynote speaker and award recipient at ICQAMM 2026. PMP-certified programme leader with more than two decades of delivery across banking, healthcare and government in Saudi Arabia, India and the United States. Completed the Public Policy with AI executive programme at the Lee Kuan Yew School of Public Policy, NUS. Research under peer review at npj Digital Medicine (Nature Portfolio) and AI & Society (Springer). 11,500+ LinkedIn followers and connections. 2,270 newsletter subscribers.",
@@ -74,7 +75,8 @@ export default function PersonSchema() {
       "Sovereign AI",
       "PDPL Saudi Arabia",
       "SDAIA AI Ethics",
-      "Responsible AI"
+      "Responsible AI",
+      "AI policy in Saudi Arabia"
     ],
     "hasCredential": [
       {
@@ -222,6 +224,7 @@ export default function PersonSchema() {
     "sameAs": [
       "https://www.linkedin.com/in/tufailsa/",
       "https://orcid.org/0009-0009-3435-4361",
+      "https://www.thinkers360.com/tl/tufail",
       "https://www.thinkers360.com/tl/badge/31895/7496",
       "https://www.thinkers360.com/tl/badge/31895/7497",
       "https://www.thinkers360.com/tl/badge/31895/8509",

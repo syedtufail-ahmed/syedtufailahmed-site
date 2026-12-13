@@ -168,9 +168,11 @@ export const topics = {
   },
   "governance-by-design": {
     path: "/governance-by-design",
-    title: "Governance by Design for AI | Syed Tufail Ahmed",
+    title: "Governance by Design: AI Accountability Framework | Syed Tufail Ahmed",
     description:
-      "Governance by Design builds AI accountability into workflows, decision rights and audit systems instead of adding policy afterwards. The framework explained.",
+      "Governance by Design builds accountability into AI workflows, decision rights and audit systems from the start. Learn the three principles and four pillars.",
+    intro:
+      "Governance by Design is an AI governance framework that builds accountability, transparency and human judgment into a system before it goes live, instead of checking for compliance afterward. It answers a practical question for any organization using AI: when the system acts, which named human owns the decision, and where is the evidence?",
     eyebrow: "Framework",
     h1: "Governance by Design: accountability that is architected, not audited.",
     lead:
@@ -181,6 +183,10 @@ export const topics = {
       {
         h: "Why audit-after-the-fact falls short",
         p: "A policy document says what should happen. It does not stop the wrong thing happening at two in the morning. When accountability is added after deployment, it depends on people remembering to follow it. When it is architected in, the system itself makes the accountable path the easy path.",
+      },
+      {
+        h: "How it differs from AI ethics principles and compliance checklists",
+        p: "AI ethics principles state what an organization values. Compliance checklists confirm that a rule was followed at one point in time. Governance by Design sits between them and makes the values operational. It assigns decision rights to named roles, routes low-confidence outputs to a human checkpoint, limits what the system is allowed to do on its own, and records every consequential decision so it can be reviewed later.",
       },
       {
         h: "Three working principles",
@@ -199,6 +205,20 @@ export const topics = {
           "Traceable decision ownership: every outcome maps to a named role.",
           "Bounded autonomy: the system acts only inside limits that were set on purpose.",
           "Audit infrastructure: the decision can be reconstructed afterwards, including the machine output and the human reasoning.",
+        ],
+      },
+      {
+        h: "Who it is for",
+        p: "The framework is written for people who have to answer for AI decisions:",
+        list: [
+          "Program and PMO leaders running their first AI project, who need decision rights defined before the pilot starts.",
+          "Governance, risk and compliance teams who need audit evidence that does not depend on people remembering to log it.",
+          "Executives and boards who need to know who is accountable when an AI system acts.",
+          "Public sector teams applying AI inside regulated, high-trust environments.",
+        ],
+        links: [
+          { to: "/human-in-the-loop-ai", label: "Human-in-the-loop AI" },
+          { to: "/responsible-ai-saudi-arabia", label: "Responsible AI in Saudi Arabia" },
         ],
       },
       {

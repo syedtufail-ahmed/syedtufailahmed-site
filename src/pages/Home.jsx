@@ -9,9 +9,9 @@ import { faqs } from "../data/faqs";
 import Flag from "../components/bento/Flag.jsx";
 
 const SITE = "https://www.syedtufailahmed.com";
-const TITLE = "Syed Tufail Ahmed | AI Governance Strategist and Author";
+const TITLE = "Syed Tufail Ahmed | AI Governance Strategist, Riyadh";
 const DESCRIPTION =
-  "AI governance strategist and author in Riyadh, Saudi Arabia. Ranked #14 on the Thinkers360 Top 50 AI Governance leaders 2026. Author of Human in the Loop.";
+  "AI governance strategist and author of Human in the Loop. Frameworks, keynotes and research on Governance by Design and responsible AI in Saudi Arabia.";
 
 const AMAZON_SA = "https://www.amazon.sa/-/en/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
 const AMAZON = "https://www.amazon.com/Human-Loop-Reclaiming-Authority-Intelligent/dp/B0GGCJFTBQ";
@@ -113,12 +113,12 @@ export default function Home() {
 
       {/* HERO */}
       <section className="bn-hero">
-        <span className="bn-eyebrow">AI governance · Author · Keynote speaker</span>
+        <span className="bn-eyebrow">Staying human in an age of intelligent machines</span>
         <h1>
-          Staying human in an age of <span>intelligent machines.</span>
+          AI governance that keeps <span>humans in charge.</span>
         </h1>
         <p className="bn-hero-sub">
-          I help public-sector and enterprise leaders decide where AI can support a decision, when a person must step in, and who remains accountable.
+          Syed Tufail Ahmed is an AI governance strategist in Riyadh and the author of <em>Human in the Loop: Reclaiming Human Authority in an Age of Intelligent Systems</em>.
         </p>
         <div className="bn-hero-cta">
           <Link to="/speaking" className="bn-pill bn-pill--orange">Invite me to speak</Link>
