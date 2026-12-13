@@ -73,6 +73,14 @@ export default function Topic({ slug }) {
         </div>
       </section>
 
+      {t.intro && (
+        <section className="bn-section">
+          <div className="bn-card bn-card--white bn-topic">
+            <p className="bn-topic-intro">{t.intro}</p>
+          </div>
+        </section>
+      )}
+
       <section className="bn-section">
         <div className="bn-card bn-card--white bn-topic">
           <span className="bn-eyebrow">The short answer</span>
@@ -91,6 +99,17 @@ export default function Topic({ slug }) {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+            )}
+            {s.links && (
+              <p className="bn-topic-note">
+                Related:{" "}
+                {s.links.map((l, i) => (
+                  <span key={l.to}>
+                    {i > 0 && " · "}
+                    <Link to={l.to}>{l.label}</Link>
+                  </span>
+                ))}
+              </p>
             )}
             {s.note && <p className="bn-topic-note">{s.note}</p>}
           </div>
