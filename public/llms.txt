@@ -9,6 +9,8 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - [About](https://www.syedtufailahmed.com/about): biography, career, education and certifications
 - [Executive credentials](https://www.syedtufailahmed.com/executive-credentials): Thinkers360 and Favikon rankings, certifications, education and affiliations
 - [Speaking](https://www.syedtufailahmed.com/speaking): keynote topics and speaking enquiries
+- [Work with me](https://www.syedtufailahmed.com/work-with-me): keynotes, AI governance readiness reviews and decision-rights workshops, with an inquiry form
+- [Media kit](https://www.syedtufailahmed.com/media-kit): short and full bios, photos, speaking topics, rankings and quick facts
 - [Book: Human in the Loop](https://www.syedtufailahmed.com/book): about the published book
 - [Responsible AI in Saudi Arabia](https://www.syedtufailahmed.com/responsible-ai-saudi-arabia): practitioner's guide to responsible AI in the Kingdom
 - [AI policy in Saudi Arabia](https://www.syedtufailahmed.com/ai-policy-saudi-arabia): where Saudi AI policy stands and is heading
@@ -46,6 +48,8 @@ Core idea: AI should scale human judgment, not substitute it. His work focuses o
 - [سيد طفيل أحمد: الرئيسية](https://www.syedtufailahmed.com/ar): استراتيجي حوكمة الذكاء الاصطناعي ومؤلف كتاب الإنسان في الحلقة
 - [نبذة عني](https://www.syedtufailahmed.com/ar/about)
 - [المحاضرات الرئيسية](https://www.syedtufailahmed.com/ar/speaking)
+- [تعاون معي](https://www.syedtufailahmed.com/ar/work-with-me)
+- [الملف الإعلامي](https://www.syedtufailahmed.com/ar/media-kit)
 - [كتاب الإنسان في الحلقة](https://www.syedtufailahmed.com/ar/book)
 - [الاعتمادات والتصنيفات](https://www.syedtufailahmed.com/ar/credentials)
 - [الحوكمة بالتصميم](https://www.syedtufailahmed.com/ar/governance-by-design)

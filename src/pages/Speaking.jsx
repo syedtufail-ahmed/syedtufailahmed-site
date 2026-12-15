@@ -166,6 +166,7 @@ export default function Speaking() {
           <div className="bn-actions">
             <a href={INQUIRY} className="bn-pill bn-pill--orange">Send a speaking inquiry →</a>
             <a href="/Tufail_Ahmed_Executive_Dossier.pdf" className="bn-pill bn-pill--white">Executive dossier →</a>
+            <Link to="/media-kit" className="bn-pill bn-pill--outline-light">Media kit →</Link>
           </div>
         </div>
         <div className="bn-portrait bn-s5" style={{ minHeight: 480 }}>

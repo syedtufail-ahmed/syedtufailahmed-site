@@ -225,4 +225,40 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/ai-governance-and-ethics"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/ai-governance-and-ethics"/>
   </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/work-with-me</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/work-with-me"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/work-with-me"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/work-with-me"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ar/work-with-me</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/work-with-me"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/work-with-me"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/work-with-me"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/media-kit</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/media-kit"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/media-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/media-kit"/>
+  </url>
+  <url>
+    <loc>https://www.syedtufailahmed.com/ar/media-kit</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.syedtufailahmed.com/media-kit"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.syedtufailahmed.com/ar/media-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.syedtufailahmed.com/media-kit"/>
+  </url>
 </urlset>
