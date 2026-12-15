@@ -13,7 +13,7 @@ export default function HumanInTheLoopAIGovernance() {
         </title>
         <meta
           name="description"
-          content="Why Human-in-the-Loop AI is essential for responsible AI governance. A leadership perspective by Syed Tufail Ahmed on accountability, trust, and human authority in intelligent systems."
+          content="Why Human-in-the-Loop AI is essential for responsible AI governance: a leadership view on accountability, trust and human authority in intelligent systems."
         />
         <link
           rel="canonical"

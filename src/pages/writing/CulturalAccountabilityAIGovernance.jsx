@@ -40,7 +40,7 @@ export default function CulturalAccountabilityAIGovernance() {
     <>
       <Helmet>
         <title>Cultural Accountability in AI Governance | Syed Tufail Ahmed</title>
-        <meta name="description" content="Most global AI governance frameworks assume process-based accountability. This fails in personal-accountability cultures. A UN Global Dialogue submission by Syed Tufail Ahmed." />
+        <meta name="description" content="Global AI governance frameworks assume process-based accountability, which fails in personal-accountability cultures. A UN Global Dialogue submission." />
         <link rel="canonical" href="https://www.syedtufailahmed.com/writing/cultural-accountability-ai-governance" />
         <meta name="keywords" content="AI governance cultural accountability, UN AI governance framework, GCC AI governance, personal accountability AI, human-in-the-loop GCC, Vision 2030 AI" />
         <meta name="robots" content="index, follow" />
@@ -252,7 +252,7 @@ export default function CulturalAccountabilityAIGovernance() {
           </blockquote>
 
           <div className="bn-essay-author">
-            <img src="/profilephoto-round.png" alt="Syed Tufail Ahmed" className="bn-essay-photo" width="56" height="56" />
+            <img src="/profilephoto-round.webp" alt="Syed Tufail Ahmed" className="bn-essay-photo" width="56" height="56" />
             <div>
               <p className="bn-essay-author-name">Syed Tufail Ahmed</p>
               <p className="bn-essay-author-title">AI Governance & Digital Transformation Leader · Riyadh, Saudi Arabia</p>
