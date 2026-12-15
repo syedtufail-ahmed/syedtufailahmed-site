@@ -141,6 +141,8 @@ export default function BentoLayout() {
                     <Link to="/governance-by-design">Governance by Design</Link>
                     <Link to="/human-in-the-loop-ai">Human-in-the-loop AI</Link>
                     <Link to="/writing#newsletter">Newsletter</Link>
+                    <Link to="/work-with-me">Work with me</Link>
+                    <Link to="/media-kit">Media kit</Link>
                   </>
                 )}
               </nav>

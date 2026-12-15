@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import InquiryForm from "../../components/InquiryForm";
 import { arPages, arTopicTitles, AR_NAME, EMAIL } from "../../data/ar";
 
 const SITE = "https://www.syedtufailahmed.com";
@@ -184,6 +185,16 @@ function Block({ b }) {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+      );
+    case "form":
+      return (
+        <section className="bn-section" id="inquiry">
+          <div className="bn-card bn-card--alt">
+            <span className="bn-eyebrow">{b.eyebrow}</span>
+            <h2 className="bn-h2 bn-h2--sm">{b.h}</h2>
+            <InquiryForm lang="ar" />
           </div>
         </section>
       );

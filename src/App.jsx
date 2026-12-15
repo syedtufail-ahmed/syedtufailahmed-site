@@ -12,6 +12,8 @@ import CulturalAccountabilityAIGovernance from "./pages/writing/CulturalAccounta
 import ExecutiveCredentials from "./pages/ExecutiveCredentials";
 import Book from "./pages/Book";
 import Speaking from "./pages/Speaking";
+import WorkWithMe from "./pages/WorkWithMe";
+import MediaKit from "./pages/MediaKit";
 import Topic from "./pages/Topic";
 import NotFound from "./pages/NotFound";
 import ArPage from "./pages/ar/ArPage";
@@ -29,6 +31,8 @@ export default function App() {
           <Route path="executive-credentials" element={<ExecutiveCredentials />} />
           <Route path="about" element={<About />} />
           <Route path="speaking" element={<Speaking />} />
+          <Route path="work-with-me" element={<WorkWithMe />} />
+          <Route path="media-kit" element={<MediaKit />} />
           <Route path="book" element={<Book />} />
           <Route path="writing" element={<Writing />} />
           <Route path="responsible-ai-saudi-arabia" element={<Topic slug="responsible-ai-saudi-arabia" />} />
@@ -43,6 +47,8 @@ export default function App() {
           <Route path="ar" element={<ArPage path="/ar" />} />
           <Route path="ar/about" element={<ArPage path="/ar/about" />} />
           <Route path="ar/speaking" element={<ArPage path="/ar/speaking" />} />
+          <Route path="ar/work-with-me" element={<ArPage path="/ar/work-with-me" />} />
+          <Route path="ar/media-kit" element={<ArPage path="/ar/media-kit" />} />
           <Route path="ar/book" element={<ArPage path="/ar/book" />} />
           <Route path="ar/credentials" element={<ArPage path="/ar/credentials" />} />
           <Route path="ar/governance-by-design" element={<ArPage path="/ar/governance-by-design" />} />
