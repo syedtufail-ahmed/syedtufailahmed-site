@@ -87,7 +87,7 @@ export default function Home() {
             <div className="hero-photo-wrap">
               <img
                 className="hero-photo"
-                src="/profilephoto-round.png"
+                src="/profilephoto-round.webp"
                 alt="Syed Tufail Ahmed — AI Governance Leader and Author"
                 width="300"
                 height="300"

@@ -228,7 +228,7 @@ export default function HumanInTheLoopAIGovernance() {
 
           <div className="essay-author-card">
             <img
-              src="/profilephoto-round.png"
+              src="/profilephoto-round.webp"
               alt="Syed Tufail Ahmed"
               className="essay-author-photo"
               width="56"
