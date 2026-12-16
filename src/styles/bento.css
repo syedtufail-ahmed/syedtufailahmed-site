@@ -426,3 +426,8 @@ a.bn-arrow:hover .b { color: var(--bn-orange-d); }
   .bn-card--navy { background: #fff !important; color: #0f2b48 !important; border: 1px solid #c9d3df; }
   .bn-card--navy * { color: #0f2b48 !important; }
 }
+
+.bn-pmlcard { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+.bn-pmlcard img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--bn-line); }
+.bn-pmlcard > div { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+@media (max-width: 760px) { .bn-pmlcard { grid-template-columns: 1fr; } }

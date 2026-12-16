@@ -42,6 +42,7 @@ const education = [
   { name: "Executive Education, Public Policy with AI", org: "Lee Kuan Yew School of Public Policy, NUS · 2026" },
   { name: "Postgraduate Certificate, AI and Digital Imaging", org: "Indian Institute of Science (IISc)" },
   { name: "Project Management Professional (PMP)", org: "Project Management Institute" },
+  { name: "Honorary Project Management Leader (PML)", org: "Project Controls Institute (PCI AI) · Conferred 16 Dec 2026" },
   { name: "PMI Certified Member", org: "Project Management Institute" },
   { name: "PMI Essentials: Seven AI Project Patterns", org: "Project Management Institute" },
   { name: "Six Sigma Green Belt", org: "Quality Management" },
@@ -205,6 +206,27 @@ export default function ExecutiveCredentials() {
             <span className="bn-eyebrow">Research</span>
             <strong>Two papers under review</strong>
             <p>npj Digital Medicine (Nature Portfolio) and AI &amp; Society (Springer), 2026.</p>
+          </div>
+        </div>
+
+        <div className="bn-card bn-card--white bn-s12 bn-pmlcard">
+          <img
+            src="/img/pci-honorary-pml-certificate.webp"
+            alt="Project Controls Institute certificate: Honorary Project Management Leader (PML) conferred to Syed Tufail Ahmed, 16 December 2026"
+            width="1406"
+            height="724"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <span className="bn-eyebrow">Honorary designation · December 2026</span>
+            <h2 className="bn-h2 bn-h2--sm">Honorary Project Management Leader (PML)</h2>
+            <p style={{ fontSize: 15 }}>
+              Conferred by the board of the Project Controls Institute (PCI AI). Award No. PCI-HON-2026-8323.
+            </p>
+            <a href="https://pciai.org/verify" target="_blank" rel="noopener noreferrer" className="bn-pill bn-pill--outline">
+              Verify at pciai.org →
+            </a>
           </div>
         </div>
 

@@ -79,6 +79,7 @@ const education = [
 const credentials = [
   "Project Management Professional (PMP) · 2015",
   "PMI Certified Member",
+  "Honorary Project Management Leader (PML), Project Controls Institute, 2026",
   "Six Sigma Green Belt",
   "ITIL Certified",
   "PMI Essentials: Seven AI Project Patterns",
