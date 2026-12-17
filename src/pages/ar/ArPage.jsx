@@ -285,6 +285,7 @@ export default function ArPage({ path }) {
   return (
     <>
       <Helmet>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />
         <title>{p.title}</title>
         <meta name="description" content={p.description} />
         <link rel="canonical" href={url} />
