@@ -54,6 +54,7 @@ const affiliations = [
   "SDAIA",
   "Diriyah Art Futures",
   "Thinkers360",
+  "SPSA Member",
   "GCRAI Global Ambassador",
   "RAGN Global Ambassador",
   "Vision 2030 Programs",
@@ -240,6 +241,39 @@ export default function ExecutiveCredentials() {
               </li>
             ))}
           </ul>
+          <div className="bn-spsa">
+            <img
+              src="/img/pmp-badge.webp"
+              alt="Project Management Professional (PMP) certification badge, Project Management Institute"
+              width="160"
+              height="160"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Project Management Professional (PMP), Project Management Institute</span>
+          </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/wes-verified-badge.webp"
+              alt="World Education Services (WES) Verified International Academic Qualifications badge"
+              width="360"
+              height="360"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Verified International Academic Qualifications, World Education Services (WES)</span>
+          </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/securiti-ai-governance-program-badge.webp"
+              alt="Securiti AI Security and Governance badge: AI Governance Program and Management"
+              width="208"
+              height="234"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>AI Governance Program and Management, Securiti AI Security and Governance, 2026</span>
+          </div>
         </div>
 
         <div className="bn-card bn-card--alt bn-s5">
@@ -248,6 +282,17 @@ export default function ExecutiveCredentials() {
             {affiliations.map((a) => (
               <span key={a}>{a}</span>
             ))}
+          </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/spsa-member-badge.webp"
+              alt="Member badge of the Sustainability Professionals of Saudi Arabia (SPSA)"
+              width="480"
+              height="480"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Member, Sustainability Professionals of Saudi Arabia (SPSA)</span>
           </div>
           <p style={{ fontSize: 14, color: "#5b6b7c", marginTop: 8 }}>
             Independent recognitions, not influencer rankings or paid promotions.
