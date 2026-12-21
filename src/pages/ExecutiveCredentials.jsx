@@ -241,6 +241,17 @@ export default function ExecutiveCredentials() {
               </li>
             ))}
           </ul>
+          <div className="bn-spsa">
+            <img
+              src="/img/pmp-badge.webp"
+              alt="Project Management Professional (PMP) certification badge, Project Management Institute"
+              width="160"
+              height="160"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Project Management Professional (PMP), Project Management Institute</span>
+          </div>
         </div>
 
         <div className="bn-card bn-card--alt bn-s5">
