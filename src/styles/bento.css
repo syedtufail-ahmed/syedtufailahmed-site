@@ -433,3 +433,6 @@ a.bn-arrow:hover .b { color: var(--bn-orange-d); }
 .bn-pmlcard img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--bn-line); }
 .bn-pmlcard > div { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 @media (max-width: 760px) { .bn-pmlcard { grid-template-columns: 1fr; } }
+
+.bn-spsa { display: flex; align-items: center; gap: 14px; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--bn-navy); }
+.bn-spsa img { width: 96px; height: 96px; flex: none; }

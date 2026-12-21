@@ -54,6 +54,7 @@ const affiliations = [
   "SDAIA",
   "Diriyah Art Futures",
   "Thinkers360",
+  "SPSA Member",
   "GCRAI Global Ambassador",
   "RAGN Global Ambassador",
   "Vision 2030 Programs",
@@ -248,6 +249,17 @@ export default function ExecutiveCredentials() {
             {affiliations.map((a) => (
               <span key={a}>{a}</span>
             ))}
+          </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/spsa-member-badge.webp"
+              alt="Member badge of the Sustainability Professionals of Saudi Arabia (SPSA)"
+              width="480"
+              height="480"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Member, Sustainability Professionals of Saudi Arabia (SPSA)</span>
           </div>
           <p style={{ fontSize: 14, color: "#5b6b7c", marginTop: 8 }}>
             Independent recognitions, not influencer rankings or paid promotions.
