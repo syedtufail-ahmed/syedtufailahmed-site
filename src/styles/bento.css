@@ -435,4 +435,4 @@ a.bn-arrow:hover .b { color: var(--bn-orange-d); }
 @media (max-width: 760px) { .bn-pmlcard { grid-template-columns: 1fr; } }
 
 .bn-spsa { display: flex; align-items: center; gap: 14px; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--bn-navy); }
-.bn-spsa img { width: 96px; height: 96px; flex: none; }
+.bn-spsa img { width: 96px; height: auto; max-height: 108px; object-fit: contain; flex: none; }

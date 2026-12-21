@@ -263,6 +263,17 @@ export default function ExecutiveCredentials() {
             />
             <span>Verified International Academic Qualifications, World Education Services (WES)</span>
           </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/securiti-ai-governance-program-badge.webp"
+              alt="Securiti AI Security and Governance badge: AI Governance Program and Management"
+              width="208"
+              height="234"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>AI Governance Program and Management, Securiti AI Security and Governance, 2026</span>
+          </div>
         </div>
 
         <div className="bn-card bn-card--alt bn-s5">
