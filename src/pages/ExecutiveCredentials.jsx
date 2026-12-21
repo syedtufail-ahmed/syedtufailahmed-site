@@ -252,6 +252,17 @@ export default function ExecutiveCredentials() {
             />
             <span>Project Management Professional (PMP), Project Management Institute</span>
           </div>
+          <div className="bn-spsa">
+            <img
+              src="/img/wes-verified-badge.webp"
+              alt="World Education Services (WES) Verified International Academic Qualifications badge"
+              width="360"
+              height="360"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>Verified International Academic Qualifications, World Education Services (WES)</span>
+          </div>
         </div>
 
         <div className="bn-card bn-card--alt bn-s5">
