@@ -409,7 +409,7 @@ a.bn-arrow:hover .b { color: var(--bn-orange-d); }
 .bn-offer { gap: 12px; }
 .bn-offer-n { font-family: var(--bn-head); font-weight: 700; font-size: 14px; color: var(--bn-orange-d); }
 .bn-offer h3 { font-family: var(--bn-head); font-weight: 700; font-size: 24px; line-height: 1.25; color: var(--bn-navy); }
-.bn-offer ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 15px; }
+.bn-offer ul { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 15px; }
 .bn-offer .bn-offer-for { font-size: 14px; color: #5b6b7c; }
 .bn-copybtn { font: inherit; font-size: 13px; font-weight: 600; color: var(--bn-navy); background: #fff; border: 1px solid var(--bn-navy); border-radius: 999px; padding: 8px 16px; cursor: pointer; align-self: flex-start; }
 .bn-copybtn:hover { background: var(--bn-navy); color: #fff; }
