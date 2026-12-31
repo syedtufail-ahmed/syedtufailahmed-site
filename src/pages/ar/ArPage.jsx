@@ -72,11 +72,18 @@ function Block({ b }) {
         <section className="bn-section">
           <span className="bn-eyebrow">{b.eyebrow}</span>
           <h2 className="bn-h2 bn-h2--sm bn-ar-sech">{b.h}</h2>
-          <div className="bn-arcards">
+          <div className={b.cols === 2 ? "bn-talks" : "bn-arcards"}>
             {b.items.map((c) => (
-              <div key={c.h} className="bn-card bn-card--white bn-arcard">
+              <div key={c.h} className={"bn-card bn-card--white " + (c.list ? "bn-offer" : "bn-arcard")}>
                 <h3>{c.h}</h3>
                 <p>{c.p}</p>
+                {c.list && (
+                  <ul>
+                    {c.list.map((i) => (
+                      <li key={i}>{i}</li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ))}
           </div>
@@ -376,6 +383,8 @@ export default function ArPage({ path }) {
       {!isTopic && p.blocks.map((b, i) => <Block key={i} b={b} />)}
 
       {p.faqs && <Faq title={p.faqTitle || "أسئلة يطرحها الناس."} faqs={p.faqs} />}
+
+      {p.notice && <p className="bn-disclaimer">{p.notice}</p>}
 
       {isTopic && (
         <section className="bn-section">
